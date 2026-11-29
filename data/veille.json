@@ -1,5 +1,45 @@
 [
  {
+  "id": "b7ece4dad6ba",
+  "date": "2026-11-29 09:15",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Deux victimes dans un accident de la route en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3VUZm54Wk9KSkV1Tk1KNU04RjR2NEtMMmNiVVRUaEM1OFo3VUxsVEE1eC1KVGtSQXRMamUwaHJmY1hEc0VfNzRlZTdGbTl6NHVRLV9yYVNMSzFwaEFZc1FBQlJ1R2JNOVNSYU1qM2NIby1rcjV6dTZCU3p1TjZQX0pjNjNId2ZDVFc2NmhSRkF5YVBteHBmemZ6bTdkN2V1Z2FoMjdEd0xrMG9lSDdaSmRIcTJRcm8?oc=5",
+  "pdf": "",
+  "résumé": "Deux victimes dans un accident de la route en Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "83525ffa3f3e",
+  "date": "2026-11-29 09:10",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "L'association loisirs créatifs organise une exposition-vente",
+  "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVnpWaFZxQUs4c2xRb3ZJSUplQ3BMUXVVc2pXSWJ0X3hCOEFpb3NuamlSSHJIeDNTTXBYYUU2bnU4QTBBaGFTMU1CbmFmS1R0TVJYelQ0Sl9MbG0tTE1velJfdHBVWGZmcFdHVUNlanUxT1piU0huT3BELUpHNmxEcTVJQjN0cDcyOHhjbHRpYjlETFFMcGFLTU1DZmlCakFsRUFuQVdzdE56RUFFWXVjbzhYS1NuQUtaZm4wVlFfTGNPTVdibktZc0lyd3F2cHJOcmthbHB6VjhSWEFnTjhqRFRvaFp5bnd5cEE5LWdtdXNTOTVpX3NBNXg4RVBzMXJYR1dCS3ZaOFRFOUpoWjhYemFUWQ?oc=5",
+  "pdf": "",
+  "résumé": "L'association loisirs créatifs organise une exposition-vente &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "5ca20e11938e",
+  "date": "2026-11-29 09:07",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Plusieurs blessés dans deux accidents de la route en Vendée ce samedi soir",
+  "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRkU0S0NpNHE0MW9VMGFOWDcxSDRlMmhjeDNlS2FSOFFCV1Z4QnlPUEl1ajNNeVhUVlNoWHR6R19ObDg1SE5INlotNVZoYkd0N0ZYeFY3WjcyWTYwdkh6QVNHYlV1MndUT2NmOXpZNWZCSEtTcFd5dm9zNUQ4dnJ3aHZRVkVhSEpid1RvbW1UNndUN3FFZkh2OGp6YnhrRm5peHRDcDloWk9hMkNqeHprS3ZhUkVabEJIYzdMNW9kLWtjS0RFNkJtMlI2Mi1FQnAzTXEwd0lEal9Kc25LUllmUDl5eDZFWnN6cnRENkVDSUswa0xpTklzT0pR?oc=5",
+  "pdf": "",
+  "résumé": "Plusieurs blessés dans deux accidents de la route en Vendée ce samedi soir &nbsp;&nbsp; France 3 Régions"
+ },
+ {
+  "id": "ecdc977bebbd",
+  "date": "2026-11-29 09:07",
+  "source": "France 3 — Vendée",
+  "type": "presse",
+  "titre": "Plusieurs blessés dans deux accidents de la route en Vendée ce samedi soir",
+  "lien": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/la-roche-sur-yon/plusieurs-blesses-dans-deux-accidents-de-la-route-en-vendee-ce-samedi-soir-3457835.html",
+  "pdf": "",
+  "résumé": "En fin de journée, ce samedi 28 novembre, deux collisions entre des voitures se sont produites sur des routes départementales en Vendée. Deux personnes ont été transportées en urgence à l'hôpital."
+ },
+ {
   "id": "46c335477ae8",
   "date": "2026-11-29 08:17",
   "source": "actu.fr — Vendée",
@@ -3226,6 +3266,16 @@
   "type": "presse",
   "titre": "Cyclisme. « Passer professionnel est l’objectif » : Teïva Maingret, double champion de France sur piste, se forge à La Roche-sur-Yon",
   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQM2tEQTMtbjcxSXhBck9JaXNwSHJieVJwLUlKMnQ2VzlVNUliMmZGYkhTejVqNzNwR1lLc1M0Wl9oQTlxMnpfV19VeEl3OVV3YWZwSTNkNVBoTnB5NVpsTUY4dHdjZmV4V3BtLUhEcFZVS3JUNzA1dnVnUkwwUVdJcFRmQm9qa3FPNVgwbnBMSkFBbkFDcm56VS1NdVJBbTFFdUJaZlo5YTNhVWsxRmZPUGw0ci1oc3RjOHhSdU9KOG02WFp2SVNpNlpSZ25UejluUTBwVG9qNmZRYUlBYVF5ZlZZczNobFN2dDFRUGt1bENMenVfVlRwU0FKaVVteWdPQWx1MTJUdDlESEJjeVpF?oc=5",
+  "pdf": "",
+  "résumé": "Cyclisme. « Passer professionnel est l’objectif » : Teïva Maingret, double champion de France sur piste, se forge à La Roche-sur-Yon &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "9b2e67b785a7",
+  "date": "2026-11-27 11:29",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Cyclisme. « Passer professionnel est l’objectif » : Teïva Maingret, double champion de France sur piste, se forge à La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbkJPWE9YRURwODdPdVkyZjlLaEtNRnd5UE9FamNvcVdtLTBWMkh1OEx6a1RidUhoaGEwVWlvNGI2TW9mUUkyS2Q3Q1VXc05DS2VpeUEwNGhHZS1GV3FDVjY5U1YxdmVORWdGUXQ5SkZQQVlpbDdZeU81SDZTV01qYmROS2lSZmZPbUNXREFlU2Iyem9EQzNmMTJ1Y1J1UFBpY2hVc0lCVTJvdUQ2cC03ekpQa3I4ZHVVVmdRdEQ4NWZCSDJvX2xEdHZjODcwdi1FSW95QnpqZmxjSGZ2dzZDV0FJSnd2OUFFRTVrSFA5bDZjVzdDWmY3T2V3cGFzQXlfS2d1VVdNZDNVLXRQLVU4TUI5aw?oc=5",
   "pdf": "",
   "résumé": "Cyclisme. « Passer professionnel est l’objectif » : Teïva Maingret, double champion de France sur piste, se forge à La Roche-sur-Yon &nbsp;&nbsp; maville.com"
  },
