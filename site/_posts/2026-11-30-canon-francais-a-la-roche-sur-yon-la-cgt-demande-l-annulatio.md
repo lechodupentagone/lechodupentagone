@@ -46,5 +46,3 @@ Le 28 novembre, environ 2 300 opposants, selon les autorités, ont tenté de blo
 ## Et maintenant
 
 Le Canon français se rend à Vannes le 5 décembre, puis à La Roche-sur-Yon le 12.
-
-Source : [Ouest-France · Angers Info · Angers Info · Ouest-France · Yahoo Actualités · Public Sénat · Le Canon français · Change.org (pétition contre) · Change.org (pétition pour)](https://www.ouest-france.fr/pays-de-la-loire/vendee/apres-la-validation-par-la-prefecture-du-banquet-du-canon-francais-en-vendee-lassemblee-des-luttes-souhaite-manifester-51f38d5c-e74b-11f1-bd4e-6f30b8f49e21)
