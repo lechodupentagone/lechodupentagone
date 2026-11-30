@@ -1,5 +1,275 @@
 [
  {
+  "id": "fd12c4f23fe3",
+  "date": "2026-11-30 10:30",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "En Vendée, Josselin Chiron allie technologie et service en nettoyant les façades par drone",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/en-vendee-josselin-chiron-allie-technologie-et-service-en-nettoyant-les-facades-par-drone_65116097.html",
+  "pdf": "",
+  "résumé": "Après avoir travaillé 14 ans chez Michelin, ce Vendéen se lance dans le nettoyage de façades à l'aide d'un drone."
+ },
+ {
+  "id": "fe886dbe4597",
+  "date": "2026-11-30 10:22",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Yves Coulombel prisonnier de guerre, et après » - Par Daniel Coulombel",
+  "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNb1JsdXB1dThRS1dBdTVldHRMZVNITGlyQWliSVlqMkM2cEg3YURDQTRnMFhuRURUb1RiVlNSbVdXd2ZXQ2ViMkVjSklZWW51VDY2T191NmpjU2x1eElvSV8wLXREVDhHZlNyVGZhNG9PaUQ1WFZrWG8ybkZOUF9zR3RNZVBVUDhDQkZOWWFFM0FOSEx3Q2t2NFVBTEctOXp4QXlVcUpwbGYtUnZ2NTZPWXdyRzVUay1Ib0Z2RHU5V2VHU1dKZE5oU3RKRDd6a2V0OWgxNVhoTEJuVlJtS3J4SlRfekxLUGtLMVJCSkxnSS1GZVF1UEJmZGhXNndHaGh4TFR4NDRsWjNVeTVtdUhaVjNB?oc=5",
+  "pdf": "",
+  "résumé": "« Yves Coulombel prisonnier de guerre, et après » - Par Daniel Coulombel &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "9a2647f11579",
+  "date": "2026-11-30 10:18",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Marché de Noël",
+  "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa3NKRnAyQ3dHeFVsV012RXVRLXExSG9PZnlCWC1fRmk1U1pTLVRpNDZUeFBDVzVJOWpzTWRKOEdSbjRKRnF1WjB1XzZ6TlZQM3cyS0JUZjhmcGNXdmlfVGxtbF9MbHVFYl8wMmZJUzYyQXN4OFVLbjkzdEdRUGY0ZVpUXzdGSVdIY0FLcXNFdzd3MnZ4N0s1ZUN6LS1PMElKWlRkYjA5N1Zoa3I4VGxfcW1rTHdmeC1HMXRfeU1BNFhFSU1tNW5PT0RNZ2FvZU5QY3c?oc=5",
+  "pdf": "",
+  "résumé": "Marché de Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "3c43545e514f",
+  "date": "2026-11-30 10:10",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Cocaïne, kétamine, arme… Un important trafic de stupéfiants démantelé en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQzFsRGVJdEFjelJvRXhTTWRDdGtnNkxNQ2NvSU8yVUxOZWh5VS00LVEwY0pfaXhoTHN1aDRqRmltX0N4U0FGS1RxX1lySzV2SVV6LUtEYVFpTFBVZlZGZWQ3QUtibUtTNUFsNklQc1BWWk9RbG44ZzhDdVVUSWRhdFlQUDZzOEtoOUdkMEJfbEJON1F6bVB4MUJDVlowWVlXRkFwZ3Nrdm5kcGUtS1JoOFUzQzJlNDI5UzhlaVFhTTlwVGpwOUY1X29CZmhqaWpLRG5EdkE3N3g2QQ?oc=5",
+  "pdf": "",
+  "résumé": "Cocaïne, kétamine, arme… Un important trafic de stupéfiants démantelé en Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "d1ffe39b4e27",
+  "date": "2026-11-30 10:08",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La duplicité, histoire du poisson-chat",
+  "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdVUwc1JXemx0NDg5azRBR3lRQTBZZExKV3IwU3pDUWFaU05ZUEFWZ1M0Zk9wdFllblFYTkdXOGx4OHdPR0hkUFdDVVd4blJTQ3N1alpCM2xLNnQyNGFsZUZiNEdkWTg0eENKcjBzTzF5Zm5sdG9INEFYTnlLbVc5Zzd4YVptTkhuQ1BkbF80VnhHMUdzZFg5bVN5d1p2RnZnNVVhZzh5Y1ZsQ3p1a252REs4YzdpY0k4LW5xZUFqT2phQWJ2RHl0RjRFSWl2VGh1MmtIOGxIOHVOZTdhd05ibnFhRkNlblBCR203X3didXM3UlcwY0FkYUtaZ28?oc=5",
+  "pdf": "",
+  "résumé": "La duplicité, histoire du poisson-chat &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "35ff09c9bf24",
+  "date": "2026-11-30 10:08",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Exil au féminin : Rencontre littéraire",
+  "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaDNMeDJ2NGp4RW80YjgtNkxGYU1pczhhVVdHSjRtUE9EelVIMnllbzBMdFdSbkNkWUZ3MEJYcFU5ZUhYRUMxNExjdlRKNkUyeGtoc2d5TmZXOWYzNXUxVVdpMjl3NGtrcW9mYThiUkdfeXFwV2dQenZuWFJWVjZYX2twSFhkRS1LY3ZEWFkxTGFfbEk1djQwOEFVWHJjUzVoVjJ4UGUweE1pU1RVNjJ2c1kwY3YwQ1RVNzRvTVRiQVpXeTU5ajBhOG5EbHQ4RTAzU1hnNFBSazlITy1JNHJ1cW1mcVdFYjJrUk9XZFN1bkU4QUdNVXZRcFZHdWp2QnVzSU15dWctTQ?oc=5",
+  "pdf": "",
+  "résumé": "Exil au féminin : Rencontre littéraire &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "39893dec744e",
+  "date": "2026-11-30 10:08",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Patois sarthois : jeux et livres « Dekèktudi »",
+  "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVmktNWdqLXJydW1hcEpBSEh4Tm9sNEljaW4xUUFhRmF2SkpweHQ0VWE1RTF4Yk1XaWEwZThxaVBNaHJyRXJ3Szk2TC00NFNza1I4enR4NHdFSlVJZHhYUlVMS25JemNNZ09CVE5LMUN5alRnNWlCakstODBzUGljckNhTS1lOWN2Q2I2WHcwTEstSHRaYjYzTjhwZld1MnNXV0tOdy1xSjB4aWdLQ1phSFVRYXJkZ0ppeHBSUDFRYmVfaFBxUzI0ak9zMFNGNDRwTFNMOHgyb0FrYmw4T040UThTMzhPZmFVdVlJ?oc=5",
+  "pdf": "",
+  "résumé": "Patois sarthois : jeux et livres « Dekèktudi » &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "a34ac6e3a2c2",
+  "date": "2026-11-30 10:03",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Fêtes de fin d'année",
+  "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWHllTk1sdU9nR0FKdUVXbndZZnJEc3FVYXZDT25Wd3ktcUJTdVJrNXA1elhFUHJJRk40ZFZ2TW90VFdTZ25UMDQxaTdYek0yeU90SVF1MjQwNkNETVdqUDhtNzZwdXFqQnY5NDJqTDA2cnIteXczd3lWYW1UeDF5YlRBSjVIaVhNZEktWTA5UVAyZENhUVdDY1UzTEJYNWtKaWM2ODN3ampqbDJienRGVld5NFdVSWdtT2pCMU5qY1h2ZlFnYXlzZmMtdlJtYkJwcXlmOUoxLVl0a3N4RG1KcExMZw?oc=5",
+  "pdf": "",
+  "résumé": "Fêtes de fin d'année &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "00ec461fe396",
+  "date": "2026-11-30 10:03",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Cicindèle fête Noël - Boutique éphémère",
+  "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSFc2LXE3NVctck9lU3V2cUMzM05NandFTUNkVzFoWldZT3lNbFlrYVpQb1NER2Zhay1JdkFLRnY3UWNGQ0tPb1BVb2lQVkxONzYzbEhvandtdTBWVHRIY3Q4S2lUYmJhWHBXWXNKTXFtT2tNcC13X2VHVkVQTFlkdTFieDc3MF9VX2c1eUE5eXdneXVndDhQdHlSVHliVUppMnJkNldoRGlYLUVuZW1oNGp2Z2NLd1otd3RuOTlqZGtJdFp0cldQRVMzV0ZjVUI3MEY2YktILXJOSDA1MXFBcEk0TnNCOXUyOFNadWowYmlIekUxYkZaOHpMd3lOYlR2UUhiSUVwT1l4cTI0ZXlJQTFlZEJOOGVtTnc?oc=5",
+  "pdf": "",
+  "résumé": "Cicindèle fête Noël - Boutique éphémère &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "3a8a6445f469",
+  "date": "2026-11-30 10:01",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Il ne vaut mieux pas les toucher : c'est quoi ces drôles de poissons échoués sur cette grande plage de Vendée ?",
+  "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcGpzZGxSMUw3akxEM2pHb3llajItMkJOcGdJZ2NSbl9yOVo2LTBSMlZ3dUdxdzFuTjAzWHhGY3F3S2drSmlJTjBJNndDODJYZEVrRmlSVXZiQWNlOG5qUzNFakl4VUVrMlRqc1JzNUFLZWhzc0NSMWtvRVBuZHN4TjF3aHppQWl4RVZTNWNPbFZMZTNRMGJlQ0Z2b2I4WDNOUzdHckR2cFlIbnoweklBbEEyN1JGaFpXZzYwaktrUzdYZGNXVFFKS1BwVGVOZ2tPYmZTQXpTODJFWU1sd0VBUGFBREpISXlaWXNORzh4M09qcWJaUDhPdWxUX0lVckdTSmRTdzdQRTlCOTg?oc=5",
+  "pdf": "",
+  "résumé": "Il ne vaut mieux pas les toucher : c'est quoi ces drôles de poissons échoués sur cette grande plage de Vendée ? &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "d7b28825ea00",
+  "date": "2026-11-30 09:58",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Granville. Une cinquantaine de convives réunis lors d'une belle soirée pour la Palestine",
+  "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNTGdETnB2dWVNLUhnRmpyMkFjc1h6M0FucDlpN1Y2U2tuTzJlWjRTVmRBZTctakVMZXl0RnZkUGk3LUtZaFdneDlWeHhVMmkxUFR1WDZWOHlvQ1lpMXBjc0FhaFRPYWtZYXdqUk5oNmtpTmFKY2RvbmlmUEhyc1NwbmNqaTRXWDdoNExpbFVzNjY4SUZZcEF1d0g3WWR6ZVBmUGhneUlhODFsUlRwSDdIZTJuNFctNXBia2J6VzBaNi05cWlTVXlTWVBsdVJTemJfdlc2VTlHYXI0TC1HRm9LdUs2b3VWWjVhMUg5V3FhQ2VlVnkwS1QtaGVORUlJTUtSWGhyNXRoVEhXVUVyUkNOYm9IbS0wY2ZiU2h6Z3FfUzhtNmFkOUk0ZHR2eENfMG8?oc=5",
+  "pdf": "",
+  "résumé": "Granville. Une cinquantaine de convives réunis lors d'une belle soirée pour la Palestine &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "c97ff947eeb6",
+  "date": "2026-11-30 09:54",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Dédicace Cyrille Harpet",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdzFqTWZzZ2VaMkFvRkQ2SE50N1RIN3BSZXg4cW5zZE0xbW9Ubm1uM2NMTWhrd1ZrUTR1R2IzbFplM0UtMExUai1lY0c2NFk0a2licDNXcVdyYjVydVJRVjNzWC1hMUkySVhsVzVHTTFaRlNBeE8xUnRveGlFWFBNdzBLZjdvRHVrWkRqYkRWb05EMHNZQWNXUnBQeFN1OERuY2Jva2N2cUd6Szl2UXhJaVM4SHJZSHZzSDlLWXRkUjBxVVBMUlY0cWdZbFkzS0FfaFhRVGt4Y2xZSnJUQ2x3RlJZZlphdFZGRk9nSnhiVzdkbGJ4NW1nVg?oc=5",
+  "pdf": "",
+  "résumé": "Dédicace Cyrille Harpet &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "a894eecf32a5",
+  "date": "2026-11-30 09:50",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Vide-grenier de l'association Amitiés brévelaises Antsirabe Madagascar",
+  "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNVDlDWHF2SWQ5eUh1TW1nZTktZnFBOTZnU0RQT2JlZ0plN3JfbnM2cTBpdmpXMVRwMml4RjRRcTU0VlpXZGl2REhINW5aOFV3NUpGaE0wN0JLanhGZGp6M21mR0VSNU01V05IVEFWQi1mQ3NyQ0RRR2pYQm81ajhjZlZ3TEt1c3dUWjVqY2lLOUVqRUNHM1ZIUHA0c3F5QkNENEk1Vkl2VE1ROE1zXzZTY3RUV3VkNnU0LXJ4MkIwQno2M09yUmRqa05WWnZ4SjdpTVBST0I3VVF0VEdBZ0ZXVnhYdC03R0pnWk9UeV9DbmFrYlFGVDNGM3JXakdhTi1Edy15MWIzbnlLZU10U3o5SWd2S2l0MmwxbkVfeWlTQXMxWnZXdXFZRy1leFhBVFd0aUE4?oc=5",
+  "pdf": "",
+  "résumé": "Vide-grenier de l'association Amitiés brévelaises Antsirabe Madagascar &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "68fb68e8207e",
+  "date": "2026-11-30 09:36",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Compagnons, suivi d'une rencontre",
+  "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObmFrSzBoRTQ3Ump5bVZrVGNHR3pHbk0xRlVBaXpHYTQ3c2tQeDJxbkJSM1k2cUZUR0EzbTdTREUwM2RPRVNodVpzdUd2alM3TVFjY2paZnE0Zk1OMjRSMElLNGtnNjFMZndvYk82OG9jTWE0dEpPS0xPS2MxTmpoM0J2MG1nOW1QeFlSdHpYd3UtckF1eFNxSktTcjB3Z1ZhR1FrZVU3MVFEWHhIQTV6NHlVVjUxVDljeFd3Q3JIOTg4UXVHMmdHcHhHTkU4Y1daT1VtTEswZVRBVlRkZ0FHbDlERjhOc0pRdlhwSVZ4SGNEOVoz?oc=5",
+  "pdf": "",
+  "résumé": "Compagnons, suivi d'une rencontre &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "1501ef303ebd",
+  "date": "2026-11-30 09:34",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Portes ouvertes Atelier Garanse",
+  "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaHJFNVhCMkJTZUFMUG5raGwwcXNPNFV1OEk0YkxDSjIxd0hiV1h6QzNVV25FbnBNaVpYTEx1QmpweUxXZlg0TXRSVGV1Ukt0Z1E5cGVkZmNmTjlYdk1DclJBeUFxeVp4RzJXZkRxa3BqazZuOWllV0tiVXoxRWV3aTlfRkNaNkhFZGVTakg5VTdMZGF5U1hZWFZCekx5dmRneVNXbDU4b1RIMGJkVVUtNkViQi1CanZ2ajFSNkF2bmpPMWNjN3Z0X3FlRVl3X0ZzZ3V1T05vVkt3Zw?oc=5",
+  "pdf": "",
+  "résumé": "Portes ouvertes Atelier Garanse &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "7b65474492e6",
+  "date": "2026-11-30 09:30",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "\" Tout ce qui est dans ce magasin, je l'ai choisi \" : Christophe Jarny lance L'Épicerie des Flâneries à La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRlFJV094elFtRkxySEt1aElLWEVZbW8wYTNsNzVJQjJHUlQtVnIyMk01MnZ0Y1BQN09uUjFQNHd5di1ZdG5WdDktOU40UUROcDF6ZXFFam9FeEhQcnZFMG9tbWhGckNJbjNrbEtjbmRjZkltcUtIcGpTWmhzVUlRTlNQNnI4VjlrbTNQd0llZkctNTlJZC1uTW1GR05fd3pFVU04OUdsVUVSalk0eEN6NktqN3V6TTFYa1B1a183ZHZJdGZGZ1QxTkdFYXVDUENYTWJpVnJlYmFKWW83eWhCNElSNzNha3lQYmdYZXd1VEozU2hydzY1QzlDZlc3NlZpeWVTdkxZZWRZZ0Y2Y3c?oc=5",
+  "pdf": "",
+  "résumé": "\" Tout ce qui est dans ce magasin, je l'ai choisi \" : Christophe Jarny lance L'Épicerie des Flâneries à La Roche-sur-Yon &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "b1ac1dc3caa7",
+  "date": "2026-11-30 09:30",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "\" Tout ce qui est dans ce magasin, je l'ai choisi \" : Christophe Jarny lance L'Épicerie des Flâneries à La Roche-sur-Yon",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/tout-ce-qui-est-dans-ce-magasin-je-lai-choisi-christophe-jarny-lance-lepicerie-des-flaneries-a-la-roche-sur-yon_65116075.html",
+  "pdf": "",
+  "résumé": "À La Roche-sur-Yon, Christophe Jarny a ouvert, aux Flâneries, sa propre épicerie gourmande axée sur les produits de producteurs et artisans."
+ },
+ {
+  "id": "988a21182032",
+  "date": "2026-11-30 09:29",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Tournée des calendriers : attention à l'arnaque aux faux sapeurs-pompiers en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOanFoZDJPTm5lVmdCZ2k2LU1leFhFZ0doVm5kTF9jcjNGNk10SVgyX0hPeVphTW11UTUxTGt4WHpYSURyb0NCSTRoWEppR2Vja2xpWl9NaHMyTGp1d2tJcktRV1lFY3kwa254TXpzWkdobVp2UXRrM3JETFFwYzRHeHhJUVVqNERZT0JKZUNfbFZ4SXVqNTB2VkdudE5BQVhnb0RFV05XQ3dpRmlRS0xLMjc1MGZYUXBOTFFldEdNcUg?oc=5",
+  "pdf": "",
+  "résumé": "Tournée des calendriers : attention à l'arnaque aux faux sapeurs-pompiers en Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "b007fc59323d",
+  "date": "2026-11-30 09:28",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Jacki Leclancher",
+  "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM1dZbkltMG5SQ0VHZHh6aFZfSldqbmxVU3pIMlg0MWx2V3J6TDRIUWxPbzVkVUZjZmpaLVZyX1dtdmV1ME4zeEM4ck92emUwb1kzUGJaeW54UEU0Q3IzYWg5aHBFbmRLeTdadXpMYW9HSUQ0V2xyN3JWVk1LcW1zUXlBQ2xoRGpfQUZFMHBMRjdaUmY4eEFsOEJzdWpGT0xXT0lDRHhoTURHMzY1RXVYQjZCQmRJcTVMWmZwNUR2NmhyYTZ6VTlidGRnQmFSNjlqRnNEQw?oc=5",
+  "pdf": "",
+  "résumé": "Jacki Leclancher &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "489434e4eeae",
+  "date": "2026-11-30 09:28",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Compagnie Athénaïs : La chorale Éphémère",
+  "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOeWNJLWJVUmdWUF9YOU82eTF4QVBxanNvVWJMVW04a3VQRFlZQUJCY20yNTJHRGw5dTFCRDY0WFdISEUyMloza0ZmSVQtZUtxQThJejFyaGdCQVJaYU43eGZCUHNWeWl2MjRMUlQwRHZ5M0t1N29RM1VPWjhySkptZUl4QkIxalBwUE5KZ3RHTFlGcFFCMU9iczJTMFQ4aDhiSFYzVEdlTFBrZ0VlZk1nTWpBTUV1RGxtd1BPV1o4WnQ5ellBamJTWDladHYwV3RseVZYTmVDeG1CYjU3cWhHa3pGeHd4WERPWVBoOUtJVmNtenU3SkRSekpQbGJzcVNNVE1TdkhOdEhIRUlhVFNBaDE5aUU?oc=5",
+  "pdf": "",
+  "résumé": "Compagnie Athénaïs : La chorale Éphémère &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "a90141c3ab41",
+  "date": "2026-11-30 09:20",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Yvignac, mille ans d'histoires » - Par l'association Familles Rurales",
+  "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPd29CX3RIb3VMN3hrdXpHZkFGVHdQOXdlRzg1OGllOHEyeWRZQmJnOXFGT3RJRFZwU1B6TVBqbVBiaEI2dUJwbUZ4VVlmZTF1WFR5S3FBU0RUdllkdHhtQS1HQmlieU5PREtPdDRLOG9LdF9KTDIwbFVrdllPeEhxazNNS2V4bV9DYVZZYnU0ZHROM3Frb01LRVBKLUJadVBGMk44YmZyVGVCYWV6TGZybVBiNnBtSUx1X3JXbEpiQzVVdTFyMGlSX05JRkExbGVBcTF6QWpqaVdoM0xIX3R6b2ZCVnZIbDFWZ0piTzhXd2FKVGs4V0pHdlRjRkxuaXFaZTZuemJyVzVoTWZSdVgyYQ?oc=5",
+  "pdf": "",
+  "résumé": "« Yvignac, mille ans d'histoires » - Par l'association Familles Rurales &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "b9826eae0252",
+  "date": "2026-11-30 09:16",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Café rencontre avec Kazy Usclef : MUR dédié aux arts urbain",
+  "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNXzFfT0ROTHVYUU5wTmJISFFWNkVPTTF4cnY5WFFsS01KUWstWENEX2tsbXRXaDZOSk8xQW51ZEhOQlpCRVBFNzZTWk5KNWZqUkI4WERzRDBxRXlHMWJ4R3JSbEdFazlNaHEwNHFFNkZXM0l5NzlkV0NBX3JBUXRDd3BMRU4tZDc3UDRDdDhVaWZtRDBsaEc5ZWZtck9ocUZqbDYzZGVZbVdLSWppUVJ5QU50QXE3Yk5iaUUyS3FZR1JDdmRKaFJRU3N6MmpSV1JXNjFTdjZVSFpDbmdLTnVmX0Q2Uks4Tk1VSmdNdERZMmQ3bm80SVVTYno5N3htOXJuekZ4cGVTVUNJbkFoTnJpaEFJRHRRMWZvTWgxQ3RRSWRmWGtNQXdrYzVkd2gxTWp6MGVFRDNlVk5YMmlST0pmeExDWFZ0Zw?oc=5",
+  "pdf": "",
+  "résumé": "Café rencontre avec Kazy Usclef : MUR dédié aux arts urbain &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "4385fbc84097",
+  "date": "2026-11-30 09:12",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Salon du livre jeunesse",
+  "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXZWQXU2clRVcGt0NUpSOVV5Y2R0YlR6bF81TFNMaGYyUzBFVGRzRUlYT0RpVF84TjFWQnVJSm1JYUlhNG1QWEVuVnA0VEprMVppZDJISmhqTUZEZXRDME4yVTdJMDRZbFA5Rk1IWjlMVUozQTBObV85eG9SSmFXaWZFNkJCbTlUUFVPbjluNktKMjFMb2xNbjlFdlJrRVUyWloyU2NwbTgwQjA?oc=5",
+  "pdf": "",
+  "résumé": "Salon du livre jeunesse &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "60916e9f4c32",
+  "date": "2026-11-30 09:02",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Quatre accidents mortels en 2025 : les autorités de Côte-d'Or rappellent les règles de sécurité à la chasse",
+  "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdVZWamtCdTMyRkJLQVlOTVBZLThOOTVfLXFmU0VDM1l0Q0doNjByZEt0U3ZxOFlsMlpvd3Y2QTBEV1NyVVgyWnlYR1BrZlRJOUVJcEN3RHdsMHo1LVk3eC1ZZ3VUb05SZWx3QnJTNFozSkFHbUNxUUZBUTFybHNQcndqT1hQUmNnUHB0SGlpQV96bWJhd0tXUktRTWVBdFA3dEVrV3lWRElWUHduNlZSTkxpYUJTSl9hTnBaNFd2WlF6czZhZXNlZUFpeEdhUkI2b2FoY1d2T2otSmdMLS1BVkdGX2xWNVY5ck01MlpRVlM4dVd4Rmhrak9teV9Ib2dSWGt3?oc=5",
+  "pdf": "",
+  "résumé": "Quatre accidents mortels en 2025 : les autorités de Côte-d'Or rappellent les règles de sécurité à la chasse &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "9be1230b5720",
+  "date": "2026-11-30 08:55",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« En cas de doute, ne payez pas » : en Vendée, le Sdis alerte sur de faux pompiers proposant des calendriers",
+  "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPejVCSC15bklMU3B3djNrT19EeFVWcG9hUHZ5VC05elNVRE9GZDRKVjg1el8yREpIWml4U1EyQ3hHaUJKeVo1NUY5ckhjV2dnZmdSLXFvenNsMzFZVmtxaVBYYzA5Tl9oRGxGTzAyTnR2Mmx4WExVQTV1R24tWFVYSFpaX0Fmazd3UlNDbktESUlJZk1ZNTZ1NmE4TW1mYWJoeHdleVRtVVNRamJwVWZyZ2w3Q0V4Ylg1TWZzMkVWV1QxUFVWUUJkMXNTMFNTVGpnWk5BVldfR2JXU3M?oc=5",
+  "pdf": "",
+  "résumé": "« En cas de doute, ne payez pas » : en Vendée, le Sdis alerte sur de faux pompiers proposant des calendriers &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "9be1230b5720",
+  "date": "2026-11-30 08:55",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "« En cas de doute, ne payez pas » : en Vendée, le Sdis alerte sur de faux pompiers proposant des calendriers",
+  "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPejVCSC15bklMU3B3djNrT19EeFVWcG9hUHZ5VC05elNVRE9GZDRKVjg1el8yREpIWml4U1EyQ3hHaUJKeVo1NUY5ckhjV2dnZmdSLXFvenNsMzFZVmtxaVBYYzA5Tl9oRGxGTzAyTnR2Mmx4WExVQTV1R24tWFVYSFpaX0Fmazd3UlNDbktESUlJZk1ZNTZ1NmE4TW1mYWJoeHdleVRtVVNRamJwVWZyZ2w3Q0V4Ylg1TWZzMkVWV1QxUFVWUUJkMXNTMFNTVGpnWk5BVldfR2JXU3M?oc=5",
+  "pdf": "",
+  "résumé": "« En cas de doute, ne payez pas » : en Vendée, le Sdis alerte sur de faux pompiers proposant des calendriers &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "da7f297c2e3b",
+  "date": "2026-11-30 08:55",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "« En cas de doute, ne payez pas » : en Vendée, le Sdis alerte sur de faux pompiers proposant des calendriers",
+  "lien": "https://actu.fr/faits-divers/en-cas-de-doute-ne-payez-pas-en-vendee-le-sdis-alerte-sur-de-faux-pompiers-proposant-des-calendriers_65116023.html",
+  "pdf": "",
+  "résumé": "Des faux pompiers profiteraient de la traditionnelle tournée des calendriers en Vendée. Le Sdis alerte et rappelle comment reconnaître les vrais et quoi faire en cas de doute."
+ },
+ {
   "id": "a7e94bacbb08",
   "date": "2026-11-30 08:45",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -270,6 +540,16 @@
   "résumé": "Manoah Dumont s’offre un premier titre de champion de France de judo et frappe à la porte des Bleus &nbsp;&nbsp; Charente Libre"
  },
  {
+  "id": "a06b95dd0d12",
+  "date": "2026-11-30 06:01",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "ATELIER OBJETS EN VIE",
+  "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWVFrQU5Ka2NKQ3N3ckF2ZTl3WDRISExlRUJTSkpTZk85TWcwTU9OVDdGWWJmc0VRbHd1UVE5c1F6dnU0VTVLeXNVSmxZdUZfOGN3TjJnZXFGdlJia09RUVFxd1FnVnZvQldiZmg3Q1JmQnpab3prUUM4RVkxSTFFOGRKYUkyMjlaRDN6elVEdlpXWGhjcTNqZnNXMVptcGJ1LWoweU5tYjdIc1FkTXd3Rk9BRkhVZDdzc1E?oc=5",
+  "pdf": "",
+  "résumé": "ATELIER OBJETS EN VIE &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "618eae496e1f",
   "date": "2026-11-30 06:00",
   "source": "Google News — La Roche-sur-Yon",
@@ -328,6 +608,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQd3FLTWJpM2tldDRZbldkQkZnVF9pbzRzRTZnT1ZKTXVNRkNsWDVoSm5RTC0tMGc1Nm5BckNST2hIYjdKSnR5dGFNVnZSajd2TlJYOTdONXlBaWRjZC1IdkN4aGRPWDMtVGpsdVdpTDUzbHRGeVgyLVVuV29VenVjdGxiRjc5TXc2MVRMMm8wanl4UzhHUGxFMFVEa2ZXUVU1TGVhVHBzVXVDdWI3b21uN3hMSFRncmJ1Mk5VcWNVMXViZTVxM1RwMTBzeEtRREpQbGZjaUxtSlB0X0g1WkZ1dlZQRDR1bnNPT1Y5WjlPTzlDNmtHMEgyb3pyWkRoZFVydXRqRW43em00MGdEZmlVQnpSRjJBWDkzR2ZmbmxJYy03anc?oc=5",
   "pdf": "",
   "résumé": "Aubigny-Les Clouzeaux. Les animaux immortalisés par l’atelier Coloralo, à la salle Pol’Arts &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "30bcba35f267",
+  "date": "2026-11-30 05:28",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Saint-Fulgent. Réduction des déchets : 39 entreprises engagées",
+  "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTzhBOFJoR2JYWWJOMm9NNUxXbVpBcVV3MmVmbHJJWmRncUZueERsOWd3WjZyUDJNd3J3ZmdPaHJvMFh4aHdnRkFzVFVjV3d4SWl5QzJuVW9mUk1ZSDQtbFk5UHZRMVVrd3EwSmtiM0x5SHZyQjNQZWhWNUJ1d3lEVzJXQ2RfM2oxUGxSRC0xLXc5c295NXpWY1N0bjVUdUlrQVVVM1ZfM3NHSWtuaDVORkJNck9oTS1ZT1BNS1hIZU5RblAyTV9zaXB4eEVwSkZEOFU3bEFGLTg5c0JQTmFBbGN0djhzS3pPWnhsYjFFTVhVZmc?oc=5",
+  "pdf": "",
+  "résumé": "Saint-Fulgent. Réduction des déchets : 39 entreprises engagées &nbsp;&nbsp; Ouest-France"
  },
  {
   "id": "45e3ff808ad4",
@@ -920,6 +1210,16 @@
   "résumé": "Soirée de Noël &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "a4d35446fad0",
+  "date": "2026-11-29 23:36",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Marche de Noël artisanal",
+  "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQzlBUmN1dEtQYVJJUTJIcmdheHc2LXVQVTBVNGtuRWVvejZwamhUTEd0b2pjOE5QNFI4UTFuX0hVUWFCWFhhYWpZT1ZhMkVoWnVsMWdrYVZzZ08tcG9rSjNuQ2VMWkV5alV5dXdYZTJjRlZzQlBmTmY0VV9ta210WDhKa2o5aGQzZ1U0bWV5a2Nsd2dpbk9IYm5IODdRSWtucVI2aFZ2eWU5NDJMa3E5WGFlcGxPNzRKNmR6WjR2T19DYjBNRVpNMkRYODNMWHllS1F0aE1HbGIycmo3R3BtRXdGdUIycGk3SkdJ?oc=5",
+  "pdf": "",
+  "résumé": "Marche de Noël artisanal &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "903a99d5fa7f",
   "date": "2026-11-29 23:35",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -1030,6 +1330,16 @@
   "résumé": "Tennis - Pro A. « On se maintient in extremis mais ça passe ! » : La Roche-sur-Yon se maintient sur un nul face à Cormontreuil &nbsp;&nbsp; maville.com"
  },
  {
+  "id": "beb158f0992c",
+  "date": "2026-11-29 22:57",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Tennis - Pro A. « On se maintient in extremis mais ça passe ! » : La Roche-sur-Yon se maintient sur un nul face à Cormontreuil - Quimper.maville.com",
+  "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQkJOTFpCSEtINDBSakpwZkNRbXVybmE5M1laVG1lbURzTk1KRWFOVGNWRlBXbE5qdDdWLVpHYk0wTHdNS3EyUUpiTXhiT3g5NFFXREw1c1FyUDlobXBNUTR0MnVxVkxDejdjNXQ3dTdodGRjX3pwaTJUTHdUUDExZlplZ1dfVFpzNmhfNkFpTkJQZHRCVFpwd0VONnhjdHdQSHktNFlXcFpiQ0U1TUxNR2JqUHBPUF90Q2VBQnc4SlBqNC1HaEpyb1lDREpFT0RfNDByTnI2eGNiWkNSX1MxVENCNi1kV2RaVWhIUFFUQ0hsNWJBa0JiUk9MR0EzZjRvVUNiV0ZFeVlVa0FqY2c?oc=5",
+  "pdf": "",
+  "résumé": "Tennis - Pro A. « On se maintient in extremis mais ça passe ! » : La Roche-sur-Yon se maintient sur un nul face à Cormontreuil - Quimper.maville.com &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "1bcd43ce92c2",
   "date": "2026-11-29 22:29",
   "source": "Google News — La Roche-sur-Yon",
@@ -1048,6 +1358,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa0dsSUJlWllrcUw4T2hFU3NmMnF3WWVkUkc4NE9ZcnlnaFF0RDVQc3hXR2J1T1d6Z2NQdzYwT3RyVzVHQ2V4X09PQ1QyV0xNRDBDdUJNemRYQVk4WEg2VGhOY1RhdzE4THlnSWloM1QtWDVRcGZOOXZFaENaVm5FMGF2OGZHcW9TM1NhTm51bHlJSEpVd2FSemxfYlRkQ3ZWbDEtWTM0bEF1bnpBY2NMLUZhMEoyVmczYkxwZjBUbXR6NW1wVEppSHRvRUhfR252R1FFRDdCc2hkSzEyS3lybEdNaHF5OG5xMVI2bE11MllmNEdTZ2VEVmZzckFsZDlicUE?oc=5",
   "pdf": "",
   "résumé": "Cross-Country : « Je voulais me faire un beau cadeau » : Théo Rageot, sacré champion de Vendée le jour de son anniversaire &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "ec395919ebc3",
+  "date": "2026-11-29 22:29",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Cross-Country : « Je voulais me faire un beau cadeau » : Théo Rageot, sacré champion de Vendée le jour de son anniversaire - Quimper.maville.com",
+  "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb0FOVWVhRTNzbm1EeTQtVGlhVkppMFFsLTJ0VlBSSzhWZ1hKRDVzTUdCYmVocDNGdHVhbzE3YXktLXJqVVdUQjJOVHd1Y3lLXzJpWkp3b2xiUjdIVWJDTncyMERHenBpWE5QRHppbHIzYUwzNC1MeGNxS2gyZDg4dTh3VkNsOERQVEdORzFKLTE2U0Q4cDF3em4tS3hUU0JsT0U5UkZ6Q2gzM0czWXBfem11YTJmbGstUmFINURGWWFFQ2FZT21TY0FuMGZJTDI2U25sUDdWSmR0NjJyVXRvSjFpRjE3M1FBTy1pZFlRLTN0Wl8wUTBkU3JpTW9XUjhCZWhwaXRSQzZRMnM?oc=5",
+  "pdf": "",
+  "résumé": "Cross-Country : « Je voulais me faire un beau cadeau » : Théo Rageot, sacré champion de Vendée le jour de son anniversaire - Quimper.maville.com &nbsp;&nbsp; maville.com"
  },
  {
   "id": "685fa2913416",
@@ -1610,6 +1930,16 @@
   "résumé": "Loto organisé par l'association de don du sang &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "c2b6285fb65d",
+  "date": "2026-11-29 10:42",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "\"On n'y est pas\" : face aux drones et à l'IA, l'armée française n'est pas encore prête… mais monte en puissance",
+  "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRVZ4by1GRVQ1UjZQVHBBRkRyajNkejZkT2cxSTZzR1lTTlF3ZG1TSnNTVEZUNlJ4ZmRpQ1ZnRkItbGV5eVVpX19wZDdvQUpMREN5V284RGNPQmFqTEtJTFJ2TlhWMkp6NEZ5bFpwd0RTYTM4bEVXZDBfdHVOWjRrWFRoazVISkxjU2RNZlFDMHZUZXV6YlZ2ZlRjWkx4VUFJWVRYWmpNMXAtMFNDUUVwMmRFZ2gzWXYxOTNmVXpaaGRDeThqNkFnalowMzE4eEp0STBKbWJrbnc?oc=5",
+  "pdf": "",
+  "résumé": "\"On n'y est pas\" : face aux drones et à l'IA, l'armée française n'est pas encore prête… mais monte en puissance &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "ba567be4db2c",
   "date": "2026-11-29 10:39",
   "source": "Google News — La Roche-sur-Yon",
@@ -1808,6 +2138,16 @@
   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQ0I2NzRRMm1hMF9BakwzWFVvQXp2OXo1ZjBEaHRZV0ZVSnU0TGxSSDJDMEFtek1JYU1qaXhXNEZiVkN3SDQ3SHBad1hpLThvZFZJZVVDb2lLdEt1N2ZzTVJoVnU0MkdGd21iOS1SZTd0bHgzNmJJQTZtY1FhQ3Jma25zSklyZjFfbDkxdDA2VkdhMWlidjhqMlZsTldEMGFSUkxRX1RkaTVpbF9MTXdOelg5WUJveXJhSjhZdjNjQzJha0VBR0dFQmFFSVpleVc0UUFUV1BWaEtRLTlvbURPWktOSnhaeEJxMFdrREs5T3RIUlZkTFlscEd6SG0xTWNTYTZVX1FZdU1VdUNyNUtJWHFiTFUwdm5XZzk0?oc=5",
   "pdf": "",
   "résumé": "Coupe de France. « On a atteint l’objectif » : l’US Concarneau sera bien au rendez-vous des 32es de finale &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "5d00c5f4fafe",
+  "date": "2026-11-29 06:08",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Face à l'absence de la seule médecin de la commune, cette pharmacie de Loire-Atlantique propose de la téléconsultation",
+  "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPLXBmNVd4emw2eGFKaWhSVTBNOXRZSl9iN2JHNWpjaUNUOU1yMXp0cWs1eEVOc042djFWbGdXT2lmRTYzVy1lYnNrRm9rWk5sLS01em9VMXlRXzZJcFFwdFAyMEFRREkyejhBLWVwVVFqY3R4OWt5bG4yQk9QQVRJVFA5eDVYaUZFMDgza3oxaFloQzRQbDlIR3dEMlR0M0Z6bUs1WFo3MTBCdnNTQjVqQ3gzVlEzTFpHV2pMU3ZXT1NlOHY1XzlzNFlEWEpFY1ZKVEF2dFIwYzRNSEN5NFk3VmZQUEtEbzlzakVfcm1fVXdhd1NpcWdpQ0hRRTR3cjJZN2wxRmdBbnpnTGVqNTJyU2djLUhZQQ?oc=5",
+  "pdf": "",
+  "résumé": "Face à l'absence de la seule médecin de la commune, cette pharmacie de Loire-Atlantique propose de la téléconsultation &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "334377de8438",
@@ -2360,6 +2700,16 @@
   "résumé": "Judo - Championnats de France première division seniors en Vendée. Joan-Benjamin Gaba en argent, les résultats de la première journée - Quimper.maville.com &nbsp;&nbsp; maville.com"
  },
  {
+  "id": "93bd57cbb24c",
+  "date": "2026-11-28 19:29",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Judo - Championnats de France première division seniors en Vendée. Joan-Benjamin Gaba en argent, les résultats de la première journée",
+  "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNZGxocTFUMDhfNkxlcmFRSG9pempJZDRibHlVakppYjNzNWxaRENUSVZqcFlBakhWM1oxeUFObWMyNEZoLUVFNHRwMjhQdzA5RnpvQk9hUW1ZWldka3NXMklJUmU0aW1jNjVoeEZaemNLcmtwZ3JXQnpJVU1xaXJKTEo0NzJRazczUnZBSFJITVlhZElYZjdVMUFwakNDUkVSTmxKQTJ5N1hndzlQV2E1VVdpRjh3eDQxMmQyZUpmbVB5M2ZoNkpDQWtDb0I1NERpNE9BOEtQTkRuMjZZOWVtNWhtREF0Qkg1LXEtMmVzNWZxSkpBR1dHdzU4U2s2WWhNOGllQzBXOS1IM2hJM2tTb1JNLTI3R29jRk9ZYlJmQUJTX0h1?oc=5",
+  "pdf": "",
+  "résumé": "Judo - Championnats de France première division seniors en Vendée. Joan-Benjamin Gaba en argent, les résultats de la première journée &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "6b556bbb048c",
   "date": "2026-11-28 19:20",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -2858,6 +3208,16 @@
   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZnJ6Ri1DU250MjZzNk9qSnYtTVRaUjBpbnpwaEV3NVgxZlpobzR3S1hCWnFkYzcwd1hCSFRBc2FmNWJJNUU1MHRyclYtRzRsSjMzd3VLS19mWFoxUEdESk4tTklqX3V5UGpCdTFocHpwYWItOWE5dkp2WHN6R28zREN5WmQzb2hiRWVXN0lfZ2VHU3oxZkZ6YUtrRnpJUjlwX1prNWJHaGNQcTRTaVNyb1BiNXNXd1gzX0xON0R5eW54ZzhVUFRQblRiRXYyb3JzMzZaVEdjUjFxMjhUWmFNQVdwRWJvRGFzcEVJMl9weVMtVkhPal9DcXdXNEM2QmJTVmNacFRjSVQxVHhWZ3pGQlV2ZWpfTFpVUExQMw?oc=5",
   "pdf": "",
   "résumé": "Judo. « Ce n’est pas une désaffection » : pourquoi les internationaux sont-ils absents des championnats de France organisés en Vendée ? - Quimper.maville.com &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "79f5eb1178e7",
+  "date": "2026-11-28 14:13",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Judo. « Ce n’est pas une désaffection » : pourquoi les internationaux sont-ils absents des championnats de France organisés en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQeGxIMklPX2hfN2VGRGZidjBXd0E4NVExV3FVc0FnRjNBaWpILXl1LXc0alFfMmdxR1RGX0F3ZEcwdjcwdWxCN0Zpb3RhNld6Z3I0UEh0bzdFYnZFdnFuSmdlbFlUcXJZZjFnZUdWRW9OT2RqMGxOelR5Y2E0TmxzSHFxWDZ2d3YwMlI4ZXFDVG9WcTJmbFZwcVFlWndVSWZEbkJxV3h6Uk9xY2ozT0x1NjUwbXJkME5Ib1dGX2IxRGJtbDBNQTdUM1ZQODhqbFNGcXVOeFhjUHlsVFFSVTA1dWd4UjRzSlA1UmwyY0ZKaW1oY0lFRExGbDZFRndSTWtzUkhZOGs5MVNDMWR5MVJQaHNaNHB0Nzg0NFlzNjk0ZnQ?oc=5",
+  "pdf": "",
+  "résumé": "Judo. « Ce n’est pas une désaffection » : pourquoi les internationaux sont-ils absents des championnats de France organisés en Vendée &nbsp;&nbsp; maville.com"
  },
  {
   "id": "ee39a63df2b0",
