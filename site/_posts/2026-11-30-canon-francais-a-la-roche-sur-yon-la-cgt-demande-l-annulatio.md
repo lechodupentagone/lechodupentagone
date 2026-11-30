@@ -1,13 +1,21 @@
 ---
 layout: post
-title: "Canon français à La Roche-sur-Yon : la CGT demande l'annulation, la Ville s'en tient à la décision du préfet"
-date: 2026-11-30 14:02:20 +0100
-categorie: "Société"
-rubriques: ["Société", "Municipal", "Vendée"]
-source: "Ouest-France · Angers Info · Angers Info · Ouest-France · Yahoo Actualités · Public Sénat · Le Canon français · Change.org (pétition contre) · Change.org (pétition pour)"
-lien_source: "https://www.ouest-france.fr/pays-de-la-loire/vendee/apres-la-validation-par-la-prefecture-du-banquet-du-canon-francais-en-vendee-lassemblee-des-luttes-souhaite-manifester-51f38d5c-e74b-11f1-bd4e-6f30b8f49e21"
-image: "/assets/visuels/2026-11-30-canon-francais-a-la-roche-sur-yon-la-cgt-demande-l-annulatio.jpg"
-video: "/assets/videos/2026-11-30-canon-francais-a-la-roche-sur-yon-la-cgt-demande-l-annulatio.mp4"
+title: >-
+  Canon français à La Roche-sur-Yon : la CGT demande l'annulation, la Ville s'en
+  tient à la décision du préfet
+date: 2026-11-30
+categorie: Société
+rubriques:
+  - Société
+  - Municipal
+  - Vendée
+source: >-
+  Ouest-France · Angers Info · Angers Info · Ouest-France · Yahoo Actualités ·
+  Public Sénat · Le Canon français · Change.org (pétition contre) · Change.org
+  (pétition pour)
+lien_source: https://www.ouest-france.fr/pays-de-la-loire/vendee/apres-la-validation-par-la-prefecture-du-banquet-du-canon-francais-en-vendee-lassemblee-des-luttes-souhaite-manifester-51f38d5c-e74b-11f1-bd4e-6f30b8f49e21
+image: /assets/visuels/2026-11-30-canon-francais-a-la-roche-sur-yon-la-cgt-demande-l-annulatio.jpg
+video: /assets/videos/2026-11-30-canon-francais-a-la-roche-sur-yon-la-cgt-demande-l-annulatio.mp4
 ---
 **À douze jours du banquet du Canon français, prévu le samedi 12 décembre au parc expo des Oudairies, l'union locale de la CGT demande au maire de La Roche-sur-Yon, Romain Bossis, d'obtenir son interdiction. La Ville, qui avait rendu un avis défavorable, estime qu'elle n'a pas de raison de demander l'annulation si l'événement respecte les règles. La préfecture a autorisé le banquet. Des collectifs préparent une journée de mobilisation, pendant que des soutiens défendent la tenue du repas.**
 
@@ -38,16 +46,5 @@ Le 28 novembre, environ 2 300 opposants, selon les autorités, ont tenté de blo
 ## Et maintenant
 
 Le Canon français se rend à Vannes le 5 décembre, puis à La Roche-sur-Yon le 12.
-
-**Sources :**
-- [Ouest-France](https://www.ouest-france.fr/pays-de-la-loire/vendee/apres-la-validation-par-la-prefecture-du-banquet-du-canon-francais-en-vendee-lassemblee-des-luttes-souhaite-manifester-51f38d5c-e74b-11f1-bd4e-6f30b8f49e21)
-- [Angers Info](https://my-angers.info/11/24/vendee-une-manifestation-et-des-concerts-organises-en-opposition-au-banquet-du-canon-francais-a-la-roche-sur-yon/202441)
-- [Angers Info](https://my-angers.info/10/31/la-roche-sur-yon-la-venue-du-canon-francais-divise-la-mairie-soppose-a-son-banquet-du-12-decembre/200301)
-- [Ouest-France](https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/la-prefecture-autorise-la-venue-du-canon-francais-a-la-roche-sur-yon-la-ville-espere-que-ca-va-bien-se-passer-c03a547c-e4f7-11f1-afa7-9a0bb82a33d1)
-- [Yahoo Actualités](https://fr.news.yahoo.com/sport/apr%C3%A8s-affrontements-au-banquet-canon-115658435.html)
-- [Public Sénat](https://www.publicsenat.fr/actualites/politique/banquets-du-canon-francais-il-ny-a-pas-de-risque-de-trouble-a-lordre-public-assure-laurent-nunez-qui-reste-toutefois-vigilant)
-- [Le Canon français](https://lecanonfrancais.fr/banquets/la-roche-sur-yon/)
-- [Change.org (pétition contre)](https://www.change.org/p/la-roche-sur-yon-non-au-banquet-du-canon-fran%C3%A7ais-aux-oudairies-le-12-d%C3%A9cembre-2026)
-- [Change.org (pétition pour)](https://www.change.org/p/maintenir-le-canon-fran%C3%A7ais-%C3%A0-la-roche-sur-yon)
 
 Source : [Ouest-France · Angers Info · Angers Info · Ouest-France · Yahoo Actualités · Public Sénat · Le Canon français · Change.org (pétition contre) · Change.org (pétition pour)](https://www.ouest-france.fr/pays-de-la-loire/vendee/apres-la-validation-par-la-prefecture-du-banquet-du-canon-francais-en-vendee-lassemblee-des-luttes-souhaite-manifester-51f38d5c-e74b-11f1-bd4e-6f30b8f49e21)
