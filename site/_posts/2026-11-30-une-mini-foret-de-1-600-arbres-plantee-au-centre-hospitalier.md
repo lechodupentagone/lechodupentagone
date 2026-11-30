@@ -1,13 +1,16 @@
 ---
 layout: post
-title: "Une mini-forêt de 1 600 arbres plantée au centre hospitalier Georges-Mazurelle à La Roche-sur-Yon"
-date: 2026-11-30 13:27:09 +0100
-categorie: "Société"
-rubriques: ["Société"]
-source: "L'Informateur judiciaire"
-lien_source: "https://www.informateurjudiciaire.fr/actualites/a-la-roche-sur-yon-une-mini-foret-plantee-au-centre-hospitalier-mazurelle/"
-image: "/assets/visuels/2026-11-30-une-mini-foret-de-1-600-arbres-plantee-au-centre-hospitalier.jpg"
-video: "/assets/videos/2026-11-30-une-mini-foret-de-1-600-arbres-plantee-au-centre-hospitalier.mp4"
+title: >-
+  Une mini-forêt de 1 600 arbres plantée au centre hospitalier Georges-Mazurelle
+  à La Roche-sur-Yon
+date: 2026-11-30
+categorie: Société
+rubriques:
+  - Société
+source: L'Informateur judiciaire
+lien_source: https://www.informateurjudiciaire.fr/actualites/a-la-roche-sur-yon-une-mini-foret-plantee-au-centre-hospitalier-mazurelle/
+image: /assets/visuels/2026-11-30-une-mini-foret-de-1-600-arbres-plantee-au-centre-hospitalier.jpg
+video: /assets/videos/2026-11-30-une-mini-foret-de-1-600-arbres-plantee-au-centre-hospitalier.mp4
 ---
 **Le centre hospitalier Georges-Mazurelle, l'établissement public de santé mentale de la Vendée, dispose désormais d'une mini-forêt. Lundi 16 novembre, 1 600 arbres ont été plantés à La Roche-sur-Yon, près de la Maison d'accueil spécialisée, pour apporter de la fraîcheur aux résidents et servir de lieu de soin.**
 
@@ -32,6 +35,5 @@ Le centre hospitalier Georges-Mazurelle est installé dans un parc de 40 hectare
 L'entretien de la mini-forêt sera assuré de façon participative par les patients, les soignants et les familles. Le parcours sensoriel accessible aux personnes à mobilité réduite reste à aménager.
 
 **Sources :**
-- [L'Informateur judiciaire](https://www.informateurjudiciaire.fr/actualites/a-la-roche-sur-yon-une-mini-foret-plantee-au-centre-hospitalier-mazurelle/)
 
-Source : [L'Informateur judiciaire](https://www.informateurjudiciaire.fr/actualites/a-la-roche-sur-yon-une-mini-foret-plantee-au-centre-hospitalier-mazurelle/)
+- [L'Informateur judiciaire](https://www.informateurjudiciaire.fr/actualites/a-la-roche-sur-yon-une-mini-foret-plantee-au-centre-hospitalier-mazurelle/)
