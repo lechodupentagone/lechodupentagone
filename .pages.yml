@@ -8,7 +8,11 @@ content:
     type: collection
     path: site/_posts
     filename: { template: "{year}-{month}-{day}-{primary}.md", field: create }
-    view: { primary: title, sort: date, order: desc }
+    view:
+      fields: [title, date, categorie]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
     fields:
       - { name: layout, label: Mise en page, type: string, default: post }
       - { name: title, label: Titre, type: string, required: true }
