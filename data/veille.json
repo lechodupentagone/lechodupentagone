@@ -1,5 +1,15 @@
 [
  {
+  "id": "6f2d9f12c796",
+  "date": "2026-12-01 20:22",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Tous les avis",
+  "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQVFdSQzc0cDdDVzVFUzhTLXdQZHk5QXJ5N1RycS1pQk1rdEZvbHU1VXNKZHV6bnNGWTM1WDRuYkJLemp1SWdtZUowXzMtUVNndV8xRGxTWGM2Rzc5VFV6MERXVnZpR3g2S3BHQmFIeGF0TThzQmpxdFRNenZING1pTkVoLXV4X0QzVkpxUU5GbGZaRmpVUHh3OVo4Q3VSeDBMbkFrZk1PTmxaWnhwVlJFN1g3c0UwMkg0VnI1UFpjRGllLWptaThrNUR5clIwVHlQbXJmVllkbmgwMHhvZmxsWXlVbURjbkhTU1FrRHNGalFlS2pkaDI3RWs5OFUydkxOQ2lnc1c1RlRfdkptOHo2cjFGTW1WWlgta196S3FMbW16anlPM2c?oc=5",
+  "pdf": "",
+  "résumé": "Tous les avis &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "5ee6bf542f54",
   "date": "2026-12-01 19:58",
   "source": "Google News — La Roche-sur-Yon",
@@ -90,6 +100,16 @@
   "résumé": "Un an après sa reconversion en boulangerie, Briag a été élu meilleur vendeur de France &nbsp;&nbsp; Actu.fr"
  },
  {
+  "id": "1f4108885cb6",
+  "date": "2026-12-01 17:59",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Vidéo Pourquoi le préfet rend obligatoire le port du casque et du gilet fluo pour les trottinettes électriques en Sarthe ?",
+  "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTjlwd1p3NlBKYTgtQlF3bjZxV05QeU82dEpzby1FZ1lMdllINTZYRHlIT0txZm1XQXRqVDBkU3daaDgwVFJybXhzV0tRcXBNWFFEUXNmU005dnN3bE45TjljUTN1QjViQkpET0Y2aUtzVTZ0UE9SNjlZcUJLdFNrQXZpM2k2bTNQemxTeURGcnJhdlc0UWs5WTdGMnJ1QWNKemt3eWtUNHRCLUJWWERBbUVYZkFCeS1Qa2V1RVFmcThLR2JPU2ZRc2ZGMDJqWEJFdHFjdGtqZ2E3MWtxT3N3Uk9GWXdMNXFUaElQOTFjMnQydDVVRTRMSVBVc0RISHdxM0k3bEV3?oc=5",
+  "pdf": "",
+  "résumé": "Vidéo Pourquoi le préfet rend obligatoire le port du casque et du gilet fluo pour les trottinettes électriques en Sarthe ? &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "044b67f957fc",
   "date": "2026-12-01 17:44",
   "source": "Google News — La Roche-sur-Yon",
@@ -140,6 +160,26 @@
   "résumé": "Joël Soulard, figure de l’économie vendéenne, est décédé. Alors que la maison Ernest Soulard fête ses 90 ans, ce pionnier du canard et du foie gras laisse un grand héritage."
  },
  {
+  "id": "dad8a326b9de",
+  "date": "2026-12-01 17:29",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La Vendée pleure Joël Soulard, le bâtisseur visionnaire de la maison Ernest Soulard",
+  "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUmxzOFlUNUtTMWFCcjBER2J5X0ZGdVQ3MFJJTjV3RHF4NTlHaXB0aEMtb0Q3djNIOHRaWlg3dXUzbXJWR0FCd0k1M3FFYzZWcHE3R05SNHZhSzdYTDZzR2k2TnZPS2RLMms2TGpjWXVnZ29Ea0hVaXpKX2d1cnhkTlJDUjcxckRRZ25hLWdKeHZ3Sld5MG1yS09XbzJZWExscENUSnlPdGR3TzBzemxRUWNsc3NzSnM4R3FUNnlrN2luUDNqN242R1VOTTFVYjMwbUhQNFE2d3N2OEZmOHd3YThOcGc4QnJr?oc=5",
+  "pdf": "",
+  "résumé": "La Vendée pleure Joël Soulard, le bâtisseur visionnaire de la maison Ernest Soulard &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "dad8a326b9de",
+  "date": "2026-12-01 17:29",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "La Vendée pleure Joël Soulard, le bâtisseur visionnaire de la maison Ernest Soulard",
+  "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUmxzOFlUNUtTMWFCcjBER2J5X0ZGdVQ3MFJJTjV3RHF4NTlHaXB0aEMtb0Q3djNIOHRaWlg3dXUzbXJWR0FCd0k1M3FFYzZWcHE3R05SNHZhSzdYTDZzR2k2TnZPS2RLMms2TGpjWXVnZ29Ea0hVaXpKX2d1cnhkTlJDUjcxckRRZ25hLWdKeHZ3Sld5MG1yS09XbzJZWExscENUSnlPdGR3TzBzemxRUWNsc3NzSnM4R3FUNnlrN2luUDNqN242R1VOTTFVYjMwbUhQNFE2d3N2OEZmOHd3YThOcGc4QnJr?oc=5",
+  "pdf": "",
+  "résumé": "La Vendée pleure Joël Soulard, le bâtisseur visionnaire de la maison Ernest Soulard &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "cb920ad62abe",
   "date": "2026-12-01 17:22",
   "source": "Google News — communes de l'agglo",
@@ -178,6 +218,36 @@
   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaG9xYXFoSmdkY1lVelAzS0xiUzV6MjJKOHZNS0NhemxxQ1lhTGxZak00OHdmckxXeHZGSFl3Wi1Ya3hSRDFzdXB2WVpsZjdzNEFkTDZjTkF1UkV0RGhoRXFpX1dtdFROT1UwMlJoYkIzM1RZeHVEdG91al9ITXYwQ2tkZmpYbFoxcUZndFNCVnhndm5kMkxQYVp4eEE1Tm1lcTBtVjFMUmo4eS1Zd3VVVnBZUlNKTjRQN2NaQmVaRE5IbnJUQThPTVhWelU4Y21VRE9sampzQlpfd2JnVkFwdUh5d2VkOTh3bXpkTV9aemJ3ZzRLTXNsTHBpSmpRdzhBMUVZX2M2QUlFOWc1a1AxLVg0UTY1Wjg?oc=5",
   "pdf": "",
   "résumé": "Espace de création, festival Papelard, l’art s’imprime sur la ville de La Roche-sur-Yon &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "32f1cbaee00f",
+  "date": "2026-12-01 17:19",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Avec le festival Papelard, l’art s’imprime sur la ville de La Roche-sur-Yon à la Gâterie",
+  "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaG9xYXFoSmdkY1lVelAzS0xiUzV6MjJKOHZNS0NhemxxQ1lhTGxZak00OHdmckxXeHZGSFl3Wi1Ya3hSRDFzdXB2WVpsZjdzNEFkTDZjTkF1UkV0RGhoRXFpX1dtdFROT1UwMlJoYkIzM1RZeHVEdG91al9ITXYwQ2tkZmpYbFoxcUZndFNCVnhndm5kMkxQYVp4eEE1Tm1lcTBtVjFMUmo4eS1Zd3VVVnBZUlNKTjRQN2NaQmVaRE5IbnJUQThPTVhWelU4Y21VRE9sampzQlpfd2JnVkFwdUh5d2VkOTh3bXpkTV9aemJ3ZzRLTXNsTHBpSmpRdzhBMUVZX2M2QUlFOWc1a1AxLVg0UTY1Wjg?oc=5",
+  "pdf": "",
+  "résumé": "Avec le festival Papelard, l’art s’imprime sur la ville de La Roche-sur-Yon à la Gâterie &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "32f1cbaee00f",
+  "date": "2026-12-01 17:19",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Avec le festival Papelard, l’art s’imprime sur la ville de La Roche-sur-Yon à la Gâterie",
+  "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaG9xYXFoSmdkY1lVelAzS0xiUzV6MjJKOHZNS0NhemxxQ1lhTGxZak00OHdmckxXeHZGSFl3Wi1Ya3hSRDFzdXB2WVpsZjdzNEFkTDZjTkF1UkV0RGhoRXFpX1dtdFROT1UwMlJoYkIzM1RZeHVEdG91al9ITXYwQ2tkZmpYbFoxcUZndFNCVnhndm5kMkxQYVp4eEE1Tm1lcTBtVjFMUmo4eS1Zd3VVVnBZUlNKTjRQN2NaQmVaRE5IbnJUQThPTVhWelU4Y21VRE9sampzQlpfd2JnVkFwdUh5d2VkOTh3bXpkTV9aemJ3ZzRLTXNsTHBpSmpRdzhBMUVZX2M2QUlFOWc1a1AxLVg0UTY1Wjg?oc=5",
+  "pdf": "",
+  "résumé": "Avec le festival Papelard, l’art s’imprime sur la ville de La Roche-sur-Yon à la Gâterie &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "3035f64e4ff5",
+  "date": "2026-12-01 17:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La France face à ses prisons : et si on é-cheangeait nos regards",
+  "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaTRVRWdCZmxKMkNNcjdrUW82VWRoN0FPSEs2dXB3TzJIRXB0TmpQeUZfV3RjV2xpR3BZa0ppRFdSOEM0aW9MOWtYQUNBNXp2dngyWDBfY2I1RUxfQlVLamdWQ29FbmdURlZIT0w2c21oRS1oSmw5NFF1ZmlYOWw2R3JsYlpLaS0yUnc2VU8ySFdvX24xZnlGMWJ6eWJRZ19xTjJ4ZGdUNmlGMnRndlVkdDhTbEQ4YzVsQkU0YWR6NDZzaGhiWFV6bWliUTBrNGUtODQ0SElHZlZkQnNtQXUyckU0eXBWNDZuMERnSTJaY3ZfaEdRVk1hLW1zWVJyd1RHeUROZHBsX3ZIUHhCSkRPSUNR?oc=5",
+  "pdf": "",
+  "résumé": "La France face à ses prisons : et si on é-cheangeait nos regards &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "a28907a43be8",
@@ -1560,6 +1630,16 @@
   "résumé": "Le chantier de la résidence Canopée démarre à La Roche-sur-Yon. Ce projet intergénérationel accueillera des seniors, des jeunes actifs et des Compagnons du devoir."
  },
  {
+  "id": "160f51d66e42",
+  "date": "2026-12-01 06:16",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Montaigu-Vendée. 36 naissances et 88 nouvelles familles",
+  "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnVBb3c0UmtRbzNWUUJZakdJR2FRcTJRUkFPdlI2SXQ0U0VyV1dJNGhybTR2Q2ZYQlVWTGI3ZkxmYTBGR1NBVGFCa2hSWWVuSDFTYkRONFh0alZMTF9XRTY0Y0xSa09ET29aa3RUS0lYXzdHNFJiY3A5TTZwMWRnUFAwck9ZS0MtZU03VE1RbGJPOHlYSUFtWEtORFI4SzQ0eEc3RDQ0MzZtcTVuSmdOS2QwQmNEMjFKaXZsbQ?oc=5",
+  "pdf": "",
+  "résumé": "Montaigu-Vendée. 36 naissances et 88 nouvelles familles &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "440b33ed1181",
   "date": "2026-12-01 06:15",
   "source": "Google News — La Roche-sur-Yon",
@@ -2438,6 +2518,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdjV5OGlDdmhHLU5JNDdmNjl0VjJPOGVIcy1OeDRYQjVDMUtMR3BNVlRQVThSZEdXdDNRVFRYWlBhVEREOVdzckxqcUtiRTQ3eVZsdVlIeFZPTzJ0YmtJMGlKQ2R2YVAxT3VnWW92dHZRSWEwbjBqSUtvNDY0Q1ZTa2hXZGZ1X0tsRHR4aTBnWmpTUWpwMXFsRmFVYlhHY1ltT01Ub1BtTGZEMEVSWGpXdVBuYWRQUHV1VnJFV1dnbTdKUDE1ME9WdS01dmZnWDBVSVFJRzNMRXNOVHhITE13UUpUd3FIRk5CVTZFdW9rM1o?oc=5",
   "pdf": "",
   "résumé": "Dans ces communes de Vendée, il n’y a eu qu’une seule naissance en cette année 2026 et c’est historique &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "ec2fa277594f",
+  "date": "2026-11-30 17:30",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Jeanne Balibar seule en scène sur les planches du Grand R à La Roche-sur-Yon, mardi 1er et mercredi 2 décembre",
+  "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdGU3MlZPd1RXNVQ2ZXM4cVZmUUhHdWtaUnlyQW1fQVBLUUszc1Z0dnlFVW5lZ2RhcnZydzBZY2FxbWpxZjJLTFVtMzZhWXMtMGpzSWtLdGRZQjB5amJ3UXNNV25zUHZCVktadjBjN0xpQ0N4YVo5cTlMMVJ1RWoxeWlheGltOHlHcnhoaDVjMUhtTHh1WDV5T29FQU80VlprUTQ0bXU3emlzTDRwUlBXQlFoNlM1YXZ4VGd3RGwzZ2lYMnhEUWJiSXRfZEtaN3p5QkJWWWM5UGNpVlNST0pNNG9SVFJIVFhXSk5RWXZMdWJyb0JONElhUDc1WFNTNDNVeFhqM1F4WGpXdw?oc=5",
+  "pdf": "",
+  "résumé": "Jeanne Balibar seule en scène sur les planches du Grand R à La Roche-sur-Yon, mardi 1er et mercredi 2 décembre &nbsp;&nbsp; maville.com"
  },
  {
   "id": "21bebc42d7b2",
