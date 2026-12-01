@@ -19,7 +19,7 @@ Le premier rendez-vous est fixé mercredi 2 décembre au pied du grand sapin, pl
 
 Le village des petits lutins prendra ses quartiers place Napoléon du 9 au 23 décembre. La Ville y annonce la maison du père Noël, un chalet des contes et des ateliers créatifs. Le marché de Noël se tiendra, lui, du jeudi 10 au dimanche 13 décembre, de 9 h à 18 h, du côté des Halles. Une quarantaine de producteurs, artisans et créateurs y proposeront des gourmandises et des idées de cadeaux. Pour combiner les deux sorties, le premier week-end où le village et le marché seront ouverts ensemble est celui des 12 et 13 décembre.
 
-<figure class="illus"><img src="{{ '/assets/visuels/2026-12-01-noel-a-la-roche-sur-yon-illuminations-parade-et-marche-les-d-1.jpg' | relative_url }}" alt="Les dates à retenir : 2 décembre, illuminations place Napoléon ; 5 décembre, parade de Noël à 15 h place de la Vendée ; du 9 au 23 décembre, village de Noël place Napoléon ; du 10 au 13 décembre, marché de Noël aux Halles." loading="lazy" style="width:min(100%,420px);border-radius:14px;margin:1.5em 0"></figure>
+![Les dates à retenir : 2 décembre, illuminations place Napoléon ; 5 décembre, parade de Noël à 15 h place de la Vendée ; du 9 au 23 décembre, village de Noël place Napoléon ; du 10 au 13 décembre, marché de Noël aux Halles.](/assets/visuels/2026-12-01-noel-a-la-roche-sur-yon-illuminations-parade-et-marche-les-d-1.jpg)
 
 ## Des spectacles jusque dans les quartiers
 
