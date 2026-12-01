@@ -1,5 +1,375 @@
 [
  {
+  "id": "3756fb97d00d",
+  "date": "2026-12-01 07:23",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Doc'N'Co : Pionnières",
+  "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSkpvNnRZVnlwWEtJdVZGbVJfQi1sbWhYTXBtOVpHODZ0TFYzUTd4OTA4ZmxUcTlZaUloaDFwOWNQNGgyUGZ1QjVnS1JRQm1lbHp6UEYzaW5PUkdTQXdWekVwY3BpbDBEUHk0d3QxQmlsV2RfV25oXzFQMjVNQVJfaDFQcFlaUDIzUnliTHNPMkFWT25YUHBpLUNLcHZGT0pF?oc=5",
+  "pdf": "",
+  "résumé": "Doc'N'Co : Pionnières &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "ecaa176a71f2",
+  "date": "2026-12-01 07:17",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Secours Populaire",
+  "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRW9zdEE3SU1qRGhUQ1BpM3doZVhlcDhsUEZIN0pQZmtaRjNIblFxWWNWZWpyY3lZR1ZERmczb3hES28wcExIalZaUjJRYkwxMDVaU0Q3Y2F1QWsya2VyRlc0S05TX2IzM3JWT09SZmdTMU1sU1VUUUE1eDlUTmROdkVBZC1uWmVrcjB4N0FuS0FDd25ONzFwY1BTN2ZHVlV5WUdUNFVhbFRYZjBGYWs1RHhWZFh4MFhYdldTdThFb1Azd3NMd3kyaXM1V0dHX1p6Qmc2SURUQktHaGp1S1RF?oc=5",
+  "pdf": "",
+  "résumé": "Secours Populaire &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "9b594eafd308",
+  "date": "2026-12-01 07:17",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "\"Il vaut mieux ne pas s'ingérer\" : Emmanuel Macron recadre Donald Trump après ses commentaires sur Marine Le Pen",
+  "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSDBmcTczT3NCSkhvRzE4OE9FOTItVjNCREFWRmNmTDdna3dfZEozakREczItT2tuU3JFa1g2OC1MVk5qOVpGSXN2cVFDQV84dy13Y2xaclk2VGJzcVVXSXVScTkySTZLY0NfRnpvcC1md2VleEhrWTl6SV8ycEhBLUFEbzVDMUYydEtIWHQ5TTVBY2trTEFKeG04aXZoZzY5czNpd3ZFMFhvN2VJVzVfVDFuTlFzbnZ6bHJYZmhMNHktaG83dXpqRHFTTlNYSGZjWENYbWdYZXVLelpqODVrd2ZB?oc=5",
+  "pdf": "",
+  "résumé": "\"Il vaut mieux ne pas s'ingérer\" : Emmanuel Macron recadre Donald Trump après ses commentaires sur Marine Le Pen &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "3c98e77f646a",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Réunion mensuelle du club Ar Degemer Mat",
+  "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORENISkNReUlCSmgwczFyVVk2Z0dlS185WmFMVkswNlJsODF1ZjRvVGdEeTNfcy1iSDM1TzdTMVdpX041R0pCLXdPMVBjeXNINFc3M19sSWl1Q3VPbng4MUJvQVdaZzdTNk5zcjFMN01oVS0zTWNzZzduYlpTZXgzOEtmZV9mV2IyQkhZQlBCLTZyTUNfd2VYRlpza0VId2hxcHRkekp3RDJZcHlkMnVkR3g1bTdUZDhsTXVmV2c4Y1Bub3otUS10VEtjdkNDSTl2SjVFT1J1XzFmOU1VN1hRY1N4SGtsX2dhdWJrdldvN2dibDZBOGJQTllkT1c0MGc?oc=5",
+  "pdf": "",
+  "résumé": "Réunion mensuelle du club Ar Degemer Mat &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "dd5241c995af",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« L'église d'Yquelon au cours des siècles » par Pierre Ferré",
+  "lien": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQMXB6QkYxRnZRWlNFc19LOWYyamFRem5aNkJKU1VVc0w5WV9CVFNnbktoRjNCNGxXT2swbl91NERhNVdxNnNvV2tzak4xU3dQTmYxNFBvd2MxQ0lQZlRSYjJtR2VucDRkNUF1TWlNOEpXVXlZUk9xV0l0aDhxQzJvNktjVmotWkRHdFpYVUZzaVNRTlRDQVhtYy1hRHpkYk1Gbm5nRnhmWVluX2NRMVA3SDl0NWZXWjNEdTRQWF95OG1nc0V6YllQVWdnbEJFb1p5NFJqZk0xRVJqOW5uT09KeVpsLThyOXhvVHlYZlJEekVaR2ljOG5ZREd0V0xST3pJM0xkOWpjMmhXX0xIems4RnJVblNLeUdURDhaRDFOa3d1MFh5MUJIYXdZOHE4Zmp5S2hzRVRqb2xhMmc2QnFHeEY3WWF4ZlhCSUxiMUhSZU9zd0kzNWc?oc=5",
+  "pdf": "",
+  "résumé": "« L'église d'Yquelon au cours des siècles » par Pierre Ferré &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "31ba40b54bb9",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Concours de belote",
+  "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZzB6UnRrUHJuVGREel81eDlJaDFqb054Rkh0MVRIcElJWVFEanRxWGdsdXQ4bzN0VFQyRExVZW1kUF90ZTdHa0c2Ql9QQ1k1aDdkNzllOE1uMldZSkUxcl9SVWR1cmZIRzFIclZFSWswb0NILXJTMHRhOW8zX0VPQ2lTaHRveDVRMTZyV19nQV85UUZzZU9fMU9WZk9faVhETlpyUklqM3hjdng0TnZfUjVkQW5DZlp3UjNxdjVSRmR2Z2Q4OWZWdEZ2SWdhYWpDNDFndHE4SnMxd1UyWnBTaUZVRHNaUHQzUWU0UWJBWDBsc2k2RG9jYkN2T203aWV6NmdnR1FDcGxKZw?oc=5",
+  "pdf": "",
+  "résumé": "Concours de belote &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "454cf420e3d4",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Concours de belote sans annonces",
+  "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPbVlYbU93RHV3R2F2Yk5Vd0k4NkRRYlJLUDFtbXNVSFRDTkxTajNlektXeVR2b3paS2Q5b2RzRnp6RUIxUUMxaFFacnFTc3dTQlR3T3l0bGxyc0xaVll2THhBZDFyYUZWNVU0ajV2bEpmQk1JN1M0VFNZWVlPMlRuM1UtSzNGV3RwejhPSzZ0Z25LLUlWWVJkODdNTnNjWTFyRzFTS2huM3dmc1dYRlV1WU5XMVJBV083dThXdGZSLVNXY0N1bFE0bkRlbGpha21MVW80ZFUtTHI1LTZxQTNvc042X1FFN2NBRFN6QTZ5bXZ5ZEJQN3IxWjRpRm5BS2hXOXhGeGhiN3dnZ01QbU9pYzJ4YnFlVF9rdnpENWEzT2x5YTU4REU4UHoyanZLX3hhbGlhZmVEY3A?oc=5",
+  "pdf": "",
+  "résumé": "Concours de belote sans annonces &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "f79b4f13b30b",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Ensemble vocal In Hoc Nido et ensemble baroque Ostinato Sempre",
+  "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPMzNmZ1NQUWozTjI5Tm5XdGhmZ1N6OVBfZElDcGd3QURVVmgyWmhZRi1ZYlYxR0dRcjM4Tmd1TVdyQ1FJa0hIaUVJVXYtMUhTNU1sdlByc1FfdW1FN200NmRwbk9tdDlUaHEyVXozZHJXUnpqRUJOd0p0ZUxsa2VoNkZOZXJNMFhuOFBRUi1WZlhibk9ZdjVOQzUwcWFGc2s1ejhjd3JZMzBLY0dveTFQTEJJR1JzeFplN01SWDJSQk9LNy1BUUhqTHpBeGlvdjNkdHhXUjNiemNoOXUzaE9pWTB5N1VPcWZiVjgxR3ZMLWN5c1BWaW9zYmJQaUt0cFBPckZDMlBTWFZlb19sU2ROQnhTRk9ud19hbk9kQ3U2MF9uV2dnYzR2UGpn?oc=5",
+  "pdf": "",
+  "résumé": "Ensemble vocal In Hoc Nido et ensemble baroque Ostinato Sempre &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "08c538fe9197",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Vive bouchon",
+  "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTjZrY3c2YWNZZ3hMelducUFZZXh2M1FhT3YzTXkweEJHckxYRl9NTUJhWXVRUnRVMjdNOGlpbGFvQnR0U3hwWC1KdFA5Z2dld1NtV1ZLX3VrNU50cjBNc2hZVjFQQTRYVFZLTzFSb0FybC1RNXpDc0tUQVdoelJWNDM4U1RaQUUtQTEyVEZtNkwyUk5KUXoxa1YxWHFUT3YxNEdNMERLcllVTEZibnhDX1FDOUZ5c3pmVGlWV2E3TXZTQmFWbUUzenczQnNleERvWlB6M3Q1OTVidw?oc=5",
+  "pdf": "",
+  "résumé": "Vive bouchon &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "4362fc1a5543",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Loto",
+  "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVnlBQWREMlQzVDNma1RKQmQ3ZE9vRndNVFJzblFpVVViaFNOQ3pGSnZocFRhV2FPX3dNellHNVJ0VWI0LTI3Sk9Mcy1jTlJhY2hXcDZhaEd3aVc0bGtLeFdUcHhmLUNYcVNpQ1g3bVlpell4Qldta080d2lXWlo3Zm1mdFdtRlZXTXh0RUowSm1Cb2RHVXZULXdFUXdKcmVJMVJqZHZFUWtIUlhxVF9IYlAyLUpuQkEybHdOaGZoSVQ1WVc4UG5HY1hVaXlRWmRQMGhER01SZDFUSFlsLVVBLXl5eUw0bS1VYTFjWW1jNXlGdmdvTTJST2s3bnREb1FCY1E?oc=5",
+  "pdf": "",
+  "résumé": "Loto &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "0912ed9e9c71",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Concert OHRM",
+  "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTUFPYjlDeXpOaF9qNXFKeFZ2a1pheEVoMzRrQWN0RXdMd1VHeUlOdmdzekJYMWNOaEpXNnVuTWxTSTgteG9vQXdLZTBhcmxaRk5RbVV0emNpQnZBMWd6aGFwYWlsSGs5akVOdVRPOEJXdGlRY05iam56cnJtTk9XVlZuSWtSeFk0a24ycWhSQVc5cEVPR1BQbUkxZnBFTnAtMHlhQkNtbDlaeWhRLXVUemU0dXZDR0VjeFJoWVRMTzRFb3RPenBrdi1WZENoa0J5NW4xOUZUcTJGQUVlcUZsWjhveHlDTm5QRlVpVkY5ZWlhRElUWTlOcjI5THB1UUVuZVJRUTFjSmM5Y2dSWlE?oc=5",
+  "pdf": "",
+  "résumé": "Concert OHRM &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "4c9973112f7a",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Marche",
+  "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRHJTUzRkT0p3ZlJMVzV1bXFhcUhhV0tDUzJYcVhzVGZ0X2lKenFjWThtek5TLS02Mm56cFYzTkRfZTdKREZXc2ZsVTdUWmIxclE3dnJVaW9fUUVnRUU3R0ZUNWl6QXRwNGpWMjlVbHdzTDJwb2tHRC1ZdFlDazloYTVYSjBVMGNNOV9heDhXa3E5eXA1VE9wWnlFeXVZZDR5UGQ3WVEtaXVwaVJleWIzNHZLZWhtZlJwQXVxV2VqTTFhVV9z?oc=5",
+  "pdf": "",
+  "résumé": "Marche &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "d358dc7d347f",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Marché de Noël - Balades en calèche",
+  "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYnM3RndHYndrQ21jYjYxN1lYVHB0bnBFWjhRSjVNQUFwc2Nia0pyUE1ETXhRT0FJYjRoYzRHSUNObXBwWXV3MWR6a24zUnhtd3pFY0hNNzZEb0JObUFVc1BMbVNOLWMzWDlFcXgzMXRRS011YXFoakFaQ3Fpa0hLUEhVUHNOUkRUZU00ZmI0RGdRaWtwdDNhZXo1RFpTaTVxSkxxbmtNSnZTQU9VTkpDdm1BdjQxX0ctMWNVSjVHWExNc3FzWkFNaVFYSlpQY2VQWkVFZU5CUWlnUzYxbnY1aVlqSjFlUEJ5SlhqWGdOR1p3ZFp0bjhnMUpsT0F0NnVGaWNnN1N0OVlSeTItbXc?oc=5",
+  "pdf": "",
+  "résumé": "Marché de Noël - Balades en calèche &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "1c6be897ed5d",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Club de l'Amitié Gmouv35",
+  "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQblVyeGxiSy0xRjNwZjEwUkcyUVp2TXhIV3ZyQ0lNdWs0WFRsYW93elRQRWRGTDIxbm1sZ2lGcERrRDRvblhnMV9JbUxtaktXNlQwSExzd29IRU9pOUtoeGl4aElsUnFtXzhQc2pFTmFReDJWLTdKRWF1U2lwekIxZDNOMnNSM01tRUZnblhJUE95b1lIUHJqVjF5aE90aWFmdWNkS0dETUQ5WVBKLTh3bDZ5N054RTNudnRXWFRRazVCbEZzcGZRQUd0QlVRWHllNmltWFVPNDA0MkJ5Tmcwbk44V1I?oc=5",
+  "pdf": "",
+  "résumé": "Club de l'Amitié Gmouv35 &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "422d81593071",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Ateliers coiffes et parures",
+  "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdzFxT2tUclV0dko3VmdSYzQwUVU5WDktejFhZFJVWkZ1MWxEczNBemVQdmw3RU5RY014WXNXRXZHNE5MWGZxTTR1b08zZW8yeUh3d3BFVmtDZ0JrM24tY2xhTldwcjc2Z1lVZlFZTGxEa3pHUlBxUnZhbGpnVy1KNTZCZE54VEpyeEphREpRZ015SkU3OVp4RWNaQUlnY3lTX0Zsa2hVQUJUMVZPdnVBelBPRVp0WFBZUkt5Q185WHJqWng0WFRZTjZaSlBmOUlKWDJFYjN2Y2E0SXJHYk91MjJLMnY?oc=5",
+  "pdf": "",
+  "résumé": "Ateliers coiffes et parures &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "c71dcd4f220d",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Village de Noël",
+  "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQjEwUzE0a2JDTlI1SmtRb2d3V3dNRWwzQjhlNmo2T1VhQlpURjkzLTNVN205dVJBd1RhXy1MaUpiZHBONkFoQWJzU1h3endYWFJBTi1tQk9wZU4tOTg1TFJuTlp0QXpoSWZxSHlkV2lmSzI1LU9VYmE1R180aHdhT3hMUmZ2Tjg0U3cxTi1Hek5VNUhobmRZSHNGZmFrSFU5dE5VWGdpV3NHcFJaVllKcGJ1cnA0TDQyRnIxcmEtM2sxVkRPLTlYX3FKQVF1TS0tc1h3N2YzLVlxa28?oc=5",
+  "pdf": "",
+  "résumé": "Village de Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "67add0618f2c",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Randonnée",
+  "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTE15V2ZZSlhOUXhfNTJhRnhJWHVfOG9QS1o0SGFYZTZaeXhEdlU3dWRkR0NxQ215dzg1UWVvTnhZOGFzUDZXSHdTRVFsNnp6azVsdVFXN3o4eFhpbU9iYk5YNXc3bnhpd1kzWUJGcm16VnV2cWZNb1drWklSVlM2Yk5QLTJKU0lxQ2NlZ1dGa0E2Y2pURks0YUpDc3dwSHZxRWdZTGlST3JESlFaX1NTbUZzZVlTSU1DWlZEVl9TYTBScGU0Z1FzYkhsSGc5T3ctMlZR?oc=5",
+  "pdf": "",
+  "résumé": "Randonnée &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "adca129615b2",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Deux médecins témoignent à leur retour de Gaza en septembre 2026",
+  "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNQ2lPU2RDQUtNb18wV2I2Zll5WXlSdEVPQTQyZ2NxWjRpVzJxMjdCMzROU09zWFNyQUl0NEdrR2dmQlFLQTV3c0hESUFkWTFia3ZGVDJIR0tXX0VRSkM3RWFiY3lJRVpPSktjTmIyZzVPakg0Ti03TmFVdnpXWTNPTDdMTWNPNE1pWlU0WEd4bXV6eVdRTTlFMjdjRE9HMVFndUpNdVhoMmNyVGxzSkMwb0h2MUtadi1kM18yRmlUUVRGN2xnUktCR1BBYlZZcG5PdkF0QWI5dHNhRTl5THRNbTNTUnhfanJmX3FxQkE0dzU1d0RiVDlmZ0hwT29PU1g4UG1JWUJRV1lqR3E0aUl1WnQ5MVpvNUplRm52Qi1NOFhpeFlvRGU5blBaYW5YMVo1Z3FiSmt3bV9FUGhQLV9IZ1dhRmNVWlBPeVFsaw?oc=5",
+  "pdf": "",
+  "résumé": "Deux médecins témoignent à leur retour de Gaza en septembre 2026 &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "03e8a8a27d84",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Village de Noël",
+  "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbVBwWU1xMnBsSzNQUm16X25JNk56VGhrRlNjdG1qMGh6aTY3Mm1zVEp6NUhzcml2X1BQSDNBa3F2SDgxS0EzdGtrMnRUSVRIb04zRzd2dFpSTnpkaFpqcUxsSWdiVE9CTllOZDMzelI1dkFNWkd5NUZrRGJHeVVfdlBlNnVGNFN3d2ZvZjhfZU02THNGVWVvUmRmYTI3MVZKNnZIaGtYdGFLaDJ4TGZSeXRfNTJCcjZPbXlHSV9TZzJEcVpGTnc5akVyNzhyX2hBTDlVVlRwTGt4Z00?oc=5",
+  "pdf": "",
+  "résumé": "Village de Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "3d576003f5a0",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Exil au féminin : Duo lyrique",
+  "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSVU1UENJc0cyMXNKd250ZFFVMVNGdkRQUmNZTjFxemRNUWVfa3V1Z3Y5RGNub2pXU2FPejB2ZngweWRBZmFpY0pPNUFtYXJlOHZrMWpCem9oQkNaT2ZfZDBWY21icXAzZlQzRE9QdHBjRjBQZVMzYUpYcjljU1VtMmpvRG4zbDRnM005a0Z3RU5idlYzNmMxdG1NbVpPSVYtLURYcGphVURZSEZUVk1PYzZyM3V4WW5maXp5Sng3T2hGMk4wV0xaZ2N4aDAyRTVlUmoxX1BDd1M5b0tiQml4Yg?oc=5",
+  "pdf": "",
+  "résumé": "Exil au féminin : Duo lyrique &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "17471ec48531",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Boîte aux lettres du Père Noël",
+  "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNZWhNTW9pdXhaWm16X09MM0IteDFXX1ZyNENHWllHcDNHSVZ3ZGFMTkhnY0tVb29DZXNfOTNYVGtoR3IwWVp5RWVxWXpkX2dMUUxKQ3ZlNllobzkwX2IwZzctRGZveVlNSVVNT2hEOWpSRHRmeWRFNk80OUxzSkU5SHNGVjAzZmJIS0YzOXZkWkJjYmtYNU9vUHVUdXFGdjltQTg3bmFyNERaNU5jeVpVeTZaaUV5UjRHUmIwQTZpbk12b2pKWW5LWGlPUTc4dmZ1dmIxbDZNMF9XbGNRU25lNk16ZFRXTmJObUZVOWs0MXBGdk9nZVoyMEhnYXFXcGd1UklzSE9oSW5jUF9uNjdqVGZLTTN6WEt1N0E?oc=5",
+  "pdf": "",
+  "résumé": "Boîte aux lettres du Père Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "b9d4878e796c",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Sorties cyclos, Téléthon 2026",
+  "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUlo0UDJELVNkVDRocXUzWmlETFE1SXNNMm5HaWh5UXR5TkM5c0hpRjB2MHBlblVGTk5aUk5Mdk9IMzhCQXd1S1Ztc3NfQ3VZZERZYU9ZYzJWTzd0SGFYSURjS3VyLXhMT3ZoNlRZTGFHZ0djcTdESHJqMjlVMVJwVWpUSDYxbEhNVUZ2b1JNUHZqbTR1QlFGM0dGU0xGeHNzSEFpbGZROGFpWUtSbW51RFRCM014NlBHVjdlZ0dmX0psUy1PeE5ORUpXOXlXS0FxTk94UmZKLWtLZWotMmRQVmdMSUNNSlNSU25wWVhlcUd2WlpU?oc=5",
+  "pdf": "",
+  "résumé": "Sorties cyclos, Téléthon 2026 &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "4db8b66fa67c",
+  "date": "2026-12-01 07:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Concours de belote par équipes",
+  "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUlNfX3NldTN1NW9oWTNscjI0ZVNyZlZfWGdURW81M2RqSlRyZEcxejhYQUpEakpCQnRvVVJyaVJxRXNPTmJfODMtdncwMzVMVE01VkJ1ZnJGb1JVbTFyOERqTmd2X0dBOFNKX2hyckpMYlp1U3psZUxRTzVtejBPaTluLUVHY3NHZXpaalRtR1lSSFR5Z1p6NDBsWC1sbms5NzZsN3N1Ny1KSlR5NEU5UnFUOHBOZ3U3MnV0WHZBWk5MVFZMUGxxUlM1aVBLTXJkeno0aEtwYjZlRENiVmZScHpTempOYXZfdWFfeFE2aS1uR3MyVGtQZ2dvR18?oc=5",
+  "pdf": "",
+  "résumé": "Concours de belote par équipes &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "9405040f2939",
+  "date": "2026-12-01 07:14",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Vendée : 100 000 € de travaux sur un pont pour favoriser la migration des poissons",
+  "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2gybGMtQl9fZEhFQWlUSnB1Z3VnNUUzWGQ2OFV5QThONWlpX0NtaUxXTnFGb1JLbnBDOUlXT0ZOajFpcEl1dDNoc1hFM0E5aVhKZ1l0eHFVV1UzZ3pPLS0tdHcxcnpRYkUyMEFTclIyaV84cTdWTlR0dlQ4TnhqV0tkb0lwandlRlVoV1JoamVFVmEyUkRhc1gyR2VrUzFNaVQzQ3dZYy1Td2FmSEl2cEcwU2ZCcmVHTXJuVGcxTnhHMWxPeTg5RmtBTy12VExSWDMwc09oMjRfc0JWRDdfMDRB?oc=5",
+  "pdf": "",
+  "résumé": "Vendée : 100 000 € de travaux sur un pont pour favoriser la migration des poissons &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "49eb331f833c",
+  "date": "2026-12-01 07:11",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Extension de la vidéoprotection : cette commune de Vendée va investir 44 000 € dans sept caméras supplémentaires",
+  "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYUxFTkduTFo4d1hYRUMzZzVKQWNYWGZDWEhGT3Axcy10dTVVd0NMOFR5cm5VVXo4c1oyMjFzVnhGVTZsN1UzMGR2anFGbzQzVzA3Mmx1SHNVWjQ0NWpaUko2SnFTSTRBWHVZX1kwV2RXRmI4VDJ1bjZ5U0VHQzh4eGJOaGR6aGhqakwyZ2xTTk04OTloV0kyLUJ2N09vU2NKZk5RV0RFU1c3VFZPS3FiSE9XblFFSXRqMHAtTkp2TWZEa3hFcGlRdkxHcWdMeFhKbUlxV09GVTM3NXItQ3dhZVdiYi14bkNZUUI5SjdCTHB1ZHlCaWVVaVBsN2ZEUHBoOU0xcXlIMDI5WVk?oc=5",
+  "pdf": "",
+  "résumé": "Extension de la vidéoprotection : cette commune de Vendée va investir 44 000 € dans sept caméras supplémentaires &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "b7dd497d36ef",
+  "date": "2026-12-01 06:50",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Il est un grand monsieur du judo français ! » : président de la Ligue des Pays de la Loire, Marcel Eriaud a été honoré par la Fédération",
+  "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQMHZaOGt6dkxZU3BMSXRETWVXOGFFR3N1blRPY2dWVHVfT1YxeFpYUVpwWnpjTGQ5OHBvcDcxb0lwLUJnY3FSc2oyTC1jUnhwbXFySno3QXBkNWVTWWc0WkxPdFpVSnFwR3IzNi04RmtrRk1nQzlHc0pwblJhQlVaTzFpam14YklMTU5RaXEyQllEczFLeENtOTNjajFZSWxzMjhaOTVIY2ljODdzNExEMTFnVW1ObmZ2bnVRa1d3WEpGZ3JPdkVSbjFWTFhiWVJITUxSYzlKd1haVk9aUm11Wm93MUtFazRobFJ1TXBDTDhDUjl6ek9Vc2hHbUVOTXBaVFlBb0ZrRlRHRk5PcVBoOUtnbHY4aWo2V0VkMllsaw?oc=5",
+  "pdf": "",
+  "résumé": "« Il est un grand monsieur du judo français ! » : président de la Ligue des Pays de la Loire, Marcel Eriaud a été honoré par la Fédération &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "c6d05c3699a8",
+  "date": "2026-12-01 06:50",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Il est un grand monsieur du judo français ! » : président de la Ligue des Pays de la Loire, Marcel Eriaud a été honoré par la Fédération",
+  "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOTHc0Um5Ja3kzYzZtT0M4STlOX1hnLXRhLVBfQllkTktQUmVPZUtZT2MtdHFpbjlaLTBaT2tERkdOQUV1encxUWZralc2VkxGdGNfMVh1TmJnaURQTlRHcVRhSDk2WnVJcllIeEpTNEQ4M183Q2h6dXdIRExZa3NIVzR4cXRDOU1ueHBieGEyNzhsWnZUOERET1V0RjVUb2RWc3BXUVZwWEJScTJ2bW5YYi1HWVNGWnFoc05KdVBIRGFIYUZXV2RlbWV2TnpkMnd0MGxPUGpFdDNVelVaQXdJR1dDQkZfT1pKX2RqX212aldKRUlMYTRya2hyak9PZ3pVSEVCTFhVMy11WE9oS3ZzS2VVQXRzRk0?oc=5",
+  "pdf": "",
+  "résumé": "« Il est un grand monsieur du judo français ! » : président de la Ligue des Pays de la Loire, Marcel Eriaud a été honoré par la Fédération &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "aa17da1ed8ef",
+  "date": "2026-12-01 06:30",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Je continue un peu sur les marchés » : en Maine-et-Loire, cette enseigne prépare la fermeture d’un magasin tenu par plusieurs générations",
+  "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQVHUyNWtGZ2Z2UFFzVjZlSm1HX2pQaUt4Si11eFFyUlUxVHlzTXI1VE9pdlBIdHpDOXcyTzV6VzN6NDZiVmQ1b2VlRzNJZFpOM2tpSlJQaEVGbVh0V3AxQXBvWDVZWUcxYXF0M0RiZFpOdC1UTmc4dFZqeXRiWE5qcWVhX0VUZFRPU2YtYTNtazgtdU10NzBQSy1yMUplX3FJWnduLUUwMld5NjFjMXliSlI1bGxiTWs5MEpUVVZrTUpEUmtIdEFsVjdNS3BfVVpoNVBybThmakhKaG8tQVVIMWY5eklLSTJaTWdjcXBmdWlXdnh0QXRveHZ3bnh3TENMRV9jRk92ZFRScnR5MFVTaWlORS0tT2pobEczbzNHSEVlcUhwNnJJMlNrQ1RBMkxWUklIblhzOVczQQ?oc=5",
+  "pdf": "",
+  "résumé": "« Je continue un peu sur les marchés » : en Maine-et-Loire, cette enseigne prépare la fermeture d’un magasin tenu par plusieurs générations &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "023a68caa2a5",
+  "date": "2026-12-01 06:16",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Cette résidence sur Eclosia parc à La Roche-sur-Yon, accueillera des seniors, des actifs et des Compagnons du dévoir",
+  "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbU9IenBJU1hDLVhUQkNVR3VNZGx3aHJNSmdmWFA0UXdOQVRYNVhHbnRhQ3RXWllXVGJGMTM1cU9BTVJYVUYzUllfMkJqOHVWOEdIOHRtU09mUkVRck95ZVpLZ0JXYnY5OVR3ZTFTMWtZTUtHLXpRX2x3MmtWZ2xpNlIydGV3WExtOUpjVnFQT2JUVUgzLWR3aDVCTjBfSFpJTWp3OFRPVWtkUVVsOV83ZU80N1NxU0lZTWhYaHdsZjhwa0pIN29UemMyaVJ1OU5ULTYwYlphNjhYUWRCakNLVmNiTnBOZlpYY1FYVHA4WFJQSVlxT2tJc051eXRlXy01TXhjaS15WnNWOXI5NzRSZFZn?oc=5",
+  "pdf": "",
+  "résumé": "Cette résidence sur Eclosia parc à La Roche-sur-Yon, accueillera des seniors, des actifs et des Compagnons du dévoir &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "336e7188a1bb",
+  "date": "2026-12-01 06:16",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Montaigu-Vendée. 36 naissances et 88 nouvelles familles",
+  "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZTFNaVlYSnpHTGs0enAxaDZKeUZ5MGZlV3lVOUtYcXlLZUZIMkliVks2SGNTVVdmblJscS1FM1BQWmFfSTNjdEd1Y0kxZ2NWbXRrbksxUno5WWc2RHNNZmJaMGFtN2hUMXBHWXJOVzFVRm5VV3hoeGxLYzBQc2tWVWdUXzZYMEN6SkoySndCd1hRdHdidUN1bTd2cnVKb2dxWVpIa0prYmJfYVEyMk5PcnpPU1NOTnNWY2dSNkw4WXc?oc=5",
+  "pdf": "",
+  "résumé": "Montaigu-Vendée. 36 naissances et 88 nouvelles familles &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "2565200914b8",
+  "date": "2026-12-01 06:16",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Saint-Fulgent. Quarante années d’échanges Vendée-Vosges",
+  "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYUNxcDhVRk04RlpuSGxTbzdoeldQS29Qdzl1dEpPSjR3Q0hpS3ZHVHpseU9DZFQ1X3hTYWpycGdFXzVqek8yazN4SVdFZFRvU0tFMXc2dFQ5OElyOTBnMWdmNHNfVk90RDRJandxSmNLRGh3aHluMEdidEd1ekQ4X2xJQlk2dm1ZUl9BTzMybjMwVVlRN1o0dHJSZm1XWjhFdmdReXNMY1NyaGFoSnMzdmR6LWt1NDRUamdQeA?oc=5",
+  "pdf": "",
+  "résumé": "Saint-Fulgent. Quarante années d’échanges Vendée-Vosges &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "023a68caa2a5",
+  "date": "2026-12-01 06:16",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Cette résidence sur Eclosia parc à La Roche-sur-Yon, accueillera des seniors, des actifs et des Compagnons du dévoir",
+  "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbU9IenBJU1hDLVhUQkNVR3VNZGx3aHJNSmdmWFA0UXdOQVRYNVhHbnRhQ3RXWllXVGJGMTM1cU9BTVJYVUYzUllfMkJqOHVWOEdIOHRtU09mUkVRck95ZVpLZ0JXYnY5OVR3ZTFTMWtZTUtHLXpRX2x3MmtWZ2xpNlIydGV3WExtOUpjVnFQT2JUVUgzLWR3aDVCTjBfSFpJTWp3OFRPVWtkUVVsOV83ZU80N1NxU0lZTWhYaHdsZjhwa0pIN29UemMyaVJ1OU5ULTYwYlphNjhYUWRCakNLVmNiTnBOZlpYY1FYVHA4WFJQSVlxT2tJc051eXRlXy01TXhjaS15WnNWOXI5NzRSZFZn?oc=5",
+  "pdf": "",
+  "résumé": "Cette résidence sur Eclosia parc à La Roche-sur-Yon, accueillera des seniors, des actifs et des Compagnons du dévoir &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "69ef5012c42f",
+  "date": "2026-12-01 06:16",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "Cette résidence sur Eclosia parc à La Roche-sur-Yon, accueillera des seniors, des actifs et des Compagnons du dévoir",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/cette-residence-sur-eclosia-parc-a-la-roche-sur-yon-accueillera-des-seniors-des-actifs-et-des-compagnons-du-devoir_65118327.html",
+  "pdf": "",
+  "résumé": "Le chantier de la résidence Canopée démarre à La Roche-sur-Yon. Ce projet intergénérationel accueillera des seniors, des jeunes actifs et des Compagnons du devoir."
+ },
+ {
+  "id": "440b33ed1181",
+  "date": "2026-12-01 06:15",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Bourneau. Novembre bleu : « du monde pour une première »",
+  "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNFFsWTJQZUd1LVhfVFBBV2NHdEpLVktmLWM4QWhIaUxXMVZKTzBWUjFRa1pNV0lCcTNvODJBbEtqNHVnaS1aNXpEcHJNSEU5bm5Od2xzclJVODhFQzNwTXNHYVNBeW1JQkFXN3pPaUpiaFc3bzFBMklNaGFBaDNqUzlxSEJlOTZyMjI2YUczYWFyN1RBT2lUUzVpZ2k3WVBIWWMwRkx1SE8tRllxeTMzYU9aTXJZUzN5RVE?oc=5",
+  "pdf": "",
+  "résumé": "Bourneau. Novembre bleu : « du monde pour une première » &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "4d2d752b6e86",
+  "date": "2026-12-01 06:14",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Hospitalisé à la suite d'une chute, il décède après trois ans de complications : une expertise ordonnée en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ2I0STJJZU5aVU5lRm83dHBQWGs3bFVmNTN6SlRYSG5BdnhrYkxldVNjVy1MamlIS19kNVM1ZTRrNm8zSERhUGZFdFIyTi1OcC0wX2VBX3NRdXd4a1M5MEhBaXB4ZUtNbmJkM2FoZnZTUG96WjJlU241NVJwSFAtZUdEUkVlVXBrVi1RZU9wWDlKLTFtWDVTSFQwZnpXWmRRc2c4dkdWQzIxSGZyTWIwcEFfVFd4OV8tWi00Sk52UHhtWGpSckEtazF1NHFaMW9wcU9PWHUtbi1pWkROQ24tTXVNTVB5U1FXTXdzenlUYmc1elVxSGVITGRHTUNxQVZ3?oc=5",
+  "pdf": "",
+  "résumé": "Hospitalisé à la suite d'une chute, il décède après trois ans de complications : une expertise ordonnée en Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "4d2d752b6e86",
+  "date": "2026-12-01 06:14",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Hospitalisé à la suite d'une chute, il décède après trois ans de complications : une expertise ordonnée en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ2I0STJJZU5aVU5lRm83dHBQWGs3bFVmNTN6SlRYSG5BdnhrYkxldVNjVy1MamlIS19kNVM1ZTRrNm8zSERhUGZFdFIyTi1OcC0wX2VBX3NRdXd4a1M5MEhBaXB4ZUtNbmJkM2FoZnZTUG96WjJlU241NVJwSFAtZUdEUkVlVXBrVi1RZU9wWDlKLTFtWDVTSFQwZnpXWmRRc2c4dkdWQzIxSGZyTWIwcEFfVFd4OV8tWi00Sk52UHhtWGpSckEtazF1NHFaMW9wcU9PWHUtbi1pWkROQ24tTXVNTVB5U1FXTXdzenlUYmc1elVxSGVITGRHTUNxQVZ3?oc=5",
+  "pdf": "",
+  "résumé": "Hospitalisé à la suite d'une chute, il décède après trois ans de complications : une expertise ordonnée en Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "8e208f68454c",
+  "date": "2026-12-01 06:05",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Chats et chiens en cage : une proposition de loi veut interdire la vente dans les salons animaliers",
+  "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbWRrUlRvVDQwN05Kb3NZb2FuZHpPejBGLV9LeGYzOThLN004RDd6b1dYZWdMTFRiVzM4bVpWNEFuX2I3RWF5aUw5TE91UGQ1YmkxT0FuM3ZOS0ZZUkpNejRnZUd0VGFkSTZPanZ6cllsZDdTVHQ4NWtjMm5fNEZKUnBQcGlvTTBoNnBnTVpaUEVjVmVwQ1JBbi0wWlBhb291OVdKenVrY0MyRi1zVHc?oc=5",
+  "pdf": "",
+  "résumé": "Chats et chiens en cage : une proposition de loi veut interdire la vente dans les salons animaliers &nbsp;&nbsp; Reporterre, le média de l'écologie"
+ },
+ {
   "id": "d569b6ef711c",
   "date": "2026-12-01 06:00",
   "source": "Google News — La Roche-sur-Yon",
@@ -90,6 +460,16 @@
   "résumé": "Monsireigne. Les plus de 55 ans qui pratiquent la pêche au coup en assemblée &nbsp;&nbsp; Ouest-France"
  },
  {
+  "id": "5db3af75e98b",
+  "date": "2026-12-01 05:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Treize-Vents. Le conseil municipal des enfants est installé",
+  "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQ01nUXV4clNnM2s5ckVPbmtIRG9aQ1ctei1aN2pobUZ5ZVBoUGtaLWZTSG1oWkpHaG9jREw4LWlFa1JQemRVQXJYWFdvSHE0aWpKSS0tZ1lBM0Y2b2FESEFxWDNRSUFqdU9TNHR2aFNrQXVWUE5WN2lqd3NOV2RXSkthdjExODJOYk5sV3hqb3Q0WTJlZjQ2UHBtLXVYZy01TFR5MWlzUXpTNTdDMXFSajRnM3Z1M0kzMEJFbWFFZnpuWVQzZDhoOHo1RkRnVGRhZUlDYlRjQ3FRRGtWVm1CQTROclYwTEdiZWZQbmJPOTg?oc=5",
+  "pdf": "",
+  "résumé": "Treize-Vents. Le conseil municipal des enfants est installé &nbsp;&nbsp; Ouest-France"
+ },
+ {
   "id": "76fcc78d4ab5",
   "date": "2026-12-01 05:09",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -98,6 +478,16 @@
   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjROc0tqVDhFdkNPRmNPc29xSzBDdVotbkdCaFpiUzk0ZzU0MmNRVW1GRVAxVG1kampzRnhTcklnVnM4Ym1LdC1wcms1VE5RMXhObm9WT3AwakhOSUtTMDZIV1NSZWhBRHpQS0FHS3JQeTVqTjFpblFIeGgyd0xPUlNKY3lJN2l4cTQ2NnhsSHN4U2d2azJqUEpYdnFvMlk?oc=5",
   "pdf": "",
   "résumé": "Il faut brûler Maman &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "b8c6c99d92b3",
+  "date": "2026-12-01 05:09",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Avant-première | Ciné-conférence | Un renard sous une lune rose",
+  "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORTVXRXk2RmFlRE5oN1g4ZTE2TjRNUVl3VlBPLTh0OHpUUEotLXRTSFFjZGtXdUVDZ3UxQUszcWo3VWxtaHJOSWtBbUt5TmRkdERXMm9oUURpU3V4bzhVVF9rV1hfZkhDd2NXc0ZhV2JPQmN5MmVLVldYdFcwNFZialctc0RXR3puYU1zblNFZy1sYkVrRjBaYlBSMFpLcENvZkVmYlBWR0s2RUMyRDBidG5IMzkyODNQYmZ6TmxaME5ET3dHV0tlTjd1bERKVVR6X2JSNGRsTEJkdw?oc=5",
+  "pdf": "",
+  "résumé": "Avant-première | Ciné-conférence | Un renard sous une lune rose &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "bf8eabb7d441",
@@ -310,6 +700,16 @@
   "résumé": "« Le Cocon se transforme en Bulle Snoezelen » &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "10d7218c683c",
+  "date": "2026-12-01 00:04",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Petits formats",
+  "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ2JUb1c4RkNzNFdNV0pBRXdGbnVsSkp1cjhqZk9FVXRNSjBocVdoM0pubWlqX01JRUR1aWQxbHZnblRuNThWR3ZtT2R0Q3RPX25MbEJnd1I3bGZVOVF4clQ2TzZzblVFaWtlREVGOUd4MWlIS1lMdVBkMnh0S2RiQmlmbHlBd1ZFYll2M3Fnekp1QTRVbk1tUlp3MkJORVg5YkdIVzdRbl9PQ2cwYmZ0eExzcVJ0b0FfcnZpYmRkRk10SVFaWkx0U3dXZ21RQkFLbG1wbkN5YmxLaG5rZ3VnUVZn?oc=5",
+  "pdf": "",
+  "résumé": "Petits formats &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "02e9c51c499e",
   "date": "2026-12-01 00:03",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -358,6 +758,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORkgwbEJDM25ubGwwb3Q4T3BHR0liNmdRZi1VTENNTEI3LThZOGVTYVJtMVdmaC1aZWtNbmhhellpRFB2R0lyN1NDemF2SlFtdUpQcUI5bXM0Tmlma0dNVjZuMXg0emVwX002ZDVkWHlXSE5WYnN0c1dBa1hUM2N4UmdXX1oyUXcxNVNsdGpORVBncUZHVVJkb20tSW5CdXA3cHNBTDJTM29fVGNjcTJvWmMzSXdscXpxSHpzTWRVY3liQ09FZXNDaFk2azZxd3ZlOGVn?oc=5",
   "pdf": "",
   "résumé": "Noël à Mont de Marsan : un mois de décembre féérique &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "8c1990190ad8",
+  "date": "2026-11-30 22:39",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Yoga des yeux",
+  "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWDd4N0lWa3U4RS1naWtDNWE5eTdTLVBxR19vNU5TSDU1X2VpMmFkRWg3RkdoTktCVmExMmNwSDdLU1pEaU16YmNhQkVjR2FVblhXWV92ejdUdWtSMEI1aDhRSWhYSng0YmI4cjJXU2daZGFqZXhZY0IyLWQtUzJWUjF1TVJPS3cxcjVYcVZSVXVsMG5YQzlwaUZYb2FxOFd2dDNtb29rVV9qWTVWem95QnI4Z3hqVnVRVnZwMFFKNFhQaUhkOTVJWUMwWG9KSy1aelE?oc=5",
+  "pdf": "",
+  "résumé": "Yoga des yeux &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "226dbdbeeee0",
@@ -468,6 +878,16 @@
   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSVJUcjdrYkg3UG5TQ2g2Z2ZXYmtpdEVFVmxtcGZubXNZc3JzLXVLbjFJRTVGdThqWGJrX0JlLVB2eXIyeHZaajJpMTV6QWlxMFJkckFZaGZ4OV8ybVU3MnZiWkhLaFZKNzBtZTR2WmMxaFFacEdyaUhOa3E3QUFWSExJMUhSUGgwblNQdHZfUGdaa01IazlxYlBLbGgtOFdibmU2NC0taHhjSVR5eHZOVmVkX0NReHZFWjdPV3FsZThwSmg4cktoTmdoLWVMZ2Z2djdSTDlXVmhJeFl3SHJhaUZKUjhLYkpxRkZPSDN0akdlWjY3b1RJMkJIMThrQ2ZweUJYSW9mcWMyUHMxOXZ0eA?oc=5",
   "pdf": "",
   "résumé": "La facture de gaz a doublé deux années de suite » : à La Roche-sur-Yon, mue énergétique pour le campus universitaire &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "f47236ebe51f",
+  "date": "2026-11-30 19:45",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Bûche et anniversaires 4e trimestre du club de l'Amitié",
+  "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeFdGZkFiM25GRGNnY0YwaEZtZTBXT2t6MTZxZHozTzR2ZGJidUJtY3ctTjBzSUdQNEwzOWtwMHVZcXpjS0VRNTlOWDZzd2E3SkpXTU9lbVpTNEtJdEdrMFNZWWNBMURGVXBsTi02WEZPMlJjUVp4RlFuajBSOEJJc2dJRFNUM3J1MXIyWkJxWDZCVWZmbkxwejFLVVJOX3VuUUQtbEd6Nnkzd0w3SzdBX1Q1dlVmTHFaNmd0QmNJY1ExcUdrVG1Vd0ZKbWlLLXN3YjVRVnc2VzdjREg4VEE2NUxMMExpUmNfMzBCSUdxelF4TzloVkJzTGZ3TVpaaklMZGFWY3g1a2hmR25wV0toQnIyckwtSEhDZGc?oc=5",
+  "pdf": "",
+  "résumé": "Bûche et anniversaires 4e trimestre du club de l'Amitié &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "9e7631e025c4",
@@ -840,6 +1260,16 @@
   "résumé": "« On va faire de notre mieux » : comment cette maison d’arrêt de Vendée s’en sort malgré la surpopulation et la vétusté ? &nbsp;&nbsp; Ouest-France"
  },
  {
+  "id": "2b79e4623c5c",
+  "date": "2026-11-30 16:58",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Chœur Gospel Happy Swing Angers : concert de Noël",
+  "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQRWx3VWF3TTBJQjlBZVlkdmNJNHZpOWx2aWhYM3JkaEs4dDBsQm9QWWNaZUs3WVBlU1NiNm1UV0VtR1pQV0NzeXZlSkJtTm1fS2dWOTVxRG9FRUFrem1iTWwzeDYxY3BpZnpDejExemVFWndjNTFCazhBbWpfMGVxcmVKMjFkdHJreVRYcUhzZUQ0d1ZjSUFlTkd1NUlWa1hqdDBYcVltZ0lrdGJiWlpQRWJ5MUtyRTFHVWViYVVaOVE5Sjl4Vzk4MzIxblgzaUZiZlktQUJkMDhCUTBVYmxLblV0NGxFemZYaFdTYWl2aVdWS3Q5TC1NYkZaWFM0LWtNdTlpNkxzei1zSk1JeURGVi1sV1lObWFRY3NR?oc=5",
+  "pdf": "",
+  "résumé": "Chœur Gospel Happy Swing Angers : concert de Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "150ae6f95964",
   "date": "2026-11-30 16:54",
   "source": "France 3 — Vendée",
@@ -858,6 +1288,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNeVUyQmFPN3J1NGlkSlFseXd0ZXhNcDFBcVE4LUQxcER0bkpJckplSzJsWVEyT09nU3B6OWFQWTJrbjdna3lPSWdRRDg4a3VSWUplTS1tUVlqMEU2WU5tVGg3UVlQcUZYY0ZiQjRwNHdPMHlzUk8wM29ocU96aFJfME83THgtYUxlMk1ZSG5ScXRYdjEwclRjTTN5NWM3WnJoQllhMU1yek9oLUVYVFl1TTVSVHNjTGVuZXYtZW1zUWs3Y0lSbTlmQ3k5MGQ2cVFyYnBBalRmeFRYMG1iS21ZWjdZbHBOdmxDcVdJR1VSZTZXb0VGcmlHeFhaZEVLbTF3TTZMaENBcTRDeF9Wb1BTUEkxU0R2M1Uyd2ljZWU2cWpLR1BmUzhJSXVyMDdhMVlXVjlkNWtNU1k4MVRmdk1XRjExbkVxaU16Wkg1dTh3clQ?oc=5",
   "pdf": "",
   "résumé": "« Décorer la commune pour Noël reste un plaisir » : Depuis plus de 20 ans, ils embellissent le centre-bourg de Saint-Hilaire-de-Loulay &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "fd58dcab924b",
+  "date": "2026-11-30 16:33",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Sans solution scolaire à la rentrée, cette maman de Pornic suspend sa carrière pour ouvrir un centre pour sa fille",
+  "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOE5xQm1Nemo1cFFzb1BrY2RWRjJSekRuNDItbS00eHpXYm5sVXJ5ZXFlM2xKcUpfNG5tb0pldU1laVBLLTlaajRKS3ZZS25CSEJUOTk1NDkyNklNbmhRMENsNzA4X1g5OThDQWJkbk1fN1NLdkR3MkwtX1FiZFZWbndBMkxxcW5KSmM5WmN0aWtzWFBGUzBZTXFmSE04VXdLSEZBQWtfRm56WWdBeXdZcUJrMGI3MWdLdndBeVY3bEJYaXRMTk9vZTIwSndqS1BxS1hpcEIzWVdDVVQ1THR0RVhBRUxfTFo5T2NmNllpZm9UbEpYN2pWSk9BUFVqbmFSWWFj?oc=5",
+  "pdf": "",
+  "résumé": "Sans solution scolaire à la rentrée, cette maman de Pornic suspend sa carrière pour ouvrir un centre pour sa fille &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "9913b9f9f59f",
@@ -1188,6 +1628,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY2dOWmVtMjJPZ0pnWFVCOHBTYmhqa0ZIUVlLNFJaV1BFay1GTmItdVhLb2drbmdEOEZ4RVNhdG51ZmFUWVdrdmY1V0NqdjBKMUdXOVIwYnhDTlRmUldWbnc2enk0THk4ZkZCYl9pTzI0RGgyNDktMExIcGp4RVFzUFAtcHdMS1Q0SDNyZXpJWnVwOGhPTzllT1JERkRHOW9OOG1UMXR2VnJqZnlKV3BmbU5pbkVUYXBDOF9ITWdmb29WOTFxOXV4N19LbUFGWUlpYzhTcFJJZzNLdWVWM3ZndzhpNUlmbHR3OFE?oc=5",
   "pdf": "",
   "résumé": "Café citoyens &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "48bc65361589",
+  "date": "2026-11-30 14:23",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Repas de Noël des Amis de la baie d'Yffiniac",
+  "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORW9kWmE5dFVKVkJ6MEczZWotUDY5UlR6QWEyTDlaZXJBODJlbWNoOEFoTUJmUi1VTkxGZTlQcTRhVEtkTS0xVnFJeFkwaU43blJhU25PSmJteE5Wdmp6ZENWLUF6LVZ1Zk1yUXFTaC0zVVdVWjNoeWtLcFNxVHNwczNyQnhyeE9RZmNqZHVpWjBOMEttOWppaVhkRW40UVRtVVNMQldzMC1pX2o5YTVKbC1IWnZLRnIzMDYtZHdYd0JhZDFheU1fX05IMjdWQlY2LTB6T19jMWR2bWNXZV9jYmx6TTFhcUVsd3hIdDhYZnFwaU5LR0c4?oc=5",
+  "pdf": "",
+  "résumé": "Repas de Noël des Amis de la baie d'Yffiniac &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "743db43b620b",
