@@ -6,7 +6,7 @@
     {% if include.post.video %}<span class="vig-video">▶ Vidéo</span>{% endif %}
   </div>
   <div class="corps">
-    <p class="cat" style="color:{{ coul }}">{{ include.post.categorie }}</p>
+    <p class="cat" style="color:{{ coul }}">{{ include.post.categorie }}{% if include.post.point_de_vue %} · Point de vue{% endif %}</p>
     <h3>{{ include.post.title }}</h3>
     {% assign resume = include.post.excerpt | strip_html | strip_newlines | strip %}{% if resume != include.post.title %}<p class="resume">{{ resume | truncate: 130 }}</p>{% endif %}
     <p class="meta">{{ include.post.date | date: "%d/%m/%Y" }}</p>
