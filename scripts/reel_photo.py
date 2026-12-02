@@ -1,9 +1,12 @@
 """Reel « photos + bandeaux » de L'Écho du Pentagone (style des vidéos de référence).
 Usage : python reel_photo.py plan.json sortie.mp4
-plan.json : {"titre": [...lignes], "surtitre": "...", "plans": [{"photo": chemin, "texte": "...", "credit": "..."}]}
+plan.json : {"titre": "...", "surtitre": "...", "plans": [{"photo": chemin, "texte": "...", "credit": "..."}]}
+Le crédit des photos n’est pas affiché dans la vidéo : il va en bas de l’article.
+Musique : assets/audio/musique-reels.m4a (celle des Reels de l’éditeur).
 """
 import json, subprocess, sys, tempfile, math
 from pathlib import Path
+MUSIQUE = Path(__file__).resolve().parent.parent / "assets" / "audio" / "musique-reels.m4a"
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
@@ -65,10 +68,6 @@ def calque(texte, credit):
     h = pas * len(lignes) + 110; cy = 1300
     d.rounded_rectangle([40, cy - h / 2, W - 40, cy + h / 2], radius=26, fill=NAVY + (255,))
     bloc_centre(d, lignes, f, cy, JAUNE, pas)
-    if credit:
-        fc = F(24, False); lc = d.textlength(credit, font=fc)
-        d.rounded_rectangle([W - 40 - lc - 28, H - 120, W - 40, H - 76], radius=10, fill=(0, 0, 0, 140))
-        d.text((W - 40 - 14, H - 98), credit, font=fc, fill=BLANC, anchor="rm")
     return im
 
 
@@ -105,8 +104,10 @@ def main(plan_f, sortie):
             img.save(tmp / f"{n:05d}.jpg", quality=90); n += 1
             dernier = img
         precedent = dernier
+    duree = n / FPS
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "%05d.jpg"),
-                    "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
+                    "-stream_loop", "-1", "-i", str(MUSIQUE), "-t", f"{duree:.2f}",
+                    "-af", f"afade=t=out:st={max(duree - 1.5, 0):.2f}:d=1.5",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", sortie], check=True)
 

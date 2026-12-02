@@ -40,5 +40,6 @@ Pour un Reel illustré de vraies photos : `python scripts/reel_photo.py plan.jso
 - Écran titre bleu marine, surtitre « LA ROCHE-SUR-YON » (ajouter « · POINT DE VUE » pour un texte d’opinion), question en jaune.
 - 4 à 6 plans photo : badge « L’ÉCHO DU PENTAGONE » en haut à gauche, une phrase courte dans un bandeau marine, texte jaune ; zoom lent et fondus.
 - Écran final : logo, « L’article est à lire gratuitement sur lechodupentagone.fr ».
-- Photos : uniquement des images libres (Wikimedia Commons, domaine public) ou fournies par l’éditeur. Crédit et licence affichés en bas de chaque plan (« Photo : auteur / Wikimedia Commons, CC BY-SA 4.0 »). Jamais de photo de presse.
+- Musique : toujours `assets/audio/musique-reels.m4a`, ajoutée automatiquement avec un fondu final.
+- Photos : uniquement des images libres (Wikimedia Commons, domaine public) ou fournies par l’éditeur. Aucun crédit dans la vidéo : la licence (CC BY-SA) est respectée en créditant auteur et licence en bas de l’article du site. Jamais de photo de presse.
 - Pas d’image d’illustration sans rapport avec le sujet.

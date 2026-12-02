@@ -23,3 +23,5 @@ La mairie explique que certains équipements arrivaient en fin de vie et que leu
 ## Le bilan doit précéder le prochain projet
 
 La majorité municipale devrait publier ce bilan avant de présenter ses nouveaux plans. Les Yonnais ont besoin de savoir quelles dépenses seront engagées, quels usages seront privilégiés et à quelle échéance. Pour les commerçants, le calendrier compte aussi. Quand faudra-t-il adapter les terrasses, organiser les livraisons ou informer les clients d’éventuels travaux ? Après cinq ans d’expérimentation, la mairie devrait pouvoir expliquer, chiffres à l’appui, ce qu’elle compte conserver et ce qu’elle compte corriger.
+
+<p class="credits" style="font-size:.8em;opacity:.7">Photos de la vidéo : Chabe01, Wikimedia Commons, licence CC BY-SA 4.0.</p>
