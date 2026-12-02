@@ -1,0 +1,23 @@
+---
+layout: null
+sitemap: false
+---
+{
+  "rubriques": {{ site.data.rubriques | jsonify }},
+  "articles": [
+  {%- for post in site.posts %}
+    {
+      "titre": {{ post.title | jsonify }},
+      "url": {{ post.url | relative_url | jsonify }},
+      "date": {{ post.date | date: "%d/%m/%Y" | jsonify }},
+      "categorie": {{ post.categorie | jsonify }},
+      "rubriques": {{ post.rubriques | default: empty | jsonify }},
+      "point_de_vue": {% if post.point_de_vue %}true{% else %}false{% endif %},
+      "video": {% if post.video %}true{% else %}false{% endif %},
+      "vignette": {% if post.vignette %}{{ post.vignette | relative_url | jsonify }}{% else %}null{% endif %},
+      "resume": {{ post.excerpt | strip_html | strip_newlines | strip | truncate: 130 | jsonify }},
+      "texte": {{ post.content | strip_html | strip_newlines | truncate: 3000 | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+  {%- endfor %}
+  ]
+}

@@ -53,26 +53,32 @@
   }
   </script>{% endif %}
   <meta name="theme-color" content="#071528">
-  <link rel="icon" href="{{ '/assets/identite/logo.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/identite/favicon-32.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/identite/apple-touch-icon.png' | relative_url }}">
   <link rel="preload" href="{{ '/assets/fonts/InterDisplay-Black.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
 </head>
 <body>
-<input type="checkbox" id="menu" class="menu-case" aria-hidden="true">
-<aside class="lateral">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<aside class="lateral" id="menu-principal" aria-label="Menu principal">
   <a class="marque" href="{{ '/' | relative_url }}">
-    <img src="{{ '/assets/identite/logo.png' | relative_url }}" alt="" width="46" height="46">
+    <img src="{{ '/assets/identite/logo-96.png' | relative_url }}" alt="" width="46" height="46">
     <span><b>L'Écho du</b><strong>Pentagone</strong></span>
   </a>
   <p class="slogan">{{ site.description }}</p>
-  <nav>
-    <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="actif"{% endif %}>Accueil</a>
-    <a href="{{ '/actualites/' | relative_url }}" {% if page.url == '/actualites/' %}class="actif"{% endif %}>Toute l'actualité</a>
-    <a href="{{ '/videos/' | relative_url }}" {% if page.url == '/videos/' %}class="actif"{% endif %}>Vidéos</a>
+  <form class="recherche-lat" role="search" action="{{ '/recherche/' | relative_url }}">
+    <label for="q-lat" class="visuellement-cache">Rechercher un article</label>
+    <input type="search" id="q-lat" name="q" placeholder="Rechercher…">
+  </form>
+  <nav aria-label="Rubriques et pages">
+    <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="actif" aria-current="page"{% endif %}>Accueil</a>
+    <a href="{{ '/actualites/' | relative_url }}"{% if page.url == '/actualites/' %} class="actif" aria-current="page"{% endif %}>Toute l'actualité</a>
+    <a href="{{ '/videos/' | relative_url }}"{% if page.url == '/videos/' %} class="actif" aria-current="page"{% endif %}>Vidéos</a>
     <p class="titre-nav">Rubriques</p>
     {% for r in site.data.rubriques %}
-    <a href="{{ '/rubriques/' | append: r.slug | append: '/' | relative_url }}" class="rub{% if page.rubrique == r.nom %} actif{% endif %}"><i style="background:{{ r.couleur }}"></i>{{ r.nom }}</a>
+    <a href="{{ '/rubriques/' | append: r.slug | append: '/' | relative_url }}" class="rub{% if page.rubrique == r.nom %} actif{% endif %}"{% if page.rubrique == r.nom %} aria-current="page"{% endif %}><i style="background:{{ r.couleur }}"></i>{{ r.nom }}</a>
     {% endfor %}
   </nav>
   <div class="bas-nav">
@@ -84,21 +90,23 @@
 </aside>
 <div class="page">
   <header class="haut">
-    <label for="menu" class="burger" aria-label="Menu"><span></span></label>
-    <a class="marque-mobile" href="{{ '/' | relative_url }}"><img src="{{ '/assets/identite/logo.png' | relative_url }}" alt="" width="46" height="46">L'Écho du Pentagone</a>
+    <button type="button" class="burger" aria-controls="menu-principal" aria-expanded="false"><span></span><b class="visuellement-cache">Menu</b></button>
+    <a class="marque-mobile" href="{{ '/' | relative_url }}"><img src="{{ '/assets/identite/logo-96.png' | relative_url }}" alt="" width="46" height="46">L'Écho du Pentagone</a>
+    <a class="loupe" href="{{ '/recherche/' | relative_url }}" aria-label="Rechercher"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
     <div class="continu">
       <span class="pastille">En continu</span>
       <div class="defile"><div class="piste">
-        {% for i in (1..2) %}{% for p in site.posts limit:8 %}<a href="{{ p.url | relative_url }}"><em>{{ p.categorie }}</em>{{ p.title }}</a>{% endfor %}{% endfor %}
+        {% for i in (1..2) %}{% for p in site.posts limit:8 %}<a href="{{ p.url | relative_url }}"{% if i == 2 %} aria-hidden="true" tabindex="-1"{% endif %}><em>{{ p.categorie }}</em>{{ p.title }}</a>{% endfor %}{% endfor %}
       </div></div>
+      <button type="button" class="pause" aria-pressed="false" aria-label="Mettre en pause le défilement"><span aria-hidden="true"></span></button>
     </div>
   </header>
-  <main>{{ content }}</main>
+  <main id="contenu" tabindex="-1">{{ content }}</main>
   <footer class="pied">
     <span>© {{ site.time | date: "%Y" }} {{ site.title }} — {{ site.description }}</span>
-    <span><a href="{{ '/contact/' | relative_url }}">Contact</a> · <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></span>
+    <span><a href="{{ '/recherche/' | relative_url }}">Rechercher</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a> · <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></span>
   </footer>
 </div>
-<label for="menu" class="voile" aria-hidden="true"></label>
+<div class="voile" hidden></div>
 </body>
 </html>

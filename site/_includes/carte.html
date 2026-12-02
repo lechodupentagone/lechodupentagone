@@ -1,7 +1,7 @@
 {% capture coul %}{% include couleur.html cat=include.post.categorie %}{% endcapture %}{% assign coul = coul | strip %}
 <a class="carte{% if include.post.vignette %} avec-photo{% endif %}" href="{{ include.post.url | relative_url }}">
   <div class="vignette" style="--c:{{ coul }}">
-    {% if include.post.vignette %}<img src="{{ include.post.vignette | relative_url }}" alt="" loading="lazy" width="640" height="360">{% else %}<svg viewBox="0 0 200 120" aria-hidden="true"><g fill="none" stroke="#fff"><path d="M150 18 186 44 172 86H128L114 44Z" stroke-opacity=".35" stroke-width="3"/><path d="M150 -2 207 39 185 106H115L93 39Z" stroke-opacity=".2" stroke-width="3"/><path d="M150 -22 228 34 198 126H102L72 34Z" stroke-opacity=".1" stroke-width="3"/></g></svg>{% endif %}
+    {% if include.post.vignette %}<img src="{% include miniature.html src=include.post.vignette %}" alt="" loading="lazy" width="640" height="360">{% else %}<svg viewBox="0 0 200 120" aria-hidden="true"><g fill="none" stroke="#fff"><path d="M150 18 186 44 172 86H128L114 44Z" stroke-opacity=".35" stroke-width="3"/><path d="M150 -2 207 39 185 106H115L93 39Z" stroke-opacity=".2" stroke-width="3"/><path d="M150 -22 228 34 198 126H102L72 34Z" stroke-opacity=".1" stroke-width="3"/></g></svg>{% endif %}
     <span class="vig-cat" aria-hidden="true">{{ include.post.categorie }}</span>
     {% if include.post.video %}<span class="vig-video">▶<span> Vidéo</span></span>{% endif %}
   </div>

@@ -45,6 +45,10 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Miniatures WebP des visuels et des vidéos
+        run: pip install --quiet "Pillow>=11" && python scripts/miniatures.py
       - uses: actions/jekyll-build-pages@v1
         with: { source: ./site, destination: ./_site }
       - uses: actions/upload-pages-artifact@v3

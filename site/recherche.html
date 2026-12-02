@@ -1,0 +1,47 @@
+---
+layout: default
+title: "Rechercher"
+permalink: /recherche/
+description: "Rechercher un article de L'Écho du Pentagone : actualité de La Roche-sur-Yon et de la Vendée."
+---
+<section class="bloc recherche">
+  <div class="bloc-titre"><h1>Rechercher</h1></div>
+  <form class="champ-recherche" role="search" action="{{ '/recherche/' | relative_url }}">
+    <label for="q" class="visuellement-cache">Mots à rechercher</label>
+    <input type="search" id="q" name="q" placeholder="Un lieu, un sujet, un nom…" autocomplete="off">
+    <button type="submit" class="bouton">Chercher</button>
+  </form>
+  <p class="sous" id="etat" aria-live="polite">Tapez au moins deux lettres.</p>
+  <div class="grille" id="resultats"></div>
+  <noscript><p class="vide">La recherche nécessite JavaScript. Vous pouvez parcourir <a href="{{ '/actualites/' | relative_url }}">toute l'actualité</a>.</p></noscript>
+</section>
+<script>
+{
+  const champ = document.getElementById('q'), etat = document.getElementById('etat'), zone = document.getElementById('resultats');
+  const norm = t => (t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’']/g, ' ');
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  let donnees = null;
+  const charger = () => donnees ??= fetch('{{ "/recherche.json" | relative_url }}').then(r => r.json()).then(d => {
+    const couleurs = Object.fromEntries(d.rubriques.map(r => [r.nom, r.couleur]));
+    d.articles.forEach(a => { a.coul = couleurs[a.categorie] || '#0B1F3A'; a.t = norm(a.titre); a.c = norm([a.categorie, ...a.rubriques, a.resume, a.texte].join(' ')); });
+    return d.articles;
+  });
+  const carte = a => `<a class="carte${a.vignette ? ' avec-photo' : ''}" href="${esc(a.url)}"><div class="vignette" style="--c:${a.coul}">${a.vignette ? `<img src="${esc(a.vignette)}" alt="" loading="lazy">` : ''}<span class="vig-cat" aria-hidden="true">${esc(a.categorie)}</span>${a.video ? '<span class="vig-video">▶<span> Vidéo</span></span>' : ''}</div><div class="corps"><p class="cat"><span class="cat-nom" style="color:${a.coul}">${esc(a.categorie)}</span>${a.point_de_vue ? '<span class="tag-pdv">Point de vue</span>' : ''}</p><h3>${esc(a.titre)}</h3><p class="resume">${esc(a.resume)}</p><p class="meta">${esc(a.date)}</p></div></a>`;
+  const chercher = async () => {
+    const mots = norm(champ.value).split(/\s+/).filter(m => m.length > 1);
+    if (!mots.length) { zone.innerHTML = ''; etat.textContent = 'Tapez au moins deux lettres.'; return; }
+    const articles = await charger();
+    const trouves = articles
+      .map(a => ({a, score: mots.every(m => a.t.includes(m) || a.c.includes(m)) ? mots.filter(m => a.t.includes(m)).length * 10 + 1 : 0}))
+      .filter(x => x.score).sort((x, y) => y.score - x.score).map(x => x.a);
+    zone.innerHTML = trouves.slice(0, 60).map(carte).join('');
+    etat.textContent = trouves.length ? `${trouves.length} article${trouves.length > 1 ? 's' : ''} trouvé${trouves.length > 1 ? 's' : ''}` : 'Aucun article ne correspond à cette recherche.';
+  };
+  let minuteur;
+  champ.addEventListener('input', () => { clearTimeout(minuteur); minuteur = setTimeout(() => { history.replaceState(null, '', champ.value ? '?q=' + encodeURIComponent(champ.value) : location.pathname); chercher(); }, 180); });
+  document.querySelector('.champ-recherche').addEventListener('submit', e => { e.preventDefault(); chercher(); });
+  const q = new URLSearchParams(location.search).get('q');
+  if (q) { champ.value = q; chercher(); }
+  champ.focus();
+}
+</script>

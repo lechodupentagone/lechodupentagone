@@ -16,12 +16,14 @@ layout: default
         <p class="maj-tete"><img src="{{ '/assets/identite/gyrophare.png' | relative_url }}" alt="" width="34" height="37"> Mise à jour · {{ m.date }}</p>
         {{ m.texte | markdownify }}
       </section>{% endfor %}
+      {% assign src_affiche = page.video | replace: ".mp4", ".jpg" %}{% capture affiche %}{% include miniature.html src=src_affiche %}{% endcapture %}{% assign affiche = affiche | strip %}
+      {% capture visuel %}{% include miniature.html src=page.image %}{% endcapture %}{% assign visuel = visuel | strip %}
       {% assign morceaux = content | split: "</p>" %}{% capture chapo %}{{ morceaux.first }}</p>{% endcapture %}
       {% if morceaux.size > 1 and page.image or morceaux.size > 1 and page.video %}{{ chapo }}
       <div class="media-mobile" id="media">
         {% if page.video %}<button type="button" class="lance-video" data-video="{{ page.video | relative_url }}" aria-label="Lire la vidéo">
-          <img src="{{ page.video | replace: ".mp4", ".jpg" | relative_url }}" alt="" loading="lazy" width="1080" height="1920"><span>▶ Voir la vidéo</span></button>
-        {% else %}<img src="{{ page.image | relative_url }}" alt="Visuel : {{ page.title | escape }}" loading="lazy" width="1080" height="1350">{% endif %}
+          <img src="{{ affiche }}" alt="" loading="lazy" width="1080" height="1920"><span>▶ Voir la vidéo</span></button>
+        {% else %}<img src="{{ visuel }}" alt="Visuel : {{ page.title | escape }}" loading="lazy" width="1080" height="1350">{% endif %}
       </div>
       {{ content | remove_first: chapo }}{% else %}{{ content }}{% endif %}
       {% unless content contains "Sources" %}{% if page.lien_source and page.lien_source != "" %}<p class="art-source">Source principale : <a href="{{ page.lien_source }}" rel="noopener">{{ page.source | default: "lien" }} ↗</a></p>{% endif %}{% endunless %}
@@ -32,28 +34,18 @@ layout: default
       </p>
     </div>
     <aside class="art-media">
-      {% if page.video %}<video data-src="{{ page.video | relative_url }}" data-poster="{{ page.video | replace: ".mp4", ".jpg" | relative_url }}" preload="none" controls playsinline muted></video>
-      {% elsif page.image %}<img src="{{ page.image | relative_url }}" alt="Visuel : {{ page.title | escape }}" loading="lazy" width="1080" height="1350">{% endif %}
+      {% if page.video %}<video data-src="{{ page.video | relative_url }}" data-poster="{{ affiche }}" preload="none" controls playsinline muted></video>
+      {% elsif page.image %}<img src="{{ visuel }}" alt="Visuel : {{ page.title | escape }}" loading="lazy" width="1080" height="1350">{% endif %}
     </aside>
   </div>
 </article>
-{% assign autres = site.posts | where: "categorie", page.categorie %}
-{% if autres.size > 1 %}
+{% comment %} À lire aussi : articles qui partagent au moins une rubrique avec celui-ci {% endcomment %}
+{% assign mes_rubs = page.rubriques | default: empty %}{% if mes_rubs.size == 0 %}{% assign mes_rubs = page.categorie | split: "|" %}{% endif %}
+{% assign n = 0 %}
+{% capture lies %}{% for post in site.posts %}{% if n < 4 and post.url != page.url %}{% assign lie = false %}{% for r in mes_rubs %}{% if post.categorie == r or post.rubriques contains r %}{% assign lie = true %}{% endif %}{% endfor %}{% if lie %}{% include carte.html post=post %}{% assign n = n | plus: 1 %}{% endif %}{% endif %}{% endfor %}{% endcapture %}
+{% if n > 0 %}
 <section class="bloc">
   <div class="bloc-titre"><h2>À lire aussi</h2></div>
-  <div class="grille">{% assign n = 0 %}{% for post in autres %}{% if post.url != page.url and n < 4 %}{% include carte.html post=post %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}</div>
+  <div class="grille">{{ lies }}</div>
 </section>
 {% endif %}
-<script>
-{
-  // Grand écran : la vidéo de la colonne de droite ne se charge que si elle est affichée
-  const v = document.querySelector('.art-media video');
-  if (v && getComputedStyle(v.parentElement).display !== 'none') { v.poster = v.dataset.poster; v.src = v.dataset.src; }
-  // Mobile : la vidéo ne se charge qu'au clic sur « Voir la vidéo »
-  document.querySelectorAll('.lance-video').forEach(b => b.addEventListener('click', () => {
-    const video = document.createElement('video');
-    Object.assign(video, {src: b.dataset.video, poster: b.querySelector('img').src, controls: true, playsInline: true, autoplay: true});
-    b.replaceWith(video); video.play().catch(() => {});
-  }));
-}
-</script>

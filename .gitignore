@@ -3,3 +3,4 @@ _site/
 essai.jpg
 .env
 *.json.key
+site/assets/miniatures/

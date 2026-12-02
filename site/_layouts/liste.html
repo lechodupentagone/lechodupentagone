@@ -6,5 +6,6 @@ layout: default
   {% assign n = 0 %}
   {% capture cartes %}{% for post in site.posts %}{% if page.rubrique == nil or post.categorie == page.rubrique or post.rubriques contains page.rubrique %}{% include carte.html post=post %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}{% endcapture %}
   <p class="sous">{{ n }} article{% if n > 1 %}s{% endif %}</p>
-  <div class="grille">{{ cartes }}{% if n == 0 %}<p class="vide">Aucun article dans cette rubrique pour l'instant.</p>{% endif %}</div>
+  <div class="grille" data-par-page="24">{{ cartes }}{% if n == 0 %}<p class="vide">Aucun article dans cette rubrique pour l'instant.</p>{% endif %}</div>
+  {% if n > 24 %}<p class="plus"><button type="button" class="bouton bouton-2 voir-plus" hidden>Voir plus d'articles</button></p>{% endif %}
 </section>
