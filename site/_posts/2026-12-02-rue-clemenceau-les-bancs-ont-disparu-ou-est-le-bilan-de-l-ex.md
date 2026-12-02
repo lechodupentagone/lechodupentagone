@@ -8,6 +8,7 @@ rubriques:
   - Municipal
   - Économie
 image: /assets/visuels/2026-12-02-rue-clemenceau-les-bancs-ont-disparu-ou-est-le-bilan-de-l-ex.jpg
+video: /assets/videos/2026-12-02-rue-clemenceau-les-bancs-ont-disparu-ou-est-le-bilan-de-l-ex.mp4
 ---
 **La Ville a démonté en novembre les modules en bois installés en 2021 dans la rue Clemenceau. La majorité municipale présentera les grandes lignes du prochain aménagement début 2027. Avant d’engager de nouvelles dépenses, elle devrait rendre compte de ce que le premier projet a coûté et apporté au centre-ville.**
 

@@ -34,3 +34,11 @@ Chaque matin, Claude prépare 3 à 5 sujets pour L'Écho du Pentagone. L’édit
 3. `python scripts/propositions.py propositions/AAAA-MM-JJ/brouillon.json`
 4. Commit et push sur `main`. La prochaine collecte importe les articles dans la Sheet.
 5. Publier la page `propositions/AAAA-MM-JJ/index.html` et ses fichiers comme artifact. Republier l'artifact dont le slug figure dans `propositions/ARTIFACT.txt`, en mode replace, pour garder le même lien.
+
+## Reels « photos » (style de référence, déc. 2026)
+Pour un Reel illustré de vraies photos : `python scripts/reel_photo.py plan.json sortie.mp4`.
+- Écran titre bleu marine, surtitre « LA ROCHE-SUR-YON » (ajouter « · POINT DE VUE » pour un texte d’opinion), question en jaune.
+- 4 à 6 plans photo : badge « L’ÉCHO DU PENTAGONE » en haut à gauche, une phrase courte dans un bandeau marine, texte jaune ; zoom lent et fondus.
+- Écran final : logo, « L’article est à lire gratuitement sur lechodupentagone.fr ».
+- Photos : uniquement des images libres (Wikimedia Commons, domaine public) ou fournies par l’éditeur. Crédit et licence affichés en bas de chaque plan (« Photo : auteur / Wikimedia Commons, CC BY-SA 4.0 »). Jamais de photo de presse.
+- Pas d’image d’illustration sans rapport avec le sujet.
