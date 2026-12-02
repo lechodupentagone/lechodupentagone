@@ -6,9 +6,9 @@ layout: default
 {% assign rub = site.data.rubriques | where: "nom", page.categorie | first %}
 <article class="article">
   <header class="art-tete">
-    <p class="etiquettes">{% assign toutes = page.rubriques | default: empty %}{% if toutes.size == 0 %}{% assign toutes = page.categorie | split: "|" %}{% endif %}{% for nom in toutes %}{% assign r = site.data.rubriques | where: "nom", nom | first %}{% if r %}<a class="tag-cat" style="background:{{ r.couleur }}" href="{{ '/rubriques/' | append: r.slug | append: '/' | relative_url }}">{{ r.nom }}</a>{% endif %}{% endfor %}{% if page.point_de_vue %}<span class="tag-cat" style="background:#0F172A">Point de vue</span>{% endif %}</p>
+    <p class="etiquettes">{% assign toutes = page.rubriques | default: empty %}{% if toutes.size == 0 %}{% assign toutes = page.categorie | split: "|" %}{% endif %}{% for nom in toutes %}{% assign r = site.data.rubriques | where: "nom", nom | first %}{% if r %}<a class="tag-cat" style="background:{{ r.couleur }}" href="{{ '/rubriques/' | append: r.slug | append: '/' | relative_url }}">{{ r.nom }}</a>{% endif %}{% endfor %}{% if page.point_de_vue %}<span class="tag-cat tag-pdv-art">Point de vue</span>{% endif %}</p>
     <h1>{{ page.title }}</h1>
-    <p class="meta">Publié le {{ page.date | date: "%d/%m/%Y" }}{% if page.mises_a_jour %} · <a href="#maj">Mis à jour le {{ page.mises_a_jour.first.date }}</a>{% endif %}{% if page.source and page.source != "" %} · Source : {{ page.source }}{% endif %}</p>
+    <p class="meta">Publié le {{ page.date | date: "%d/%m/%Y" }}{% if page.mises_a_jour %} · <a href="#maj">Mis à jour le {{ page.mises_a_jour.first.date }}</a>{% endif %}{% if page.source and page.source != "" %} · Source : {{ page.source }}{% endif %}{% if page.video %}<a class="lien-video" href="#media">▶ Vidéo</a>{% endif %}</p>
   </header>
   <div class="art-grille">
     <div class="art-corps">
@@ -16,7 +16,14 @@ layout: default
         <p class="maj-tete"><img src="{{ '/assets/identite/gyrophare.png' | relative_url }}" alt="" width="34" height="37"> Mise à jour · {{ m.date }}</p>
         {{ m.texte | markdownify }}
       </section>{% endfor %}
-      {{ content }}
+      {% assign morceaux = content | split: "</p>" %}{% capture chapo %}{{ morceaux.first }}</p>{% endcapture %}
+      {% if morceaux.size > 1 and page.image or morceaux.size > 1 and page.video %}{{ chapo }}
+      <div class="media-mobile" id="media">
+        {% if page.video %}<button type="button" class="lance-video" data-video="{{ page.video | relative_url }}" aria-label="Lire la vidéo">
+          <img src="{{ page.video | replace: ".mp4", ".jpg" | relative_url }}" alt="" loading="lazy" width="1080" height="1920"><span>▶ Voir la vidéo</span></button>
+        {% else %}<img src="{{ page.image | relative_url }}" alt="Visuel : {{ page.title | escape }}" loading="lazy" width="1080" height="1350">{% endif %}
+      </div>
+      {{ content | remove_first: chapo }}{% else %}{{ content }}{% endif %}
       {% unless content contains "Sources" %}{% if page.lien_source and page.lien_source != "" %}<p class="art-source">Source principale : <a href="{{ page.lien_source }}" rel="noopener">{{ page.source | default: "lien" }} ↗</a></p>{% endif %}{% endunless %}
       <p class="partage">Partager :
         <a href="https://www.facebook.com/sharer/sharer.php?u={{ url_abs | url_encode }}" rel="noopener">Facebook</a>
@@ -25,8 +32,8 @@ layout: default
       </p>
     </div>
     <aside class="art-media">
-      {% if page.video %}<video src="{{ page.video | relative_url }}" poster="{{ page.video | replace: ".mp4", ".jpg" | relative_url }}" preload="none" controls playsinline muted></video>
-      {% elsif page.image %}<img src="{{ page.image | relative_url }}" alt="">{% endif %}
+      {% if page.video %}<video data-src="{{ page.video | relative_url }}" data-poster="{{ page.video | replace: ".mp4", ".jpg" | relative_url }}" preload="none" controls playsinline muted></video>
+      {% elsif page.image %}<img src="{{ page.image | relative_url }}" alt="Visuel : {{ page.title | escape }}" loading="lazy" width="1080" height="1350">{% endif %}
     </aside>
   </div>
 </article>
@@ -37,3 +44,16 @@ layout: default
   <div class="grille">{% assign n = 0 %}{% for post in autres %}{% if post.url != page.url and n < 4 %}{% include carte.html post=post %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}</div>
 </section>
 {% endif %}
+<script>
+{
+  // Grand écran : la vidéo de la colonne de droite ne se charge que si elle est affichée
+  const v = document.querySelector('.art-media video');
+  if (v && getComputedStyle(v.parentElement).display !== 'none') { v.poster = v.dataset.poster; v.src = v.dataset.src; }
+  // Mobile : la vidéo ne se charge qu'au clic sur « Voir la vidéo »
+  document.querySelectorAll('.lance-video').forEach(b => b.addEventListener('click', () => {
+    const video = document.createElement('video');
+    Object.assign(video, {src: b.dataset.video, poster: b.querySelector('img').src, controls: true, playsInline: true, autoplay: true});
+    b.replaceWith(video); video.play().catch(() => {});
+  }));
+}
+</script>

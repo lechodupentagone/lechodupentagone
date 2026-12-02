@@ -32,5 +32,6 @@ content:
       - { name: source, label: Source (nom), type: string }
       - { name: lien_source, label: Lien de la source, type: string }
       - { name: image, label: Visuel, type: image }
+      - { name: vignette, label: "Photo de vignette (facultatif, format paysage, sans texte)", type: image }
       - { name: video, label: Vidéo (chemin, facultatif), type: string }
       - { name: body, label: Texte de l'article, type: rich-text }

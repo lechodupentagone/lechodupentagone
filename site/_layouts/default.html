@@ -3,12 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  {% assign titre_page = page.title | default: site.titre_accueil | default: site.title %}
+  {% capture desc_page %}{% if page.description %}{{ page.description }}{% elsif page.layout == 'post' %}{{ page.excerpt }}{% else %}{{ site.description_longue | default: site.description }}{% endif %}{% endcapture %}
+  {% assign desc_page = desc_page | strip_html | strip_newlines | strip | truncate: 160 %}
+  {% assign url_page = page.url | replace: 'index.html', '' | absolute_url %}
+  <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ site.titre_accueil }}{% endif %}</title>
+  <meta name="description" content="{{ desc_page | escape }}">
+  <link rel="canonical" href="{{ url_page }}">
   <meta property="og:site_name" content="{{ site.title }}">
-  <meta property="og:title" content="{{ page.title | default: site.title }}">
-  <meta property="og:url" content="{{ page.url | absolute_url }}">
-  {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">{% else %}<meta property="og:image" content="{{ '/assets/identite/logo.png' | absolute_url }}">{% endif %}
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ titre_page | escape }}">
+  <meta property="og:description" content="{{ desc_page | escape }}">
+  <meta property="og:url" content="{{ url_page }}">
+  {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">
+  <meta property="og:image:width" content="1080"><meta property="og:image:height" content="1350">{% else %}<meta property="og:image" content="{{ '/assets/identite/partage.jpg' | absolute_url }}">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">{% endif %}
+  <meta property="og:image:alt" content="{{ titre_page | escape }}">
+  {% if page.layout == 'post' %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  <meta property="article:section" content="{{ page.categorie }}">{% endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  {% if page.layout == 'post' %}<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "{% if page.point_de_vue %}OpinionNewsArticle{% else %}NewsArticle{% endif %}",
+    "headline": {{ page.title | truncate: 110 | jsonify }},
+    "description": {{ desc_page | jsonify }},
+    "datePublished": "{{ page.date | date_to_xmlschema }}",
+    "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+    "mainEntityOfPage": "{{ url_page }}",
+    "inLanguage": "fr-FR",
+    "articleSection": {{ page.categorie | jsonify }},
+    {% if page.image %}"image": ["{{ page.image | absolute_url }}"],{% endif %}
+    "author": { "@type": "Organization", "name": {{ site.title | jsonify }}, "url": "{{ '/' | absolute_url }}" },
+    "publisher": { "@type": "NewsMediaOrganization", "name": {{ site.title | jsonify }}, "url": "{{ '/' | absolute_url }}",
+      "logo": { "@type": "ImageObject", "url": "{{ '/assets/identite/logo.png' | absolute_url }}" } }
+  }
+  </script>{% elsif page.url == '/' %}<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": {{ site.title | jsonify }},
+    "url": "{{ '/' | absolute_url }}",
+    "logo": "{{ '/assets/identite/logo.png' | absolute_url }}",
+    "description": {{ site.description | jsonify }},
+    "areaServed": "La Roche-sur-Yon, Vendée",
+    "email": "lechodupentagone@gmail.com",
+    "sameAs": ["https://www.instagram.com/lechodupentagone/", "https://www.facebook.com/profile.php?id=61596729337569"]
+  }
+  </script>{% endif %}
   <meta name="theme-color" content="#071528">
   <link rel="icon" href="{{ '/assets/identite/logo.png' | relative_url }}">
   <link rel="preload" href="{{ '/assets/fonts/InterDisplay-Black.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
@@ -19,7 +62,7 @@
 <input type="checkbox" id="menu" class="menu-case" aria-hidden="true">
 <aside class="lateral">
   <a class="marque" href="{{ '/' | relative_url }}">
-    <img src="{{ '/assets/identite/logo.png' | relative_url }}" alt="">
+    <img src="{{ '/assets/identite/logo.png' | relative_url }}" alt="" width="46" height="46">
     <span><b>L'Écho du</b><strong>Pentagone</strong></span>
   </a>
   <p class="slogan">{{ site.description }}</p>
@@ -42,7 +85,7 @@
 <div class="page">
   <header class="haut">
     <label for="menu" class="burger" aria-label="Menu"><span></span></label>
-    <a class="marque-mobile" href="{{ '/' | relative_url }}"><img src="{{ '/assets/identite/logo.png' | relative_url }}" alt="">L'Écho du Pentagone</a>
+    <a class="marque-mobile" href="{{ '/' | relative_url }}"><img src="{{ '/assets/identite/logo.png' | relative_url }}" alt="" width="46" height="46">L'Écho du Pentagone</a>
     <div class="continu">
       <span class="pastille">En continu</span>
       <div class="defile"><div class="piste">

@@ -13,7 +13,7 @@ layout: default
         {% assign resume = post.excerpt | strip_html | strip_newlines | strip %}{% if resume != post.title %}<p class="chapeau">{{ resume | truncate: 260 }}</p>{% endif %}
         <p class="meta">{{ post.date | date: "%d/%m/%Y" }} · <a href="{{ post.url | relative_url }}">Lire l'article →</a></p>
       </div>
-      {% if post.image %}<a class="une-visuel" href="{{ post.url | relative_url }}"><img src="{{ post.image | relative_url }}" alt=""></a>{% endif %}
+      {% if post.image %}<a class="une-visuel" href="{{ post.url | relative_url }}"><img src="{{ post.image | relative_url }}" alt="" width="1080" height="1350"{% unless forloop.first %} loading="lazy"{% endunless %}></a>{% endif %}
     </article>
   {% endfor %}
   </div>
@@ -39,9 +39,11 @@ layout: default
   </div>
 </section>
 
+{% comment %} Blocs par rubrique : uniquement les articles qui ne sont pas déjà affichés plus haut (une + dernières actualités) {% endcomment %}
+{% assign deja_vus = decal | plus: 12 %}
 {% for r in site.data.rubriques %}
 {% assign n = 0 %}
-{% capture cartes %}{% for post in site.posts %}{% if n < 4 %}{% if post.categorie == r.nom or post.rubriques contains r.nom %}{% include carte.html post=post %}{% assign n = n | plus: 1 %}{% endif %}{% endif %}{% endfor %}{% endcapture %}
+{% capture cartes %}{% for post in site.posts offset:deja_vus %}{% if n < 4 %}{% if post.categorie == r.nom or post.rubriques contains r.nom %}{% include carte.html post=post %}{% assign n = n | plus: 1 %}{% endif %}{% endif %}{% endfor %}{% endcapture %}
 {% if n > 0 %}
 <section class="bloc">
   <div class="bloc-titre"><h2><i class="puce" style="background:{{ r.couleur }}"></i>{{ r.nom }}</h2><a href="{{ '/rubriques/' | append: r.slug | append: '/' | relative_url }}">Tout voir →</a></div>

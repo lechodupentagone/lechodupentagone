@@ -1,0 +1,13 @@
+---
+layout: default
+title: "Page introuvable"
+permalink: /404.html
+sitemap: false
+---
+<section class="bloc introuvable">
+  <p class="code-404">404</p>
+  <h1>Cette page n'existe pas (ou plus)</h1>
+  <p class="sous">L'adresse est peut-être mal saisie, ou l'article a été déplacé. Voici les dernières actualités :</p>
+  <p><a class="bouton" href="{{ '/' | relative_url }}">Retour à l'accueil</a> <a class="bouton bouton-2" href="{{ '/actualites/' | relative_url }}">Toute l'actualité</a></p>
+  <div class="grille">{% for post in site.posts limit:4 %}{% include carte.html post=post %}{% endfor %}</div>
+</section>
