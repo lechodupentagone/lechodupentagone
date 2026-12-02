@@ -43,3 +43,9 @@ Pour un Reel illustré de vraies photos : `python scripts/reel_photo.py plan.jso
 - Musique : toujours `assets/audio/musique-reels.m4a`, ajoutée automatiquement avec un fondu final.
 - Photos : uniquement des images libres (Wikimedia Commons, domaine public) ou fournies par l’éditeur. Aucun crédit dans la vidéo : la licence (CC BY-SA) est respectée en créditant auteur et licence en bas de l’article du site. Jamais de photo de presse.
 - Pas d’image d’illustration sans rapport avec le sujet.
+
+## Articles proposés par l’éditeur (déc. 2026)
+Quand l’éditeur transmet un article qu’il a rédigé, en une seule passe :
+1. Mise en page pour le site : correction de l’orthographe et de la syntaxe seulement, chapeau en gras, intertitres, visuel de couverture, rubriques ; « Point de vue » si c’est un texte d’opinion. Commit et push sur `main` (mise en ligne automatique).
+2. Reel avec `scripts/reel_photo.py` (style et musique ci-dessus), ajouté à l’article (`video:`) et envoyé à l’éditeur.
+3. Un texte court, identique pour Facebook et Instagram, pour accompagner le Reel : titre, 2 à 3 phrases, lien de l’article (`https://lechodupentagone.fr/AAAA/MM/slug/`), 4 à 6 hashtags.
