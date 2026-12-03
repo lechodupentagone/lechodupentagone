@@ -5,6 +5,7 @@ date: 2026-12-03 16:53:16 +0100
 categorie: Municipal
 point_de_vue: true
 rubriques:
+  - Chronique politique
   - Municipal
   - Économie
 image: /assets/visuels/2026-12-03-dette-de-la-roche-sur-yon-apres-l-audit-quels-choix-pour-le-budget-2027.jpg
