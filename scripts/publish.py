@@ -53,7 +53,7 @@ title: "{titre}"
 date: {date:%Y-%m-%d %H:%M:%S} +0100
 categorie: "{rubs[0] if rubs else ''}"
 rubriques: [{", ".join('"' + r + '"' for r in rubs)}]
-source: "{e.get('source', '')}"
+{"point_de_vue: true" + chr(10) if "Chronique politique" in rubs else ""}source: "{e.get('source', '')}"
 lien_source: "{e.get('lien', '')}"
 image: "/{image_rel}"
 {('video: "/' + video_rel + '"' + chr(10)) if video_rel else ''}---

@@ -21,6 +21,7 @@ marque:
     Sport: "#C2410C"
     Culture: "#BE185D"
     Société: "#0B1F3A"
+    Chronique politique: "#B45309"
 
 # Publication automatique sur Instagram/Facebook (false = je poste moi-même)
 reseaux_auto: false
@@ -82,4 +83,4 @@ presse_exclure: ["météo", "meteo", "tous les avis", "les notes des", "horoscop
 archiver_pdf_actes: true    # copie les PDF retenus dans archives/actes/
 
 # Catégories proposées dans la file de validation
-categories: [Municipal, Agglo, Vendée, Faits divers, Économie, Sport, Culture, Société]
+categories: [Municipal, Agglo, Vendée, Faits divers, Économie, Sport, Culture, Société, Chronique politique]

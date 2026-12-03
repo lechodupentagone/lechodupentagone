@@ -12,10 +12,22 @@ Chaque matin, Claude prépare 3 à 5 sujets pour L'Écho du Pentagone. L’édit
 - Les actes municipaux non délibérés (décisions du maire, arrêtés) sont un angle propre au média. Expliquer ce qu'ils changent concrètement, en citant le numéro de l'acte.
 - Mélanger les catégories. Au moins un sujet « positif » ou pratique par jour.
 
+## Ligne éditoriale (fixée par l’éditeur, déc. 2026)
+Le média a deux registres, toujours séparés et signalés.
+1. **L’info pratique et le patrimoine** (ton neutre) : ce qu’il faut savoir pour sa semaine (horaires, lieux, gratuit/payant, réservation, « en pratique » en fin d’article), et des sujets « Saviez-vous que… » sur l’histoire de la ville. Écrits pour le lecteur (« vous »), concrets, sans jugement.
+2. **La Chronique politique** (opinion assumée) : la majorité municipale et l’Agglo face à leurs comptes. Proposer chaque jour au moins un sujet de ce registre quand la veille s’y prête.
+   - Angle : demander des comptes, chiffres à l’appui. Coût réel d’un projet, bilan d’une expérimentation, écart entre annonce et réalisation, calendrier, conséquences concrètes pour les Yonnais et les commerçants, arbitrages budgétaires (économies avant impôts, dépenses récurrentes, entretien du patrimoine).
+   - Défense des libertés publiques (réunion, expression), y compris pour des événements qui déplaisent ; mêmes règles pour tous dans l’usage des équipements publics.
+   - Construction type : titre en question ou en constat (« … Où est le bilan ? », « … quels choix pour … ? ») ; chapeau qui pose le fait et ce que la majorité « doit » ou « devrait » faire ; intertitres courts ; liste de questions précises restées sans réponse ; conclusion ferme sur ce qui est attendu et sur quoi la majorité « devra être jugée ».
+   - Ton ferme, sans adjectif insultant ni attaque personnelle. On critique des décisions et des absences de réponse, pas des personnes.
+   - `categorie` : « Chronique politique » (le site ajoute l’étiquette « Point de vue »). `autres_rubriques` : la rubrique du sujet (Municipal, Agglo, Économie…). Titre possible : « Chronique politique | … ».
+   - Les faits restent sourcés et vérifiés comme pour l’info. Jamais d’insinuation fondée sur une source anonyme ou non vérifiable ; une question ne doit pas sous-entendre une faute qu’on ne peut pas établir. Si un angle repose sur un élément invérifiable, le signaler à l’éditeur au lieu de l’écrire.
+   - Reel de ce registre : surtitre « LA ROCHE-SUR-YON · POINT DE VUE », dernière phrase = la question ou l’exigence principale.
+
 ## Règles de rédaction
 - Écrire avec nos propres mots. Ne jamais reproduire de phrase d'un article de presse (droit voisin), ni de photo. Citer et lier chaque source.
 - N'écrire que des faits vérifiés dans les sources : dates, montants, noms. Sinon, ne pas l'écrire. Pas d'extrapolation.
-- Ton neutre et factuel. Le média « parle à tout le monde » : pas d'opinion, pas d'adjectifs de jugement, pas de prise de parti politique. Les positions des élus et des groupes sont rapportées comme telles, avec leur auteur.
+- Registre info : ton neutre et factuel, pas d'opinion ni d'adjectifs de jugement. Les positions des élus et des groupes sont rapportées comme telles, avec leur auteur. Toute opinion va dans la Chronique politique (voir « Ligne éditoriale »).
 - Faits divers : pas de nom de victime ni de mis en cause non public, pas de détail sordide, présomption d'innocence.
 - Le gentilé est « Yonnais » (jamais « Rochelais »).
 
