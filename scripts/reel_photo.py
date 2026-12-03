@@ -72,6 +72,8 @@ def calque(texte, credit):
 
 
 def fond(photo):
+    if not photo:   # plan sans photo : fond marine
+        return Image.new("RGB", (round(W * 1.12), round(H * 1.12)), NAVY)
     im = Image.open(photo).convert("RGB")
     s = max(W * 1.12 / im.width, H * 1.12 / im.height)   # marge pour le zoom lent
     return im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
@@ -82,7 +84,7 @@ def main(plan_f, sortie):
     tmp = Path(tempfile.mkdtemp()); n = 0
     segments = [("fixe", ecran_titre(plan["surtitre"], plan["titre"]), D_TITRE)]
     for p in plan["plans"]:
-        segments.append(("photo", (fond(p["photo"]), calque(p["texte"], p.get("credit", ""))), p.get("duree", D_PLAN)))
+        segments.append(("photo", (fond(p.get("photo")), calque(p["texte"], p.get("credit", ""))), p.get("duree", D_PLAN)))
     segments.append(("fixe", ecran_fin(), D_FIN))
     precedent = None
     for i, (genre, contenu, duree) in enumerate(segments):
