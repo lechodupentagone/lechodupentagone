@@ -3,7 +3,7 @@ layout: post
 title: >-
   Canon français à La Roche-sur-Yon : la CGT demande l'annulation, la Ville s'en
   tient à la décision du préfet
-date: 2026-11-30
+date: 2026-11-30 15:02:25 +0100
 categorie: Société
 rubriques:
   - Société

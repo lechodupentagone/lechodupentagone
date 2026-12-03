@@ -53,3 +53,7 @@ Quand l’éditeur transmet un article qu’il a rédigé, en une seule passe :
 ## Reels « chaîne info » (déc. 2026)
 Sur demande de l’éditeur (style « BFM / CNews ») : `python scripts/reel_info.py plan.json sortie.mp4`.
 Fond bleu animé, grand titre du sujet en haut, étiquette rouge (« POINT DE VUE » pour l’opinion, « INFO » sinon), bandeaux blancs avec un mot-clé rouge qui glissent, bandeau défilant en bas, même écran final et même musique. Aucun logo ni charte d’une vraie chaîne.
+
+## Dates et rubrique « Chronique politique » (déc. 2026)
+- Toujours dater un article avec l’heure de mise en ligne : `date: AAAA-MM-JJ HH:MM:SS +0100`. Sans heure, les articles d’un même jour sont classés par ordre alphabétique et non par ordre de parution.
+- Tout texte d’opinion (`point_de_vue: true`) reçoit aussi la rubrique « Chronique politique » en première position dans `rubriques`.

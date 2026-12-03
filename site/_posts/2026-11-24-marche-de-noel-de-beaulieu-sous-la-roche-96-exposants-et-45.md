@@ -2,7 +2,7 @@
 layout: post
 title: "Marché de Noël de Beaulieu-sous-la-Roche : 96 exposants et 45 000
   visiteurs attendus du 4 au 6 décembre"
-date: 2026-11-24
+date: 2026-11-24 15:13:08 +0100
 categorie: Vendée
 source: Ouest-France · Office de tourisme du Pays des Achards
 lien_source: https://www.ouest-france.fr/societe/fetes/noel/96-exposants-45-000-visiteurs-a-beaulieu-sous-la-roche-le-plus-grand-marche-de-noel-de-vendee-se-prepare-a233c8fa-e452-11f1-8937-e3b17ddb6abc

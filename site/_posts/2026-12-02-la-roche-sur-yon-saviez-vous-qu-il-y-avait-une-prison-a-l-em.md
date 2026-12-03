@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "La Roche-sur-Yon. Saviez-vous qu’il y avait une prison à l’emplacement de l’actuelle mairie ?"
-date: 2026-12-02
+date: 2026-12-02 08:17:01 +0100
 categorie: Culture
 rubriques:
   - Culture

@@ -2,7 +2,7 @@
 layout: post
 title: Les Rosies veulent retirer Napoléon de la salle des mariages et
   rebaptiser le jardin Joséphine-de-Beauharnais
-date: 2026-11-24
+date: 2026-11-24 17:32:21 +0100
 categorie: Municipal
 rubriques:
   - Municipal

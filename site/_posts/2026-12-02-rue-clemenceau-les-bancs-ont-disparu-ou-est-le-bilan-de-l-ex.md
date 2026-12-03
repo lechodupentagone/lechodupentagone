@@ -1,10 +1,11 @@
 ---
 layout: post
 title: "Rue Clemenceau, les bancs ont disparu. Où est le bilan de l’expérimentation ?"
-date: 2026-12-02
+date: 2026-12-02 08:17:02 +0100
 categorie: Municipal
 point_de_vue: true
 rubriques:
+  - Chronique politique
   - Municipal
   - Économie
 image: /assets/visuels/2026-12-02-rue-clemenceau-les-bancs-ont-disparu-ou-est-le-bilan-de-l-ex.jpg

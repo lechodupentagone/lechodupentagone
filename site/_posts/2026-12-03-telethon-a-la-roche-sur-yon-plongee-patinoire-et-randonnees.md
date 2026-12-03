@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Téléthon à La Roche-sur-Yon. Plongée, patinoire et randonnées, que faire ce week-end ?"
-date: 2026-12-03
+date: 2026-12-03 09:01:21 +0100
 categorie: Société
 rubriques:
   - Société

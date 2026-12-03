@@ -1,3 +1,4 @@
+- { nom: "Chronique politique", slug: "chronique-politique", couleur: "#B45309" }
 - { nom: "Municipal", slug: "municipal", couleur: "#1D4ED8" }
 - { nom: "Agglo", slug: "agglo", couleur: "#0F766E" }
 - { nom: "Vendée", slug: "vendee", couleur: "#15803D" }

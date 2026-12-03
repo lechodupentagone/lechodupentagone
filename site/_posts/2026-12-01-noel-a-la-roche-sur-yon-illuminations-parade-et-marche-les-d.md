@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Noël à La Roche-sur-Yon : illuminations, parade et marché, les dates à retenir en décembre"
-date: 2026-12-01
+date: 2026-12-01 19:38:28 +0100
 categorie: Culture
 rubriques:
   - Culture

@@ -3,10 +3,11 @@ layout: post
 title: >-
   Stationnement à La Roche-sur-Yon. Pourquoi faut-il changer de site pour éviter
   les frais EasyPark ?
-date: 2026-12-01
+date: 2026-12-01 19:06:01 +0100
 categorie: Municipal
 point_de_vue: true
 rubriques:
+  - Chronique politique
   - Municipal
   - Économie
 image: /assets/visuels/2026-12-01-stationnement-a-la-roche-sur-yon-pourquoi-faut-il-changer-de.jpg

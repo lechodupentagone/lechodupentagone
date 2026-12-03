@@ -3,7 +3,7 @@ layout: post
 title: >-
   Une mini-forêt de 1 600 arbres plantée au centre hospitalier Georges-Mazurelle
   à La Roche-sur-Yon
-date: 2026-11-30
+date: 2026-11-30 14:27:10 +0100
 categorie: Société
 rubriques:
   - Société

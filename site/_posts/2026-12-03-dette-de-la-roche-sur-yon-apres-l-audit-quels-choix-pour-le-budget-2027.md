@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Chronique politique | Dette de La Roche-sur-Yon. Après l’audit, quels choix pour le budget 2027 ?"
-date: 2026-12-03
+date: 2026-12-03 16:53:16 +0100
 categorie: Municipal
 point_de_vue: true
 rubriques:

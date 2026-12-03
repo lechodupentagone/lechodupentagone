@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ALERTE INFO : Le Canon Français est annulé à La Roche-sur-Yon"
-date: 2026-12-03
+date: 2026-12-03 11:57:40 +0100
 categorie: Municipal
 rubriques:
   - Municipal

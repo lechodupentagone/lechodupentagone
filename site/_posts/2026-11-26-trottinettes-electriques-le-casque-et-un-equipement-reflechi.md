@@ -2,7 +2,7 @@
 layout: post
 title: "Trottinettes électriques : le casque et un équipement réfléchissant
   deviennent obligatoires en Vendée"
-date: 2026-11-26
+date: 2026-11-26 09:00:48 +0100
 categorie: Vendée
 rubriques:
   - Vendée

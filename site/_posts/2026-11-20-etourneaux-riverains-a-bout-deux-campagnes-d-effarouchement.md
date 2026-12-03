@@ -2,7 +2,7 @@
 layout: post
 title: "Étourneaux : riverains à bout, deux campagnes d'effarouchement en 2026,
   quelles suites ?"
-date: 2026-11-24
+date: 2026-11-24 16:02:52 +0100
 categorie: Municipal
 rubriques:
   - Municipal

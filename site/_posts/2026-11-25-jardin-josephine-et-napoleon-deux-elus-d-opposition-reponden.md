@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Jardin Joséphine et Napoléon : deux élus d'opposition répondent aux Rosies"
-date: 2026-11-25
+date: 2026-11-25 09:08:20 +0100
 categorie: Municipal
 rubriques:
   - Municipal
