@@ -49,3 +49,7 @@ Quand l’éditeur transmet un article qu’il a rédigé, en une seule passe :
 1. Mise en page pour le site : correction de l’orthographe et de la syntaxe seulement, chapeau en gras, intertitres, visuel de couverture, rubriques ; « Point de vue » si c’est un texte d’opinion. Commit et push sur `main` (mise en ligne automatique).
 2. Reel avec `scripts/reel_photo.py` (style et musique ci-dessus), ajouté à l’article (`video:`) et envoyé à l’éditeur.
 3. Un texte court, identique pour Facebook et Instagram, pour accompagner le Reel : titre, 2 à 3 phrases, lien de l’article (`https://lechodupentagone.fr/AAAA/MM/slug/`), 4 à 6 hashtags.
+
+## Reels « chaîne info » (déc. 2026)
+Sur demande de l’éditeur (style « BFM / CNews ») : `python scripts/reel_info.py plan.json sortie.mp4`.
+Fond bleu animé, grand titre du sujet en haut, étiquette rouge (« POINT DE VUE » pour l’opinion, « INFO » sinon), bandeaux blancs avec un mot-clé rouge qui glissent, bandeau défilant en bas, même écran final et même musique. Aucun logo ni charte d’une vraie chaîne.
