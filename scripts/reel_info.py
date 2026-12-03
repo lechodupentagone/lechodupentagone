@@ -1,8 +1,8 @@
 """Reel « chaîne info » de L'Écho du Pentagone : fond animé, bandeaux qui glissent,
 étiquette rouge, bandeau défilant en bas. Même écran final et même musique que reel_photo.py.
 Usage : python reel_info.py plan.json sortie.mp4
-plan.json : {"etiquette": "POINT DE VUE" (ou "INFO"), "defilant": "...", "sujet": ["LIGNE 1", "LIGNE 2"],
-             "plans": [{"kicker": "ANNULATION", "texte": "...", "photo": optionnel, "duree": 3.6}]}
+plan.json : {"etiquette": "POINT DE VUE" (ou "INFO"), "defilant": "...", "sujet": ["LIGNE 1", "LIGNE 2"], "style": "trash" (glitch, flashs, tampons),
+             "plans": [{"kicker": "ANNULATION", "texte": "...", "photo": optionnel, "tampon": "MOT", "duree": 3.6}]}
 """
 import json, math, subprocess, sys, tempfile
 from pathlib import Path
@@ -106,6 +106,36 @@ def bandeaux(im, t_local, kicker, texte):
         d.text((70 + dk, y_haut - 46), kicker, font=fk, fill=BLANC, anchor="lm")
 
 
+def glitch(im, force, graine):
+    """Effet « trash » : décalage des couches RVB et tranches horizontales décalées."""
+    import random
+    rnd = random.Random(graine)
+    r, g, b = im.split()
+    dx = round(28 * force)
+    r = r.transform(r.size, Image.AFFINE, (1, 0, dx, 0, 1, 0))
+    b = b.transform(b.size, Image.AFFINE, (1, 0, -dx, 0, 1, 0))
+    im = Image.merge("RGB", (r, g, b))
+    for _ in range(round(10 * force)):
+        y = rnd.randrange(0, H - 60); h = rnd.randrange(12, 70); dec = rnd.randrange(-90, 90)
+        tranche = im.crop((0, y, W, y + h)); im.paste(tranche, (dec, y))
+    return im
+
+
+def tampon(im, texte, tl):
+    """Gros mot rouge incliné qui « claque » à l'écran."""
+    if not texte or tl < 0.5: return im
+    k = ease((tl - 0.5) / 0.18)
+    base = 190
+    while ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(texte, font=F(base)) > W - 220: base -= 6
+    taille = round(base * (1.6 - 0.6 * k))
+    f = F(taille); cal = Image.new("RGBA", (W, 600), (0, 0, 0, 0)); d = ImageDraw.Draw(cal)
+    lt = d.textlength(texte, font=f)
+    d.rectangle([W / 2 - lt / 2 - 30, 300 - taille * 0.62, W / 2 + lt / 2 + 30, 300 + taille * 0.62], outline=ROUGE + (255,), width=12)
+    d.text((W / 2, 300), texte, font=f, fill=ROUGE + (255,), anchor="mm")
+    cal = cal.rotate(-8, resample=Image.BICUBIC)
+    im = im.convert("RGBA"); im.alpha_composite(cal, (0, 690)); return im.convert("RGB")
+
+
 def main(plan_f, sortie):
     plan = json.loads(Path(plan_f).read_text())
     tmp = Path(tempfile.mkdtemp()); n = 0; precedent = None
@@ -120,7 +150,15 @@ def main(plan_f, sortie):
             if plan.get("sujet"): sujet(d, plan["sujet"], t_global + tl)
             bandeaux(im, tl, p.get("kicker", ""), p["texte"])
             defilant(im, t_global + tl, plan["defilant"])
-            im = im.convert("RGB"); im.save(tmp / f"{n:05d}.jpg", quality=90); n += 1
+            im = im.convert("RGB")
+            if plan.get("style") == "trash":
+                im = tampon(im, p.get("tampon", ""), tl)
+                if tl < 0.22: im = glitch(im, 1 - tl / 0.22, n)
+                elif k % 37 == 11: im = glitch(im, 0.35, n)      # petits sursauts
+                if k < 2: im = Image.blend(im, Image.new("RGB", (W, H), ROUGE), 0.55 - 0.25 * k)  # flash rouge
+                if 0.5 <= tl < 0.62 and p.get("tampon"):          # secousse à l'impact
+                    im = im.transform(im.size, Image.AFFINE, (1, 0, 14 * (-1) ** k, 0, 1, 9 * (-1) ** (k + 1)))
+            im.save(tmp / f"{n:05d}.jpg", quality=90); n += 1
             dernier = im
         t_global += nb / FPS
     fin = ecran_fin()
