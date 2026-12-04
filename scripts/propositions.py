@@ -212,7 +212,11 @@ def main(chemin_brouillon, reels_seuls=False):
         sources = " · ".join(x["nom"] for x in s["sources"])
         liens = "\n".join(f"- [{x['nom']}]({x['lien']})" for x in s["sources"])
         ident = identifiant(s["sources"][0]["lien"], s["titre"])
+        deja_importe = ident in reels   # sujet ajouté à un jour déjà généré : pas de doublon dans la Sheet
         reels[ident] = str((d / "reel.mp4").relative_to(RACINE))
+        if deja_importe:
+            print("Déjà dans la Sheet :", s["titre"])
+            continue
         a_importer.append({
             "id": ident,
             "source": sources, "type": "proposition Écho", "catégorie": ", ".join([s["categorie"]] + s.get("autres_rubriques", [])),
