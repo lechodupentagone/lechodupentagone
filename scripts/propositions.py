@@ -3,6 +3,7 @@ fabrique pour chaque sujet le visuel, le carrousel, le Reel et la page de propos
 et prépare l'import des articles dans la Google Sheet (statut « à valider »).
 
   python scripts/propositions.py propositions/2026-11-24/brouillon.json
+  python scripts/propositions.py propositions/2026-11-24/brouillon.json --reels-seuls   # refaire les Reels et la page
 
 Format du brouillon (liste de sujets) :
   {"titre": "...",            # titre de l'article et du visuel (≤ 110 caractères)
@@ -12,7 +13,17 @@ Format du brouillon (liste de sujets) :
    "article": "Texte en Markdown, 250 à 600 mots, rédigé avec nos mots",
    "legende_instagram": "...", "texte_facebook": "...",
    "carrousel": [{"titre": "...", "texte": "..."}],   # 3 à 5 diapos après la couverture
-   "reel": ["phrase 1", "phrase 2", ...]}              # 4 à 7 phrases courtes
+   "reel": ["phrase 1", "phrase 2", ...],             # 4 à 7 phrases courtes
+   "video": {...}}                                     # facultatif, réglages du Reel (ci-dessous)
+
+Le Reel reprend les deux styles de référence, avec la musique des Reels :
+  - « photo » (scripts/reel_photo.py) dès qu'au moins une photo libre est fournie :
+    "video": {"photos": ["Nom de fichier Wikimedia Commons.jpg", ...], "titre": "question de l'écran titre"}
+    (sinon l'écran titre reprend la 1re phrase ; les crédits vont en bas de l'article) ;
+  - « info » (scripts/reel_info.py, style chaîne info) sinon :
+    "video": {"style": "info", "etiquette": "ALERTE INFO", "sujet": ["LIGNE 1", "LIGNE 2"],
+              "kickers": ["ANNULATION", ...], "tampon": "ANNULÉ", "trash": true, "defilant": "..."}
+    Tout est facultatif : étiquette « INFO » (« POINT DE VUE » en Chronique politique), défilant = titre.
 """
 import html
 import json
@@ -22,38 +33,76 @@ from datetime import datetime
 from pathlib import Path
 
 from common import RACINE, config, identifiant, slugifier
-from visual import diapo, diapo_fin, generer, image_reel
+from visual import diapo, diapo_fin, generer
+import reel_info
+import reel_photo
+from photos_commons import ligne_credits, photo as photo_commons
 
 IMPORT = RACINE / "data" / "propositions_a_importer.json"
 REELS = RACINE / "data" / "reels.json"      # id de la ligne → Reel, repris sur le site à la publication
 
 
-def reel(phrases, categorie, date, dossier, marque):
-    images, durees = [], []
-    for i, p in enumerate(phrases):
-        images.append(image_reel(p, categorie, date, dossier / f"reel-{i:02d}.jpg", marque, premiere=(i == 0)))
-        durees.append(max(2.6, min(5.0, 0.36 * len(p.split()) + 1.2)))
-    images.append(diapo_fin(categorie, dossier / "reel-fin.jpg", marque, 1080, 1920))
-    durees.append(3.0)
-    fondu = 0.35
-    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
-    for img, d in zip(images, durees):
-        cmd += ["-loop", "1", "-t", f"{d + fondu:.2f}", "-i", str(img)]
-    filtres, prec, decalage = [], "0:v", 0.0
-    for k in range(1, len(images)):
-        decalage += durees[k - 1]
-        sortie = f"v{k}"
-        filtres.append(f"[{prec}][{k}:v]xfade=transition=fade:duration={fondu}:offset={decalage:.2f}[{sortie}]")
-        prec = sortie
-    filtres.append(f"[{prec}]format=yuv420p,fps=30[out]")
+def _decouper(texte, n=16):
+    """Titre court du Reel « chaîne info » : au plus 2 lignes de n caractères, en capitales."""
+    lignes, l = [], ""
+    for m in texte.upper().split():
+        if len((l + " " + m).strip()) <= n: l = (l + " " + m).strip()
+        else: lignes.append(l); l = m
+    lignes.append(l)
+    return lignes[:2] if len(lignes) <= 2 else []
+
+
+def reel(s, dossier):
+    """Reel du sujet, dans l'un des deux styles de référence (musique incluse) :
+    - « photo » (reel_photo.py) : écran titre, plans photo avec bandeau, écran final ;
+    - « info » (reel_info.py) : style chaîne info, utilisé aussi quand aucune photo libre n'est disponible.
+    Réglages facultatifs dans s["video"] (voir l'en-tête). Écrit reel.mp4, reel-poster.jpg et credits.html."""
+    v = s.get("video", {})
+    phrases = s["reel"]
+    opinion = s["categorie"] == "Chronique politique"
+    photos, credits = [], []
+    for nom in v.get("photos", s.get("photos", [])):
+        try:
+            chemin, credit = photo_commons(nom)
+            photos.append(str(chemin)); credits.append(credit)
+        except Exception as e:   # réseau ou fichier indisponible : on bascule sur le style info
+            print(f"  photo indisponible ({nom}) : {e}")
+    style = v.get("style") or ("photo" if photos else "info")
+    if style == "photo" and not photos:
+        style = "info"
+    plan_f = dossier / "plan-reel.json"
     sortie = dossier / "reel.mp4"
-    cmd += ["-filter_complex", ";".join(filtres), "-map", "[out]", "-c:v", "libx264",
-            "-preset", "veryfast", "-crf", "21", "-movflags", "+faststart", str(sortie)]
-    subprocess.run(cmd, check=True)
-    (dossier / "reel-poster.jpg").write_bytes(images[0].read_bytes())   # affiche de la vidéo sur le site
-    for img in images:
-        img.unlink()
-    return sortie
+    if style == "photo":
+        plans = [{"photo": photos[i % len(photos)], "texte": t} for i, t in enumerate(phrases[1:])]
+        plan = {"surtitre": "LA ROCHE-SUR-YON" + (" · POINT DE VUE" if opinion else ""),
+                "titre": v.get("titre", phrases[0]), "plans": plans}
+        plan_f.write_text(json.dumps(plan, ensure_ascii=False))
+        reel_photo.main(plan_f, str(sortie))
+        instant = reel_photo.D_TITRE + 1.2
+    else:
+        kickers = v.get("kickers", [])
+        plans = [{"texte": t, "kicker": kickers[i] if i < len(kickers) else "",
+                  **({"photo": photos[i % len(photos)]} if photos else {})} for i, t in enumerate(phrases)]
+        if v.get("tampon"):
+            plans[0]["tampon"] = v["tampon"]
+        plan = {"etiquette": v.get("etiquette", "POINT DE VUE" if opinion else "INFO"),
+                "defilant": v.get("defilant", s["titre"]),
+                "sujet": v.get("sujet") or _decouper(phrases[0]),
+                "plans": plans}
+        if v.get("trash"):
+            plan["style"] = "trash"
+        plan_f.write_text(json.dumps(plan, ensure_ascii=False))
+        reel_info.main(plan_f, str(sortie))
+        instant = 1.4
+    plan_f.unlink()
+    # affiche de la vidéo (site et page de propositions) : une image du premier plan
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{instant:.2f}", "-i", str(sortie),
+                    "-frames:v", "1", "-q:v", "3", str(dossier / "reel-poster.jpg")], check=True)
+    cr = ligne_credits(credits)
+    credits_f = dossier / "credits.html"
+    if cr: credits_f.write_text(cr, encoding="utf-8")
+    elif credits_f.exists(): credits_f.unlink()
+    return sortie, cr
 
 
 def bouton_copier(texte, ident):
@@ -77,9 +126,9 @@ def carte(s, rel, n, jour):
   <div class="grille">
     <div><h3>Visuel</h3><img src="{rel}/visuel.jpg" alt="">
       <a class="dl" href="{brut}/visuel.jpg" target="_blank">Télécharger ↗</a></div>
-    <div><h3>Reel</h3><video src="{rel}/reel.mp4" controls playsinline muted></video>
+    <div><h3>Reel</h3><video src="{rel}/reel.mp4" poster="{rel}/reel-poster.jpg" controls playsinline preload="none"></video>
       <a class="dl" href="{brut}/reel.mp4" target="_blank">Télécharger la vidéo ↗</a>
-      <p class="astuce">Ajoute une musique dans Instagram au moment de poster.</p></div>
+      <p class="astuce">Musique des Reels déjà incluse.</p></div>
   </div>
   <h3>Carrousel ({len(s['_carrousel'])} images, dans l'ordre — clique sur une image pour la télécharger)</h3>
   <div class="carrousel">{diapos}</div>
@@ -127,7 +176,7 @@ MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 
 
-def main(chemin_brouillon):
+def main(chemin_brouillon, reels_seuls=False):
     brouillon = Path(chemin_brouillon).resolve()
     dossier_jour = brouillon.parent
     sujets = json.loads(brouillon.read_text(encoding="utf-8"))
@@ -141,6 +190,12 @@ def main(chemin_brouillon):
         slug = slugifier(s["titre"], 50)
         d = dossier_jour / f"{n:02d}-{slug}"
         source_visuel = ", ".join(x["nom"] for x in s["sources"])
+        if reels_seuls:   # refaire seulement les Reels d'un jour déjà importé (pas de doublon dans la Sheet)
+            s["_carrousel"] = sorted(f.name for f in d.glob("carrousel-*.jpg"))
+            reel(s, d)
+            cartes.append(carte(s, d.name, n, dossier_jour.name))
+            print("Reel refait :", s["titre"])
+            continue
         generer(s["titre"], s["categorie"], source_visuel, date, d / "visuel.jpg", marque)
         # carrousel : couverture = visuel, puis diapos, puis appel à s'abonner
         total = len(s["carrousel"]) + 2
@@ -152,7 +207,7 @@ def main(chemin_brouillon):
         diapo_fin(s["categorie"], d / f"carrousel-{total:02d}.jpg", marque)
         fichiers.append(f"carrousel-{total:02d}.jpg")
         s["_carrousel"] = fichiers
-        reel(s["reel"], s["categorie"], date, d, marque)
+        _, credits_photos = reel(s, d)
         cartes.append(carte(s, d.name, n, dossier_jour.name))
         sources = " · ".join(x["nom"] for x in s["sources"])
         liens = "\n".join(f"- [{x['nom']}]({x['lien']})" for x in s["sources"])
@@ -162,12 +217,14 @@ def main(chemin_brouillon):
             "id": ident,
             "source": sources, "type": "proposition Écho", "catégorie": ", ".join([s["categorie"]] + s.get("autres_rubriques", [])),
             "titre": s["titre"], "lien": s["sources"][0]["lien"],
-            "texte à publier": f"{s['article'].strip()}\n\n**Sources :**\n{liens}",
+            "texte à publier": f"{s['article'].strip()}\n\n**Sources :**\n{liens}" + (f"\n\n{credits_photos}" if credits_photos else ""),
         })
         print("Prêt :", s["titre"])
     page = PAGE.format(date=date, nb=len(sujets), cartes="".join(cartes),
                        date_longue=f"{JOURS[jour.weekday()]} {jour.day} {MOIS[jour.month - 1]} {jour.year}")
     (dossier_jour / "index.html").write_text(page, encoding="utf-8")
+    if reels_seuls:
+        return
     IMPORT.parent.mkdir(exist_ok=True)
     IMPORT.write_text(json.dumps(a_importer, ensure_ascii=False, indent=1), encoding="utf-8")
     REELS.write_text(json.dumps(reels, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -175,4 +232,4 @@ def main(chemin_brouillon):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], reels_seuls="--reels-seuls" in sys.argv)

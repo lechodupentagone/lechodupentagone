@@ -51,7 +51,26 @@
    "Plus de mille personnes étaient attendues",
    "Les billets seront remboursés",
    "Une nouvelle date en Vendée ? Rien d'annoncé"
-  ]
+  ],
+  "video": {
+   "style": "info",
+   "etiquette": "ALERTE INFO",
+   "sujet": [
+    "CANON FRANÇAIS",
+    "ANNULÉ"
+   ],
+   "tampon": "ANNULÉ",
+   "trash": true,
+   "kickers": [
+    "ANNULATION",
+    "12 DÉCEMBRE",
+    "LES RAISONS",
+    "AFFLUENCE",
+    "BILLETS",
+    "ET APRÈS ?"
+   ],
+   "defilant": "Le banquet du Canon français prévu le 12 décembre aux Oudairies est annulé, les billets seront remboursés"
+  }
  },
  {
   "titre": "Chronique politique | Absentéisme à la Ville de La Roche-sur-Yon : quel coût, quel plan, quel calendrier ?",
@@ -93,7 +112,28 @@
    "Mais le coût global n'est pas publié",
    "Ni le calendrier, ni les mesures précises",
    "La majorité doit publier ses chiffres et résultats"
-  ]
+  ],
+  "video": {
+   "etiquette": "POINT DE VUE",
+   "sujet": [
+    "ABSENTÉISME",
+    "OÙ EST LE PLAN ?"
+   ],
+   "kickers": [
+    "LA QUESTION",
+    "LES CHIFFRES",
+    "L'OBJECTIF",
+    "LE COÛT",
+    "LE CALENDRIER",
+    "L'EXIGENCE"
+   ],
+   "defilant": "Absentéisme à la Ville de La Roche-sur-Yon : quel coût, quel plan, quel calendrier ?",
+   "photos": [
+    "Hôtel Ville - La Roche-sur-Yon (FR85) - 2026-08-02 - 3.jpg",
+    "Hôtel Ville - La Roche-sur-Yon (FR85) - 2026-08-02 - 7.jpg",
+    "Hôtel Ville - La Roche-sur-Yon (FR85) - 2026-08-02 - 9.jpg"
+   ]
+  }
  },
  {
   "titre": "Noël à La Roche-sur-Yon : un mapping gratuit place du Marché du 9 au 18 décembre, puis à la Vigne-aux-Roses",
@@ -139,6 +179,22 @@
    "Des fantômes lumineux et une neige magique",
    "Le 19 décembre, direction la Vigne-aux-Roses",
    "Des habitants ont participé à la création"
-  ]
+  ],
+  "video": {
+   "etiquette": "INFO",
+   "sujet": [
+    "NOËL",
+    "MAPPING GRATUIT"
+   ],
+   "kickers": [
+    "SPECTACLE",
+    "LE LIEU",
+    "LES HORAIRES",
+    "AU PROGRAMME",
+    "19 DÉCEMBRE",
+    "PARTICIPATIF"
+   ],
+   "defilant": "« La Mécanique des neiges » : mapping gratuit place du Marché du 9 au 18 décembre, puis à la Vigne-aux-Roses le 19"
+  }
  }
 ]

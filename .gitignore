@@ -4,3 +4,4 @@ essai.jpg
 .env
 *.json.key
 site/assets/miniatures/
+data/photos/
