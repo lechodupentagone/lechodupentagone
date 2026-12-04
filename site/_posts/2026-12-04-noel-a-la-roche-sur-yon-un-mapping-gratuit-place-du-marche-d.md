@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Noël à La Roche-sur-Yon : un mapping gratuit place du Marché du 9 au 18 décembre, puis à la Vigne-aux-Roses"
-date: 2026-12-04 09:31:00 +0100
+date: 2026-12-04 09:26:00 +0100
 categorie: Culture
 rubriques:
   - Culture

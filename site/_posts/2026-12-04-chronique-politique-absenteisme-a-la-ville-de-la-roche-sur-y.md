@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Chronique politique | Absentéisme à la Ville de La Roche-sur-Yon : quel coût, quel plan, quel calendrier ?"
-date: 2026-12-04 09:30:00 +0100
+date: 2026-12-04 09:25:00 +0100
 categorie: Municipal
 point_de_vue: true
 rubriques:
