@@ -35,7 +35,5 @@ Annoncer une économie suppose de connaître la dépense de départ. Or le coût
 
 Améliorer les conditions de travail des agents est une bonne chose pour eux comme pour le service rendu. Mais une ambition chiffrée doit s'accompagner d'indicateurs publics. La majorité devra être jugée sur un point simple : dans un an, le taux d'absentéisme aura-t-il baissé, et les économies annoncées figureront-elles dans les comptes ?
 
-Pour lutter contre l'absentéisme, le maire pourrait commencer par montrer l'exemple : le 11 novembre, sa place au monument aux morts est restée vide.
-
 **Sources :**
 - [actu.fr](https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/combien-coute-labsenteisme-a-la-ville-de-la-roche-sur-yon_65134730.html)
