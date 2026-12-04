@@ -39,6 +39,7 @@ Le média a deux registres, toujours séparés et signalés.
 - `texte_facebook` : 400 à 1 000 caractères, plus développé. Terminer par « Source : … ».
 - `carrousel` : 3 à 5 diapos `{titre ≤ 40 caractères, texte ≤ 220 caractères}`. La couverture et la diapo finale sont ajoutées automatiquement.
 - `reel` : 4 à 7 phrases de 3 à 12 mots. La première accroche, la dernière conclut.
+- `video` (facultatif) : réglages du Reel. Les Reels des propositions suivent les styles de référence ci-dessous, musique incluse : « photo » si des photos Commons sont indiquées (`photos`), sinon « chaîne info » (étiquette, `sujet` en 2 lignes courtes, `kickers`, `tampon`, `trash`). Détail dans l'en-tête de `scripts/propositions.py`. Pour refaire seulement les Reels d'un jour déjà importé : `--reels-seuls`.
 
 ## Fabrication
 1. Écrire `propositions/AAAA-MM-JJ/brouillon.json` (liste de sujets, voir l'en-tête de `scripts/propositions.py`).
