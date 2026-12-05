@@ -1,5 +1,35 @@
 [
  {
+  "id": "856c7de305d8",
+  "date": "2026-12-05 09:58",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "À Montpellier, la célèbre marque de lingerie Victoria's Secret ouvre ses portes à Odysseum",
+  "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSkJoV24wM3hqejNyX2VBUmRfaS1JaDY4UHQ3U3R5TmpQcG9SSW9JT0R5enRSTTNHLUpOY05ZUVByblBHZWJiZnJHaUtEUU9UR0NLbkNCUHBMNjFlZmJ4U2ZrMWhRbWJBdk4zTnlCYWR2QmNFZnNnVXdXa3dUS25SYWNBVXJDSENFazYwZTFzRW51VFQ2ZExKN2tvT1NGamxpNVVsVms2aDhfWWNabGpIcHhkU29TTjNSTGlqZzhZWllDQzNhTXV0ZFZOa1FJMnRiX0d0bXVaOWk2R1N6T09mYw?oc=5",
+  "pdf": "",
+  "résumé": "À Montpellier, la célèbre marque de lingerie Victoria's Secret ouvre ses portes à Odysseum &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "df383f73a5a8",
+  "date": "2026-12-05 09:56",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Football – FC Rouen : une absence imprévue dans le groupe convoqué pour affronter La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2t6eFJmbURwZGEtX0VvN2dXUHNHRDd2U1NNNFVEeUlEX0xEQmJzSE5DTHdic0FHU1pRSlVneVNrc01QdVA0UjNGVUIwNFZuMDdTTWRrRE0xU2NGcTVEeHZWT1A0eFNMQkZER2NZOGIwMnNxcmp2dVVwVjA2RmU4cHlPUDRjUE1NVXBrWlV2X2tsMFlzdU9vUkxjaS1oVlduRkFVS1Vad2x0M0JfOEEzTjFSZ3djTVI4bnNFb3BLWVp6VDJmWmp5WTlIRTlqZlB2VnRoZHJn?oc=5",
+  "pdf": "",
+  "résumé": "Football – FC Rouen : une absence imprévue dans le groupe convoqué pour affronter La Roche-sur-Yon &nbsp;&nbsp; Paris Normandie"
+ },
+ {
+  "id": "cbfa537f9b16",
+  "date": "2026-12-05 09:16",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Concert, marche et défilé… deux jours de marché de Noël animés dans cette ville de Loire-Atlantique",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcmoyUU1mUGdMTU5VTEUxTFcwRkhkS3pXTVE3OXJxR0FaTzNKbXhrUlR3aW9HalZYMWpRd2FoaFVpVGt0T2M3SVNSRWV4Q2xzelE4a0pFektfR05MX3VlMTN1MThERlY4VzFmUEh2X2FKcHh2a2IzRGdnR0FjOW5aWHB2ZHpodWJKZThHUW5iOEFOMXdwTzZZNUg2eHN2ZXJkcGdnTjhUeUkyelZINEJKSHZPYXpwWlFfbzhERkRibm5Qckc0MDMtUlZ5TUdWUV9JanlHMWZNa0p1d2t3VWJ0aFhQSmgxS3EwaUVjMTQwVi1ERVdXemppMA?oc=5",
+  "pdf": "",
+  "résumé": "Concert, marche et défilé… deux jours de marché de Noël animés dans cette ville de Loire-Atlantique &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "11d454baa9f4",
   "date": "2026-12-05 08:12",
   "source": "actu.fr — Vendée",
@@ -828,6 +858,16 @@
   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2w0enlBZ2NtY0VtOXk2NzdpMGdyanlJZ2ZjdFJPekNwcDNjMDZ6aUhoQndYT2JqdHBHNklKM0VFbngyUDNVMUdaR1lLXzgtX044OUJ4SlFwRlExanljN3RhS0VfVTJKVWY5Y1NuZTljc3VuMlNWV3lpdWxpank4c2ZsVHRtTlZRZ2U2QU1fWERMYng1dk44LWRxajc2N3U1akRkdGhiZ0xiemJ4bENhQ2Via3MxalA1b2Q5SFV4YUNqRXp0V1EtVThmM0wzQQ?oc=5",
   "pdf": "",
   "résumé": "Volley-ball &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "77eaea153a5c",
+  "date": "2026-12-05 00:10",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Réunion hippique",
+  "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWVJuc1BvZF84T25GSUpUV0l4XzlURG9iempQWlJSOGFPTmFiNUZULXdMOHQtME1jRDVOU2J5eTBNT240X3ZMYzlzUTRqbElidXREYVI4ZEo4QmFyajB5SDU5NXZleDFUOFY3Wi04WWlGMDR3MkRBbzVkdmZCdzA1ZGhuSHowRmJXWGtXa0dhX1RvbjJpTHE0OUlsNXZQelcwY1RBRzdEOXA1N0xMbjBVTXdjVXZhM1ZmU0RMamJINVNhV3d4VXhfa2Y1X1hxbVI4a0xNMEg0SHRDV2s2Rk0yRlBaQjZhR011b2c?oc=5",
+  "pdf": "",
+  "résumé": "Réunion hippique &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "f38c8504f886",
@@ -2110,6 +2150,16 @@
   "résumé": "La plus haute station des Pyrénées françaises le promet, tout sera prêt pour les vacances de Noël &nbsp;&nbsp; Actu.fr"
  },
  {
+  "id": "7107d41da6ca",
+  "date": "2026-12-04 11:27",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Incendie à Ploërmel : un feu se déclare en centre-ville, une banque évacuée",
+  "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeVRvZlUteU5HRjlYUEJ3cG5wNW1LMmhKS1duUlF4QV9yM3VsemhzUXhvazZMUTVzSmJCaTRWMDlWLUFRNVZmUDFreHBqZXhzR1BXSUZ2LTdpSTgyUGhjLTUxYUoyZmw3aEZJOUJoNVhzTUhuQjAyZXJnNExVSG14eWdPVENwTjlMM3JnYlBLWUNlaDRHb24yTms0dWRJQmpoYjBHYm0xdEtvbVo0V1g3Umo2XzVNM0gtSUpfRFp5Z3dCQTNi?oc=5",
+  "pdf": "",
+  "résumé": "Incendie à Ploërmel : un feu se déclare en centre-ville, une banque évacuée &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "54ada013fd9e",
   "date": "2026-12-04 11:24",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -2778,6 +2828,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdUFoZjFWcnF5MGtfcENPeVpkWFBSVHRzQ1ptck5Ea3J4cXlfNGEtWTBaYS1WOFd6Z3NnaWFUVk9DalMyeW01b3Z0LS1vQVZpSUZmbDVNOG4wNUNHQ04yYjFFbXVxaDdibEVXQ0stU3QyaWlIOExOUGJ6NEVqNXpSTzl0R2hUVVJEU1ZSbE1HMjdXQ05FaFAxa3h6LVBBU0VSazBxV3BpQXhmREJQaUFnSFExdWxfUkVYNUhDSmg0RWJtWHk4Z0M3OUdFU3ljQTE1bEJ0NUFaYWI?oc=5",
   "pdf": "",
   "résumé": "À La Chaize-le-Vicomte, des demandeurs d’emploi sur la piste du cirque &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "b3fd948f3ea3",
+  "date": "2026-12-04 06:50",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Renversé par une voiture, un homme tué en centre-ville de Caen",
+  "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2ZBdm9GV2tWc3BuMkhEOEZtT0s1eE9OdkdLSzY4RHRUQUVJWjhlcmxGcDVfYnlzd2pSNDQ0VHlrNEV6TEE1c1JIV3dGb1ZoOEdJN3hJa0FNdThvRUZ4d0Q0bEhxVDViSUs5S0w1TjNydzZKSGNZS1BoNEhDVFEzMWsxWjZrblhWWm1aOHRkU0txUnU0aUtZTzZNNXZlX1IzcXhQMm54VkhUSVRxN2hkajlB?oc=5",
+  "pdf": "",
+  "résumé": "Renversé par une voiture, un homme tué en centre-ville de Caen &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "4cee5fdebc88",
@@ -3578,6 +3638,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTy15TVlnSlM5aEd2cHZoWW1ROHRNTU1tVENfZXhMRnJnMDA5Qmp5ZHIzX01CeWtyYUdKSEV0dFF5ZEp6RWJQZ0VhLTFrbzY0TXJmdndOcThoNng0Qm5wd0xCMzVQLV93aXVSRlpPWEF3NmZ4S29lREpoTUxOR2VZRFBaU1hQY1JEaGk0aXJsS0o4SkYwc2tacXlkbUtOMlhDSXJMT1FUWTZSeXBJT3hsNGhNTl80dFBfQ1g2OEdZMjF6NTNyeVItQ3ZIclduRkpSWDU0OTM2NW1YUFpfOWdaaQ?oc=5",
   "pdf": "",
   "résumé": "Où et quand voir le lancement des illuminations de Noël aux Sables-d’Olonne ? &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "b964832a163d",
+  "date": "2026-12-03 17:37",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Le Vendée FC La Roche bouscule la hiérarchie, et rêve de Ligue 2",
+  "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenRIRkZEd0xtZm1tdzR5Mk9EM0RXTV9XYlowZDVNbWNwZjdOUE9feTF1bzV2ZF9taGFvY2Rnd0FGVEctNUlhY0lkcHNDZTgxNVVrSlJpNjFxaHdaOERRaWhnOE95VGxWUmVnc1lWR3JJN0hTS1dJVzI0UWttZlExYmkwOEVBandXZmdoWm5zSlIzNzhsdTdkMnVMNA?oc=5",
+  "pdf": "",
+  "résumé": "Le Vendée FC La Roche bouscule la hiérarchie, et rêve de Ligue 2 &nbsp;&nbsp; Hit West"
  },
  {
   "id": "a6135be2cdfc",
