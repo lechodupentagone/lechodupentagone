@@ -23,6 +23,7 @@ Le Reel reprend les deux styles de référence, avec la musique des Reels :
   - « info » (scripts/reel_info.py, style chaîne info) sinon :
     "video": {"style": "info", "etiquette": "ALERTE INFO", "sujet": ["LIGNE 1", "LIGNE 2"],
               "kickers": ["ANNULATION", ...], "tampon": "ANNULÉ", "trash": true, "defilant": "..."}
+    "theme": "culture" (palette chaude prune/corail ; automatique pour la rubrique Culture) ou "info".
     Tout est facultatif : étiquette « INFO » (« POINT DE VUE » en Chronique politique), défilant = titre.
 """
 import html
@@ -88,7 +89,8 @@ def reel(s, dossier):
         plan = {"etiquette": v.get("etiquette", "POINT DE VUE" if opinion else "INFO"),
                 "defilant": v.get("defilant", s["titre"]),
                 "sujet": v.get("sujet") or _decouper(phrases[0]),
-                "plans": plans}
+                "plans": plans,
+                "theme": v.get("theme") or ("culture" if s["categorie"] == "Culture" else "info")}
         if v.get("trash"):
             plan["style"] = "trash"
         plan_f.write_text(json.dumps(plan, ensure_ascii=False))

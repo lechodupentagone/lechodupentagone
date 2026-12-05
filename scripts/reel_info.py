@@ -1,7 +1,7 @@
 """Reel « chaîne info » de L'Écho du Pentagone : fond animé, bandeaux qui glissent,
 étiquette rouge, bandeau défilant en bas. Même écran final et même musique que reel_photo.py.
 Usage : python reel_info.py plan.json sortie.mp4
-plan.json : {"etiquette": "POINT DE VUE" (ou "INFO"), "defilant": "...", "sujet": ["LIGNE 1", "LIGNE 2"], "style": "trash" (glitch, flashs, tampons),
+plan.json : {"theme": "culture" (facultatif : palette chaude pour culture/patrimoine/sorties), "etiquette": "POINT DE VUE" (ou "INFO"), "defilant": "...", "sujet": ["LIGNE 1", "LIGNE 2"], "style": "trash" (glitch, flashs, tampons),
              "plans": [{"kicker": "ANNULATION", "texte": "...", "photo": optionnel, "tampon": "MOT", "duree": 3.6}]}
 """
 import json, math, subprocess, sys, tempfile
@@ -28,6 +28,36 @@ def degrade():
 
 
 FOND = degrade()
+BULLES = False
+
+# Palettes : « info » (défaut, bleu nuit / rouge) et « culture » (prune / corail / pêche, bulles de lumière).
+THEMES = {
+    "info": {"FONCE_A": FONCE_A, "FONCE_B": FONCE_B, "ROUGE": ROUGE, "NAVY": NAVY, "JAUNE": JAUNE,
+             "BLANC_BANDEAU": BLANC, "BULLES": False},
+    "culture": {"FONCE_A": (38, 10, 56), "FONCE_B": (176, 52, 92), "ROUGE": (255, 112, 84),
+                "NAVY": (52, 16, 66), "JAUNE": (255, 204, 128), "BLANC_BANDEAU": (255, 247, 238), "BULLES": True},
+}
+BLANC_BANDEAU = BLANC
+
+
+def appliquer_theme(nom):
+    global FONCE_A, FONCE_B, ROUGE, NAVY, JAUNE, BLANC_BANDEAU, BULLES, FOND
+    t = THEMES.get(nom) or THEMES["info"]     # toujours réappliqué : plusieurs Reels dans le même processus
+    FONCE_A, FONCE_B, ROUGE, NAVY, JAUNE = t["FONCE_A"], t["FONCE_B"], t["ROUGE"], t["NAVY"], t["JAUNE"]
+    BLANC_BANDEAU, BULLES = t["BLANC_BANDEAU"], t["BULLES"]
+    FOND = degrade()
+
+
+def bulles(cal, t):
+    """Halos de lumière chauds qui montent lentement (thème culture)."""
+    d = ImageDraw.Draw(cal)
+    for i in range(14):
+        r = 40 + (i * 37) % 110
+        x = (i * 263 + 60 * math.sin(t * 0.7 + i)) % (W + 2 * r) - r
+        y = H - ((t * (28 + i * 6) + i * 211) % (H + 2 * r)) + r
+        a = 40 + (i * 7) % 35
+        col = (255, 190, 140, a) if i % 2 else (255, 120, 150, a)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=col)
 
 
 def fond_anime(t, photo):
@@ -41,10 +71,13 @@ def fond_anime(t, photo):
         im = FOND.copy()
     # bandes diagonales lumineuses qui défilent
     cal = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(cal)
-    dec = (t * 220) % 360
-    for x in range(-H, W + H, 360):
-        x1 = x + dec
-        d.polygon([(x1, 0), (x1 + 120, 0), (x1 + 120 - H * 0.45, H), (x1 - H * 0.45, H)], fill=(255, 255, 255, 14))
+    if BULLES:
+        bulles(cal, t); cal = cal.filter(ImageFilter.GaussianBlur(18))
+    else:
+        dec = (t * 220) % 360
+        for x in range(-H, W + H, 360):
+            x1 = x + dec
+            d.polygon([(x1, 0), (x1 + 120, 0), (x1 + 120 - H * 0.45, H), (x1 - H * 0.45, H)], fill=(255, 255, 255, 14))
     im = im.convert("RGBA"); im.alpha_composite(cal)
     return im
 
@@ -78,7 +111,7 @@ def sujet(d, lignes, t):
 
 def defilant(im, t, texte):
     d = ImageDraw.Draw(im); y0, h = H - 250, 86
-    d.rectangle([0, y0, W, y0 + h], fill=BLANC)
+    d.rectangle([0, y0, W, y0 + h], fill=BLANC_BANDEAU)
     f = F(36); motif = texte + "   •   "; lm = d.textlength(motif, font=f)
     x = 330 - (t * 170) % lm
     while x < W:
@@ -93,7 +126,7 @@ def bandeaux(im, t_local, kicker, texte):
     h = pas * len(lignes) + 70; y_bas = H - 320; y_haut = y_bas - h
     # bandeau principal blanc, glisse depuis la gauche
     dx = -W * (1 - ease(t_local / 0.35))
-    d.rectangle([40 + dx, y_haut, W - 40 + dx, y_bas], fill=BLANC)
+    d.rectangle([40 + dx, y_haut, W - 40 + dx, y_bas], fill=BLANC_BANDEAU)
     d.rectangle([40 + dx, y_haut, 56 + dx, y_bas], fill=ROUGE)
     y = y_haut + 35
     for l in lignes:
@@ -138,6 +171,7 @@ def tampon(im, texte, tl):
 
 def main(plan_f, sortie):
     plan = json.loads(Path(plan_f).read_text())
+    appliquer_theme(plan.get("theme"))
     tmp = Path(tempfile.mkdtemp()); n = 0; precedent = None
     photos = [charger_photo(p.get("photo")) for p in plan["plans"]]
     t_global = 0.0
