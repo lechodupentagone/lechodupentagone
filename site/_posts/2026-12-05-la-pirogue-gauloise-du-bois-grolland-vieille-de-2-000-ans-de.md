@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "La pirogue gauloise du Bois-Grolland, vieille de 2 000 ans, de retour en Vendée après sa restauration"
-date: 2026-12-05 10:05:00 +0100
+date: 2026-12-05 09:55:00 +0100
 categorie: Culture
 rubriques:
   - Culture
