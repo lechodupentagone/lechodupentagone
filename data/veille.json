@@ -1,5 +1,25 @@
 [
  {
+  "id": "c0b2bae1c3a8",
+  "date": "2026-12-06 11:00",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "Condamné pour avoir frappé un homme à la jambe déjà cassée en Vendée",
+  "lien": "https://actu.fr/pays-de-la-loire/chantonnay_85051/condamne-pour-avoir-frappe-un-homme-a-la-jambe-deja-cassee-en-vendee_65139967.html",
+  "pdf": "",
+  "résumé": "Un jeune homme a été condamné à La Roche-sur-Yon pour avoir porté un coup à un homme déjà blessé à la jambe lors d'une altercation sur un parking de supermarché à Chantonnay."
+ },
+ {
+  "id": "d105aa1b8a7c",
+  "date": "2026-12-06 10:21",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Stand-up Factory",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNX2ZvVENBNm43bWhmbjI4bWtxcnZTSms5OVZFazN5ekRzSWdyYTFiYUgyT1FvZ2h1VnZNdmpvdklZZXVWRnd0eGwtejFrMW1VdFVqa0Y2SkJJMlBTb2lZN0FycjNBbUZMM3RHNGhyd0FERjlIU3g4XzBTVnBBQjI5WHVvTVBzYzFvVERTSllweHVFWkFiZzZ1VG9GSGhZZ25raW1CYzBVSWFldTB5N2tLdnliRld2TVhtWVhQRGsxZ1FleHNhTTNkZHFnUnZnbzB0LWhsVVF0NXVFTU1kSUVKRGFRTFdFTno3dUt5Szg1ZXJmWlBFSTVYLQ?oc=5",
+  "pdf": "",
+  "résumé": "Stand-up Factory &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "9b9aa56709bf",
   "date": "2026-12-06 09:32",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -8,6 +28,16 @@
   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVg1dTF0dlZFTXdobGlYSnR4Z1VxMFkwN2tmakEzYlhxNmFHLW5QakJVUnZCQkpDMVJrVUpSQTRyX0JkcExIdkt5eDNMcWc3ekJXQzRpLVk0WTduU1c3cTFsNTliMVhySHVGLVZFNm9NcVlrWnh6dmx3S2ZNbXlSZWVfYWhOWFlUX2NTbmo2MTgxUQ?oc=5",
   "pdf": "",
   "résumé": "Ligue 3. Les enseignements de la quatorzième journée &nbsp;&nbsp; Foot Amateur"
+ },
+ {
+  "id": "40d6c76be062",
+  "date": "2026-12-06 09:06",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Face à un adversaire redoutable, Les Sables Vendée Football s'incline pour la première fois en championnat",
+  "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUWtrNjY5bVo0OXdwcTBiOUI3VnNtWFphN0h4TmJCRkhnRzlyNmdLdVB0MXFRUmhxZ1ZzTjR0bzV5QUU2dE1VNlNPXzh3MmszdFBsNlJqRV9OaTduWWVpaW9nanlkbGNDbnR6dXVvZEN1bWF4OXZrVUVmaVRuaTVaRllEY1V3d0xtSHVxRm50UnlYWW5YNHItQVlrU1NVYjl0Vnk2RUNsTnU3RmczNjI1V0NkSXVVc2l3UEFfelBJcTFBUVpZSkZmakRyYlBWOWVTQUtDdTZVYmNhM0tGbWRsNWZ0bzhXWGh4dWh6dDVYWGIwM0NHcEdqRm8zc0d6SWdRN3BZbHoza3A?oc=5",
+  "pdf": "",
+  "résumé": "Face à un adversaire redoutable, Les Sables Vendée Football s'incline pour la première fois en championnat &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "276df035afbb",
@@ -28,6 +58,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQWlUQ1BuTEl6X0VTRXlLSkpOZ0xwTVZjY251R2dnY0ZRaW54M2szM0dXaWttS29fQU1Db1RNMzhnYWt0dWVqY1A3LWVNdURRUGp1a09qUV8xdGw5VUpvUkF4bnIzR1pSbVlXZlNnQmlDSXlfei1qZzlaOXFMSEh3NkNnVFdkVG9TUHdsOGtwVDhQWjJsVUdITHhfQlg2dlFWY0VTLUNYS1YtTVlQS1Vyc25XVEJvTTZBM3hDMW9QaXJpa1JGRlBnR2t0WDY2dDVqSUNNbHUzQXV0VDVtS2E5X2lQalk3R0oxb1BZ?oc=5",
   "pdf": "",
   "résumé": "Hockey sur glace. D2 : combatif, le Hogly bat Brest pour la troisième fois depuis le mois de septembre &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "e8a43f57fea6",
+  "date": "2026-12-06 07:20",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Patrimoine : une grande collecte de souvenirs et de recettes d’autrefois lancée dans une commune de Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcjlRZTUwczA3ZzlpWDAyWlA0Tlk2NlpxWjMzemJmMXBqbWk0X0VHLTFiam9acWhzeXNnYmFQQlNlWW4wYnlkci1zTFdLVElDY2NuTTJMekcyNF9qS21rNmtpSnNPSXk5SlR4dG0zUzRYSVB1dXMwa2w5bUhiMXZxUXVqRU0teUhxNE5vb1hJV0cyOTlkbU04Rk9kNzBJOWJJbFVEMWVERFB4VEU4elJXYjljQUM0bjhYSWhrUFNnUmtLLU9VZm4xNHEwcTV6aEF6Rkg5SjZpQ3NwTzRiVFlXWEVxajIyUVpJUFRHVjhORWRSQ2Fnb3pxdg?oc=5",
+  "pdf": "",
+  "résumé": "Patrimoine : une grande collecte de souvenirs et de recettes d’autrefois lancée dans une commune de Vendée &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "dbdbeaf41a15",
@@ -960,6 +1000,16 @@
   "résumé": "Un automobiliste vendéen très alcoolisé impliqué dans un accident de voiture, a été jugé par le tribunal correctionnel de La Roche-sur-Yon, jeudi 3 décembre."
  },
  {
+  "id": "a45dd55d468e",
+  "date": "2026-12-05 15:16",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "50 000 € à la disposition de ces habitants pour financer des projets \"utiles\"",
+  "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMHo4Wkh0WWtiZVRMQmNkTlYyenlGa0JaY1N4dXZHM3hwbzR3NksxUHk2Nk9lM3JSRzk5X3FXWTQ4WlFId0lOeGRObkxSMUZBOUpVQ0pVUjFvN1pVMzVSckNnWUh4QnhlNFFYVzg3NldqRm51d0JDRmlFZ3dGYzdNNkU4TDEtMkdVUTFES0ZLeUc0dnI3aGhldmE2VE43Q0d4MEZ4RHM2andyUUJpVEtSaF90TkIxbXhGNHU1YWIzRVZlcnJrRUVRbzRUc24yRktDeHRRUjVwVDE2UmRYTUE?oc=5",
+  "pdf": "",
+  "résumé": "50 000 € à la disposition de ces habitants pour financer des projets \"utiles\" &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "a0c6baa2c512",
   "date": "2026-12-05 15:00",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -1358,6 +1408,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMmRMUlJXQzJjWThYRHk0T0lraHRCNEllNzc1NkJtVmRNM3h1WmZrUVlRRWc5QVl0MHpiLU1PNnZKX2tkcl9yR3NSTXpJMDFGSllpOWR2X1NlOC0yMG9PQmZnR2U1QkQ4YmxJOHlrUVVVWWs4Y0x2WlZ1YTRkWXpGNDFYM1Zfd3B1ckdyYjRRYTUxU2kyVXZTMGhZMXRJZWZwV1JRS1o4WDJ4UjBUSldzWXN4MWJ4MC1RSXJMSWdhamR0RWxNRTh6dE5ZM05CaEtycVF5Sk1YVGUtOWl6YzNRMVhBZXRrLXQzMWpadkxoNGFPazNPY1FYYXRCR016Z2xIZEtfMktkYkI?oc=5",
   "pdf": "",
   "résumé": "Café lecture &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "2b33b971b756",
+  "date": "2026-12-05 09:26",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Comment ce club de foot de Quimper a-t-il réussi à retrouver son équilibre financier ?",
+  "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNWhlMTZ3MUZkeWd1ZU9Zc3pKUXhsQWdCNFpZZmhqdUFMTzU2R183ckxFSkNYcGFMeXRNOXdHZGFIU1J3dVRWblJsVURwMmhaYTRab1V3c3E4dU9jdDVnNXZHSThEbkdCRFBsR3lFQUpkTXhGT05uNDBlQnFqc09oZlVtNjg4R2gzTnMxUjY3UU5oUG53NUV3ZmtYMlhUN2FQWURxWXFiS3ljX3ZuaWtma2hGMHNqUUt1Vkl5UnpEM284N254QkNVM1E5cDNvQTdjdTJz?oc=5",
+  "pdf": "",
+  "résumé": "Comment ce club de foot de Quimper a-t-il réussi à retrouver son équilibre financier ? &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "cbfa537f9b16",
@@ -1910,6 +1970,16 @@
   "résumé": "Atelier créatif pour les familles &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "319726f44cea",
+  "date": "2026-12-05 06:07",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Presque toute la France plongée dans le brouillard ces prochains jours : voici les zones les plus touchées",
+  "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazg3VWo1aExGeU5WemN2U0tERk5xWnFlTmZ4NlIyVmUwOHB5MnUzUE5HZ0xONUY2NWJGTE5wT011b2dKa3V2dFl2VFlJY2JoRDVRZEdnS0hfRkJmSnBXeUFNYjN1dTRCQU5kTW5jVUFYdWd3VmIwQ21oUjNWWFg1bTh0RDdIQ3ZlMmNmOUIxVVFVUUlUdF9XY1ptSTdJbllUZmNTMnllNVl4TUlYQ1B2dlpudkJoT3I2XzFhSy01LW9nS3Z2eVliVVBLZE1wRXZZcU1PUDdXVQ?oc=5",
+  "pdf": "",
+  "résumé": "Presque toute la France plongée dans le brouillard ces prochains jours : voici les zones les plus touchées &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "3fd722e3c479",
   "date": "2026-12-05 06:06",
   "source": "actu.fr — Vendée",
@@ -2128,6 +2198,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcXlqWFJHeXJQcEhnS0ZXeXZIdWpxUjcxaGVzR2g4eUVTOVZMNEhHZmJ1azhPd3N3QWRDNTR0SVNqdWJQT255ZHUyRmxyRjJPeWloZE04Y0xZeHJjbXpWYzhTcnllSlNJaUd4NVl6VVJlckxjNjV2bWlqdDl5YTJ5NmdTelZkT21WRTdnclB0OVd4dDJMbHFtMkFNRkRFaFpqSlBROS1iRW9UQ2xkM0N4dFE0eDFldW4xSDhpdDY3UzhReUMzMjZRTmpUYw?oc=5",
   "pdf": "",
   "résumé": "Multiplex Ligue 3 : à quelle heure et sur quelle chaîne voir les matchs du samedi 5 décembre ? &nbsp;&nbsp; Footeo News"
+ },
+ {
+  "id": "2b0fe8634caa",
+  "date": "2026-12-05 04:26",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Plus de 4 000 plants d'arbres et d'arbustes distribués dans le pays d'Argentan grâce à une commande groupée",
+  "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY1hEZFlTdF9OYVlYbzhOb3F5VEpXTnJHU3Rnd2pYcTZMZTYzMjllbXFHdDJTcFRFOXI1SmFkelI4MTRLSlJfSDlINjBNX3REVm4taGhqZWNKT3YtOTE0bkdxcm55Q0ZYZm5zMm1FU3lldlpsdzN2QmZMNWdnaUM5VF90WXkxMGlCWGR5SFRCSkN4em1mQWVQbkZrdmZqdFhWX2ZTNUNNYjhRQmNEV2dzbV9udGZIRjlqRlJDQ0k3MldMZndHQ3FVRWhLRmk3eFRsNGhPXzFleVhjVllwOVhSSThuVzh6MldWQThrZ3o1a0c?oc=5",
+  "pdf": "",
+  "résumé": "Plus de 4 000 plants d'arbres et d'arbustes distribués dans le pays d'Argentan grâce à une commande groupée &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "644797ef212c",
@@ -3240,6 +3320,16 @@
   "résumé": "Vendredi 4 décembre 2026, une trentaine de sapeurs-pompiers venus de tout le département de la Vendée sont venus déposer leurs casques devant la préfecture, à La Roche-sur-Yon."
  },
  {
+  "id": "e2aeeaca1f68",
+  "date": "2026-12-04 16:49",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Incendie dans le sud de la Sarthe : une maison touchée, 15 pompiers, 4 engins et aucun blessé",
+  "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaVJKRUJhMXZ0V09TV0JPb1V5aUwwbkd5NFVLTWo0REgweEpkLVlVdk9vZ3pZZGpHU2R3YmtiakNrRWwzbzhfenlsbmtER3QtczVnd0dQWjhmQ3BzWmwyU2VMMHNzNkpNNU5aUU9wdFZxWF9MYVduanRxRlhvdzRWU2VBRXZoY0NQXzFhNTktNlJIU29PSHpjYV83ZWpVWmJPMjdPTWhsUW5HM2dTcjVEejUxY0x2cF9rRmVqXzJMSGZkUWxZUk9Hc0pib0RaYmlPRVJ1VDFHNDVpUWIyMXh4SWNGcmU?oc=5",
+  "pdf": "",
+  "résumé": "Incendie dans le sud de la Sarthe : une maison touchée, 15 pompiers, 4 engins et aucun blessé &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "f31a8bd4e16d",
   "date": "2026-12-04 16:43",
   "source": "Google News — La Roche-sur-Yon",
@@ -3348,6 +3438,16 @@
   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMmh0ZFBncnNLVWI0UkpibnFYOTN4U0ZVdzRjajJNamFiWkhmODNUR3NDSkZZaEQ3c3NEVUVyVkgwaVRnNzZxR0VfT2doZHFxb1llZTRjMDVUSlV6ZUkzbmJ2aXl3X1dyX3lHR2NlcHpfRmdzLTlkVnM3dW95RmFVSWh3blp3U3pNVmZmdDdOQkNPSHJnM0dtV0hHT3AwaXNydDFueFp5cUZzUjNZNHhqRlpOaFAtdFJuenF0TS1fb2JUQXZ6bm9Oc2hId1dXRGJYRF9ReU1fdDF6RnIwdkp5V01KZjc0QW1PWkFNRldlNFA5a3lJNVp1akFCbVJyOFhjRG1NRnZVSVhEZ3dZX2lPYg?oc=5",
   "pdf": "",
   "résumé": "Une distribution gratuite de compost dans quatre déchèteries du Pays de Saint-Gilles-Croix-de-Vie ce samedi &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "da7260d6ebef",
+  "date": "2026-12-04 16:01",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "\"Jamais je n'accepterai\" : Nicolas Sarkozy réagit pour la première fois après sa condamnation en appel",
+  "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc09TczQzM2xfSnRYRks5WUZUamc2bllOZ0RkaVpFN0gtSGlqT05MNTh6cUFyd0ZPRnp1dUhpSk9iUTVHSnRfWUJ0NlBPcjB6Q1IwNHh3Z3NhTm5nbkItQ2NocmxJVlM4ZmpkNk9HRHBTM1JudkE3T1FqaXdYOHFiUlotSFN3TjA3RmdwMUZvcnJjUUZXYURELUJ1VHpQSTBuaDFOSGtPQTc1UFFoU2F6Q20xTkhmQzctT0pxemRyc1NJeU1FSF9WMTd1c25fUXZUUUE?oc=5",
+  "pdf": "",
+  "résumé": "\"Jamais je n'accepterai\" : Nicolas Sarkozy réagit pour la première fois après sa condamnation en appel &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "ac73f53698bf",
@@ -3598,6 +3698,16 @@
   "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/apres-leur-victoire-sur-le-canon-francais-lassemblee-des-luttes-85-maintient-sa-bamboche_65139180.html",
   "pdf": "",
   "résumé": "Malgré l'annulation du banquet du Canon Français à La Roche-sur-Yon, l'Assemblée des luttes 85 maintient sa manifestation et sa fête le 12 décembre."
+ },
+ {
+  "id": "8203df38cf70",
+  "date": "2026-12-04 13:14",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Pour offrir des bons de chauffage aux personnes en difficulté, cette commune de Seine-Maritime a besoin de vous",
+  "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN3hZYTM2TUFrY3NQVlNjenRZNG0wOHRvbDFfc1UxMDhBU2lKUTR3WjBkdnFmbWVpYzZQbC1ERVAwNllhNW5Fb3FPQmdaWVRTeXZrQ09WdG5QdlJ5UXlkSzhrMEZEUmxKT1BUelczWVRJdmgyelZlNFVSUlRXcnR2Z1Ezeno4OW0wSWp6QzdvSVhvbHZmMUNvSDY3LXItVDhqekJOWkpRM3dfbndYX1ZHVVp1eTZnMFFJVDdMdFdORVJhakE0SktrYmk0QlA0MW1IbnZyUWY4TlhaaXV6QWNPaVRVZHJia0FjU1JuNk43NjEzUHk2QmhOR09DZUxablNxMmJNajJnNVk?oc=5",
+  "pdf": "",
+  "résumé": "Pour offrir des bons de chauffage aux personnes en difficulté, cette commune de Seine-Maritime a besoin de vous &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "e92176fafda1",
@@ -4130,6 +4240,16 @@
   "résumé": "Animation « le rôle de ma vie » &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "492f1651d33a",
+  "date": "2026-12-04 08:30",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "18 voitures en feu près de Dijon : un garage touché par les flammes",
+  "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeUN1V0NSbndOcGd6N0E1VmdVSFpnaTFvNnEzUjdzU01RaVdmMTdIWHVxYUUxNGE2YlhwMTMzZlNVT2VGVXpNTUpzOWRWSk1reEQ2WlFENk1GYkhRenNsbmNLQXY3M2pfWTVISnNwU3F6MXpOcXNFZHUwdDZqUlJfVFFXZUFpOG16SG1MNmRtWWxOS2ROT0JQTkgwTXpVS1NFQ2V2MTV0YTNUbXl3b3prbVlmM3NkUGFRUjZvRlFLZTBGRVpHRTU1R3E3TQ?oc=5",
+  "pdf": "",
+  "résumé": "18 voitures en feu près de Dijon : un garage touché par les flammes &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "6411d6605ed4",
   "date": "2026-12-04 08:20",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -4338,6 +4458,16 @@
   "lien": "https://actes.larochesuryon.fr/2026-ville-4481-vente-daffiches-pour-le-musee-municipal/",
   "pdf": "https://actes.larochesuryon.fr/wp-content/uploads/2026-12-04_08:13:06-am_2026-Ville-4481-vente-daffiches-pour-le-musee-municipal.pdf",
   "résumé": "Données de l&#8217;acte: &#8211; Entité : Ville &#8211; Date de Publication : 03/12/2026 &#8211; Expiration : 03/02/2027 &#8211; Date Visa de la Préfecture : 03/12/2026 2026-Ville-4481-vente-daffiches-pour-le-musee-municipal.pdf - Fichier PDF : 4 décembre 2026 - 2026-Ville-4481-vente-daffiches-pour-le-musee-municipal.pdf • 178 kB"
+ },
+ {
+  "id": "8b3780356003",
+  "date": "2026-12-04 07:50",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Camion vers l'Italie, 14 animaux morts : ce que l'on sait de l'accident sur l'A89 entre Clermont et Lyon",
+  "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPME1XdEkxQ3N5cV9nRC1mNDNJRUhkQUt0eGRZOWVLZ1BweGpJUDZGd0FnM1NjZ081Ym02MUg1b0R4M3V2WjloUjlKMnhfRG9OOVRtU1h0LVNGbVZDOU9WbzZURmRmbmpEMlFGTVRCVUJqQXUtNjNtTWVuaUluWUw2aDNWX0dQRTZYcmc3VXR1U01FODJKR0lfSE9taDh3WWl5bG9xR2tQa1k0TFMzc3dNcXRYeG04YjFObWszU25JOUtHTjFEOTloZDJ6OVBEYjFFelBaUzZJOA?oc=5",
+  "pdf": "",
+  "résumé": "Camion vers l'Italie, 14 animaux morts : ce que l'on sait de l'accident sur l'A89 entre Clermont et Lyon &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "5af46345421f",
@@ -4920,6 +5050,16 @@
   "résumé": "Contes de l'hiver &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "28d805a6285a",
+  "date": "2026-12-03 19:38",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Deux piétonnes renversées par un bus, ce jeudi soir à Cherbourg",
+  "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2dVaDUtNk8xenFiRUxYT3p0eDI4TlpEVGVKenlFQXFNaFExRDNKRm9ES0FEOXNlOE9iMmtXS0I4QmE2M0tFbFdRdXRBNmt4V3RMajFrSnhaNXJUZ3RRWHdYRm5xdXgwX2Zwajg4U3ctN2lWaGVocnNQYVozQVZiekZudDZSSVFRaVkwWTNCZmNmSkJXVlVTeVVQUHJEaU9DeEJ3S0QwbEVTdTJOeVR6cWFTVE4zOXN3NWc4UjQ4Y1U0T1FRc0RRMEhn?oc=5",
+  "pdf": "",
+  "résumé": "Deux piétonnes renversées par un bus, ce jeudi soir à Cherbourg &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "42b961b2c904",
   "date": "2026-12-03 19:30",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -5358,6 +5498,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZHYxVFE1M0VsZVBpLWZ3UEk0RC1WV0ltZHFYeFYwdUg5U3Q4UDltcURPUl92OEpJZUlrVmFJNUxJUV91SnJlTFo0bnRoQVo0VFQzU2N0azJ2YkdhSExSNHlXa2c3R3NDYnFZSDlEaGlDQ1k3OWRDeUtNMXhuVWt6SHhTSnFIenJyWDNJN3M4MXh1cE9kZkdLdE1PUGQtcjNTQ3c4UjA1NndVQ2U0bzJaYnlFNG9pSUN3a1JYNHhxZjEyMHZ2cXE0REN0UUZ6Q0JWbXZFVDNMZGVVTkdvUWJPX1RESXZibjc5MnhraQ?oc=5",
   "pdf": "",
   "résumé": "Une pétition demande l’annulation de la soirée avec Eric Naulleau au cinéma de Challans &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "738ccb650f16",
+  "date": "2026-12-03 17:10",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Cherbourg : les secours mobilisés pour un corps dans le bassin du Commerce",
+  "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOTk1SldWOTFaRG1uQWJ5VlVGdm1DMXU5clUxVUZYbFFNVGN2SkgzcTNEc01PYnktN1VCT0dudTdTNHVLSnpNa2V0Tlc2SndTNjZLLVBxd0tRVEJGM042N1Z4S3NuQnh5bDc1Q19BUTJjWEpoVVYzNWYycHA0T0JfQkluQnVtd0g2SUxVVGJIemFGcFE0LXpoeUliUl83UGlWUDdpaTU5UGxsTFFmZzZ0V3J2QzlHN3ZWQVJaV1BwYlZ0Mk1WM3VFQW1KNVhoYmhsOE51UXE1NU54eVhYT0E0dFF4RzM2cUhX?oc=5",
+  "pdf": "",
+  "résumé": "Cherbourg : les secours mobilisés pour un corps dans le bassin du Commerce &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "f61c133563de",
