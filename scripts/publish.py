@@ -15,6 +15,7 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -91,7 +92,7 @@ def preparer():
             continue
         if not e.get("titre", "").strip():
             continue
-        date = datetime.now()
+        date = datetime.now(ZoneInfo("Europe/Paris"))   # heure de Paris (le serveur GitHub est en UTC)
         slug = slugifier(e["titre"])
         image_rel = f"assets/visuels/{date:%Y-%m-%d}-{slug}.jpg"
         generer(e["titre"], (e.get("catégorie") or "Info").split(",")[0].strip(), e.get("source", ""),

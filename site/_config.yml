@@ -11,6 +11,8 @@ baseurl: ""
 url: "https://lechodupentagone.fr"
 permalink: /:year/:month/:title/
 timezone: Europe/Paris
+# Publier aussi les articles datés de quelques minutes dans le futur (sinon Jekyll les ignore → erreur 404)
+future: true
 paginate: 30
 facebook: ""
 instagram: ""
