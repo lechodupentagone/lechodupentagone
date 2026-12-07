@@ -1,14 +1,12 @@
 ---
 layout: post
-title: "Chronique politique | Luc Bouard, l'empereur qui a gardé une province"
-date: 2026-12-05 14:55:00 +0100
+title: Chronique politique | Luc Bouard, l'empereur qui a gardé une province
+date: 2026-12-05
 categorie: Municipal
 point_de_vue: true
-rubriques:
-  - Chronique politique
-  - Municipal
 image: /assets/visuels/2026-12-05-chronique-politique-luc-bouard-l-empereur-qui-a-garde-une-pr.jpg
 video: /assets/videos/2026-12-05-chronique-politique-luc-bouard-l-empereur-qui-a-garde-une-pr.mp4
+rubriques: []
 ---
 **Dans la ville fondée par Napoléon, Luc Bouard aura suivi le parcours impérial jusqu'au bout : la conquête, les dépenses, la défaite, puis l'exil dans une province.**
 
@@ -26,7 +24,7 @@ Au soir du premier tour, il balaie le candidat RN d'un « Freddy Roy n'est rien 
 
 ## L'abdication à moitié
 
-Le 25 mars, il jure aux Yonnais qu'il les aimera « avec nostalgie » et refuse de siéger dans l'opposition. L'amour a ses limites : il garde son siège de conseiller départemental et sa vice-présidence au Département. Les Yonnais l'ont renvoyé de l'hôtel de ville, ils le retrouvent à l'hôtel du Département.
+Le 25 mars, il jure aux Yonnais qu'il les aimera « avec nostalgie » et refuse de siéger dans l'opposition. L'amour a ses limites : il garde son siège de conseiller départemental. Les Yonnais l'ont renvoyé de l'hôtel de ville, ils le retrouvent à l'hôtel du Département.
 
 ## La garde rapprochée
 
@@ -39,6 +37,7 @@ Les Yonnais, eux, ont tranché en mars. Pour le Département, les électeurs de 
 Napoléon a eu l'île d'Elbe avant les Cent-Jours. Luc Bouard a le Département. Retraite confortable ou base arrière ? Dans les deux cas, ce n'est pas un départ.
 
 **Sources :**
+
 - [Ministère de l'Intérieur, résultats des municipales 2026 à La Roche-sur-Yon](https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/52/85/85191/rappel_candidature/2/3.html)
 - [Ouest-France, résultats du second tour](https://www.ouest-france.fr/elections/municipales/video-municipales-2026-a-la-roche-sur-yon-une-dynamique-confirmee-pour-romain-bossis-pas-de-remontada-pour-luc-bouard-ad926dbf-1e2d-32c4-b821-ffbdb0ff1535)
 - [ICI Pays de la Loire, premier tour](https://www.ici.fr/pays-de-la-loire/vendee-85/la-roche-sur-yon/municipales-2026-a-la-roche-sur-yon-le-maire-sortant-luc-bouard-horizons-en-difficulte-face-a-romain-bossis-dvg-5761837)
