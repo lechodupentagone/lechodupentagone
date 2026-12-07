@@ -1,5 +1,15 @@
 [
  {
+  "id": "5f29109103fb",
+  "date": "2026-12-07 06:12",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Eau potable en Vendée : pour éviter la pénurie l'été prochain, l'achat d'une nouvelle carrière envisagé",
+  "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc1FQNGxEdDJDT3A5ZThiOU5JNDBLQnh5U1cyd0V1cmxkTHVuc1Q5WW1UWmpKMjBzdzhPc0luUlZaVTlvcFZQTW5ZLTFrYjNyTW1RYkRacWZfY3BSUFlkT2cxcDVPeFBacU9Fb0VKY0d2SGk4WW5pc3NyR1JyWjJmM0lSdEZLOEZPR1RaLWo0LUpaVkNsTDV4cGxJNHpSRzNCOFdYMlBaNktwUVY2WlZNQjA2M2JfVUdLTnkzT2VtY0RkV3lEa0tuZW5BVmlnUm8zVlE?oc=5",
+  "pdf": "",
+  "résumé": "Eau potable en Vendée : pour éviter la pénurie l'été prochain, l'achat d'une nouvelle carrière envisagé &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "25a59522b6bb",
   "date": "2026-12-07 06:00",
   "source": "actu.fr — Vendée",
@@ -80,6 +90,16 @@
   "résumé": "Tiffany's Trio invite Sonia Cadabra &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "29adbd45c7d8",
+  "date": "2026-12-07 02:11",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Fizians",
+  "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1l3X2N1NW4zQ2FrNlFQSU1tUzFZQ3FibWlOZTZWZXNid2ltZVVQVGVSdkJ6SXV3MFg5U3VIRUhKZGRaTURIdXQtcm9GaW5TMFMzQ2JLbWlyd2dqeUJ5emxqSjh1ZWEtdlVMbk9WbnVvR19XQ3NDS0dVSFR2S3lnWjkydWIzRl9rc0UzSkRKYzRhUG1OTHJMUXBNUnVBTktQcjhZQVJOTzdnVk5oX25zcjUyQWhjTkVfWDJJbTFucTFmZmE1cTlV?oc=5",
+  "pdf": "",
+  "résumé": "Fizians &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "cfff57c988a7",
   "date": "2026-12-07 01:53",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -88,6 +108,26 @@
   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRExVSVVBZ2xXQU5lZXlNQ1hWYWp0Y0l1aHVfdFpBano0ZENjSTZWc2xvY2N2amxJb1lZdjA5c3RrMENDQmRrczVMaG93dGNFeFpKNTFPa0liNFZxZVBVbVFkakJYOG5oSFlIM090WkZseFNUMUs5c2tRYmIwajVzb3FVczdsUEtqZ0xkeF9SM1VhM1NyNUtnaGFSY0lxQ1R1Sk9QSjBNQWdRYUpjcjR0ZHpGbzdwTUlVUHptUVF0LUJrT3g0QWFVdGFIUDBDRWgwRDFkNDdmR2U?oc=5",
   "pdf": "",
   "résumé": "Coup d'œuvre &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "20c641365c91",
+  "date": "2026-12-07 01:16",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Frédéric",
+  "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOXh0TEhxcjRtUU84ZTFYT3prbDVvajg3emFfei1EdXE1cEVqVWpSZWw2MGlRVnlJWnFURzlVMnU3dEtEQmxrWnR5UnpiejZtQVZFejMtSDF3OHhTSWVaaUkwUDNRQ3lxY2M4RWhPbFRfazR6eU1JdFlCN051RG9wcFd0QTEyRVg4TzdHVDJtS3JHSElYcjFEeDdsem5TTU5FOHpGNjBjbUdRNDRPSEpSbW5xWHA5aXNuWV9FdTc2M3lLTTRMLTZJLTF4RUpnaTBTaENkalpLeGw3WGM?oc=5",
+  "pdf": "",
+  "résumé": "Frédéric &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "204d456f2ecf",
+  "date": "2026-12-07 01:13",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Journée autrichienne",
+  "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3FqWEFCQVJobWhQSGRKS0NhVkhEbUZTR3o3MGdLYXZUYk03SDNGQ0UyR1RlQ1UwdFAxMWZ2NVEyenB3eklQdnhOUGEzY1otck5lMmViY1V3ZUMtWXFQVFZDa01aX3dILUM2d3RLQk9nZ2diU0lNVGlVTHgxOXBoYUxST0VrSl9pcllVa0laWk9Bb3phaXR6MzV6YVh5NHB0dkJOWm5oaWxQcllpVE10Z0FzU2hLbVY4cVE5MGkxWDk?oc=5",
+  "pdf": "",
+  "résumé": "Journée autrichienne &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "42ae3a6a60ab",
@@ -180,6 +220,16 @@
   "résumé": "Vous avez de la chance &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "91ff06747f98",
+  "date": "2026-12-07 00:33",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Les rencontres de la librairie, architecture et terre crue",
+  "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZHBJa2FIaERLREoxQy1nam0yM2hzYUlndHRUUktlcUZlb09HYVNkNDFqUWxLSUtfNmhVTGdsQVkzUEhmVzNxcmd6aHVvREpnZ0o4VTNITFc3Q0dxdE1ZVXU2YVUwaXRoSjgzOXg0LUJIamhkeUpJRkx3WG9IT1VRZFRVSDM3RG1QSmVFZGZOamp2dGtPY0MxWXd1UkpoQTFkdGRvWVBxNGtwa1RVQUV2a2JCS3ZEQ0Y1ZUZ3LWtoSk9GWGFCLTAxZ2lHLUFrR29pakJJb2F4TlJ1bkI2LUN4TlVYMHZNckg2SDNzY3ZNazVTcmdUaWl0bFRsY3JncHBLZV85Smh3UVZ0ZC04ZmVjM0xqcXVmeng2ZDhR?oc=5",
+  "pdf": "",
+  "résumé": "Les rencontres de la librairie, architecture et terre crue &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "35534fa1a33a",
   "date": "2026-12-07 00:28",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -230,6 +280,16 @@
   "résumé": "Johnny Go &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "0bd0bc6cd458",
+  "date": "2026-12-07 00:02",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Marché de Noël de Chemillé",
+  "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOeENJenp1cFNGcVJzODc4WEl1Q3Rlb3AtUk9ON0dUei1VSG84NlROaVd5c2NmOUZKZ2sxS29yM1JUbjFaRm9mUkdUN3lGVVdIYzJORUp3V3B2UGJYVjFua1lmZVlhZmY4YWJSSmk5MmFGcXMtWUJrdGhuM0ZrVlY4Q3BnbEFEclBBN0ZmX2t5RlA4ckVRdHpFcGZRTzQ3M0MteTdaZ0xCWjJwaERMVmF1cHpobkxwczFUTDJaWUJWU1RRaUxLUjkzUUUxWXFIY3gyYWN2LUk2SWhtcjdNZHU5MklualM3WXRVYmotVTJLOXU5SGhMcEhYeW1tZVdyZGJkQzQtcw?oc=5",
+  "pdf": "",
+  "résumé": "Marché de Noël de Chemillé &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "69bbe5f49c69",
   "date": "2026-12-07 00:01",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -278,6 +338,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNT1F6OU5KOFhRWXNjMzNYNkdvSW9icXRORkd6X1ZzOFpkclhkTF8tQVUwVzFJbW4tRVpDY3ZZV3czakdUNGJjMFhfalQwMWRKWkgwM196R2NPUVpVX1BfVWliNmtEYWU2cm80V0t6aTZoWGZrLXpubnpaMllqOFJKSzZCc3VrdFd0d1RxSjZKUTJvRGVRcHZyVHZ5Nmp5d1VsU3M4RGxMdWFQUmdnMGpkTW9oZmd4bzdteHZIWVN5cWoxZGlnb1puUHZaeGcyd01zLXZwYUlnQnNwWGNxMzJWYVBxTzZGcFhyd3BkdFVkX1p1VHdpdmgyLXFyYUhlWnczd0ZGNHI2Yko?oc=5",
   "pdf": "",
   "résumé": "La chorale Tous ensemble chante Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "5705fd9154ba",
+  "date": "2026-12-06 23:51",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Bienvenue dans l'immeuble",
+  "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS1czMUpCa2RYZ01TdFJ0ZlZUTkhKUVNocTdDYllUMFJVNUxXZ1lrM3dNWDdWdzlFb2t6dEN3a1REQkgyYTloaWdEN1AwZWxvTDBWLXZVREhVQ3pWdGVFTlRGRy1fY1pSem5fcEdqaGRMdUpEZkhSLXdJWjg5TUZiY0M4MzVFTXViNlh4amNRUEtGT2FqMktHVFBtbVlfNVB1R3FRS1VjeHUybXJmamZJMGttZDlDYWphbFJHaUF5ejMwRXpGUVd1blI1MjdaUXVqWkFpQTdZWmlaQmhW?oc=5",
+  "pdf": "",
+  "résumé": "Bienvenue dans l'immeuble &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "c75423989174",
@@ -480,6 +550,16 @@
   "résumé": "Football. Régional 1 : Mareuil et l’ESO La Roche se quittent dos à dos dans un derby du bas de tableau &nbsp;&nbsp; maville.com"
  },
  {
+  "id": "7345463d8d02",
+  "date": "2026-12-06 21:12",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Football. Régional 1 : Mareuil et l’ESO La Roche se quittent dos à dos dans un derby du bas de tableau",
+  "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQjgxSl9JZjNHT0Y1dWJINUpqb3JRTTd4b3lXTEJGcUFDd1ZKcXAyVEprOXAxY1dlSmhyamJ2U0ZvTFdkY2hMeVhRZEtKY016VmZvZUlld1RXMFJUb3VWQWpscEl5eURBWDFlTmN3Z0hXYm1rQVcwZ3p6MmxQd01kYkpPVmFEUk5BQXdOTW0xZlFKdW1fMVlucnlrc2RCTG5MODE5MzA0MGItbDFpc1NqdjZkeWlEUUkzREVSa0VZUkdBTVBYeW5pOXVwUGdjU2E0VlZCRmdwX0plZXQwUTRQRXJzazR4dXZ1ZDVIeHRHQTBYQQ?oc=5",
+  "pdf": "",
+  "résumé": "Football. Régional 1 : Mareuil et l’ESO La Roche se quittent dos à dos dans un derby du bas de tableau &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "9715fba08935",
   "date": "2026-12-06 20:49",
   "source": "Google News — La Roche-sur-Yon",
@@ -666,6 +746,16 @@
   "type": "presse",
   "titre": "Football. D3F : contrarié mais victorieux, le Stade Rennais monte dans le grand huit après son succès contre l’ESO La Roche",
   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQcHZsb3ZWS3kzNlViekVYTXB4a21sU1p3MC1rQU9ObDNzUzBLaF82OVRHaDRNTDdlSTAtU2xWOWNJSHowTy1ycHVMcUpnVXh1T2tZS0NFRFRiUXppaU43UG5qZlZJaV9vY0toV1p4dEZteWRjUGw0OFRQa0sxMW9YR1JEbUNSTWpJR2hjOGJMbmZUalJ2d0l0d1YwakQ5NDdlMW9zS0VxaFJXYU5lbGt1cVZCYTFtajdTSnFrRWZWaE5SUDhyTkhFZGptNjZYODBEbnQ2V1JFcVY4YUVZWDNXZXZQeEpiY2dJb3dsbjR4a2Zvb1VfYV9zand2eEZKOXV3UTBMd1htcTNsT3hmNTFNVDdSeC1EY2NxazRN?oc=5",
+  "pdf": "",
+  "résumé": "Football. D3F : contrarié mais victorieux, le Stade Rennais monte dans le grand huit après son succès contre l’ESO La Roche &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "8415b537e672",
+  "date": "2026-12-06 17:57",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Football. D3F : contrarié mais victorieux, le Stade Rennais monte dans le grand huit après son succès contre l’ESO La Roche",
+  "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR2xBcnFHZXMwS3NnM0FhTVJGLXdxS3h3WWlYSUtxYTN1eFJPcHdOTUk1WnZIRVdDb2k2Vm9yNE5wcHBSOG5NYnNzdUxKNEtYY1NiVDY3MHROcnpwWlZQQnVZbjFRRnl2Nll2T3pCRWRBZ2xBM2U4ZExEbUFiLUdHVGExOUZDT0t5Uy1CQ0gzMjRJY3ozOG1jdkRXMlpfUmE2SU5xSnp5RW5aR3FWVmUxYndBYVF1OXlNOHk4WWxIZ3pCaW1uelc1dXdhTDc3VUZXRmdiZzRBNkNxMWVMV3pFd1FVdENmdWpEbW5nWjAzNWhFQVdVR0hqdXljRWZkMHhVZll1YnVVNzQtVm8?oc=5",
   "pdf": "",
   "résumé": "Football. D3F : contrarié mais victorieux, le Stade Rennais monte dans le grand huit après son succès contre l’ESO La Roche &nbsp;&nbsp; maville.com"
  },
@@ -888,6 +978,16 @@
   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ04tSS1oaFNydWVQd09UYzNtWFNTQlNjUHFiNl9MTGNzY0R4cW1ERHNrLUp0Z0QyRlUxVE5mRjhFUlZ6NURYRnh0OGotem5VdWk1Y2dEeWwxMS02NEJIRXM3ZGltTy1teDVLTW9BZkFRRHFESVo3RktYUktoYW9RcE1XWklPb0NJdzZPckJnSHlZUzhDbDBOUjJMbUpERVpfNjFveTI3c2luaUNOMnE4SW91cDd6UDQ0NFZ4cNIBwgFBVV95cUxPN1pSNHNVQ0dFdlloeVgwcWZUdzZrRUlyS3Y0M1dDOHpueThpNTUwb0twMVFfSDdDODczRUdxd1NHblZBcU9sMUR2ZEtCUGhveGFqXzkwdEhjaWYtemc5RFRudEVwQ0ZHZXZNYmJNd2Q1d05JZHdqcjYwSVZrN0dRYzNLZDNpeW1TZWZhdWlfYkZJV3VwOW5hZDVTanhYNzhwOU52WERWMUlZT05KSDliTXBZaTNFMmVKSTBzTlFySTVSUQ?oc=5",
   "pdf": "",
   "résumé": "Ligue 3 : La Roche-sur-Yon frappe un grand coup à Rouen et conforte sa place de leader &nbsp;&nbsp; Angers Info"
+ },
+ {
+  "id": "2d28ac086bc4",
+  "date": "2026-12-06 14:14",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Mise en beauté / Maquillage",
+  "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVHlYS0NMVWpwRXJNbXkyRzYtSFlVcV8tR3E0YmJRbTNRNTBiQm5SdE9LQ1MwdDV6VGZpVTEwazVnbGdRQzdsY2kwQm5tSW5SaENmSW9XWFdPV2FGR3l1Mkt4MFdzdXhXZkJFMVVaejY5U29IajRNeWhRdnpxY2E1MWFnMUpaTGkxdVQ4Q0RmTVpzeXRVamRxNWtEMERfa3pfVEgxd1ZmRm1XcEtNNVFPTWFERktHbUhyYlZKVDVNYl9HZnl5eGlSRjZtRXFvOUlodXNBNi1WTW9nYnYtZVNhWUlfQzB4UGRFYkRaQ2V5WkxkSWhVZWhIdFc2TWdpc1ZBSXc?oc=5",
+  "pdf": "",
+  "résumé": "Mise en beauté / Maquillage &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "76c17267a071",
