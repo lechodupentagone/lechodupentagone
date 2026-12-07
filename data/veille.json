@@ -1,5 +1,225 @@
 [
  {
+  "id": "99d50a78c167",
+  "date": "2026-12-07 10:22",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Crèche de la nativité",
+  "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVWRPNXRHWUotcmJ6cjRXbm0zUTRJa0ZmR3AzTndRS09nTzE2YWZpNlFSUS1La0o3NWdxMFdxcUNpV0V5b0VlYnYyd2tNc3dNdHREb2lqdXIweDNjRWZQY3lhZnJscGV5UDVTQzJ6RV9abHg2QmRVWUVUejhvNjRqMFJwNmdTV1JEWHUtT1MwXzVvM01mcWo5cXBPekNuVEpEaHVDVzF1clFDQl9kRVZCeTlNZmlrdGdPY3RNOEVrZ2dkX0RidTZPckVhQjlLWG9OVFZ1WnlVelV6WE45cU9MTndiaFh6eWRW?oc=5",
+  "pdf": "",
+  "résumé": "Crèche de la nativité &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "2b04ef6cc18a",
+  "date": "2026-12-07 10:17",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Avant le derby de Vendée, le Rugby Club Sablais s'impose à domicile face au dernier",
+  "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ290ZEhmM3lQWW82aUJtZm94M05xMVdqSDFEcGxGU3ZwdTZaMHBSb25KbjN5YlJnYmduNGNuZW1kQk5PWFY3ZkJuaHQtVndPNnNDcDltM0JFSU9FQ2dNT1lCaGN3cmJFeEUzWW5qQWhKRDBFcTdfNk9FU05ieWo0ZGFwR1N2R0dwV2Z1MWJaYXlLc1dzVE5MTDdGMWZid3BxLWlLQUU2RHJiTmJPbnNLZ0w5VkRISHFuQ2h1Y0ExVTVvbVhsVWZHY3VDNkhMSWhmdTZ6WkNucEpEV1N3XzViUXBpTm1iTENoZ3c?oc=5",
+  "pdf": "",
+  "résumé": "Avant le derby de Vendée, le Rugby Club Sablais s'impose à domicile face au dernier &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "2b04ef6cc18a",
+  "date": "2026-12-07 10:17",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Avant le derby de Vendée, le Rugby Club Sablais s'impose à domicile face au dernier",
+  "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ290ZEhmM3lQWW82aUJtZm94M05xMVdqSDFEcGxGU3ZwdTZaMHBSb25KbjN5YlJnYmduNGNuZW1kQk5PWFY3ZkJuaHQtVndPNnNDcDltM0JFSU9FQ2dNT1lCaGN3cmJFeEUzWW5qQWhKRDBFcTdfNk9FU05ieWo0ZGFwR1N2R0dwV2Z1MWJaYXlLc1dzVE5MTDdGMWZid3BxLWlLQUU2RHJiTmJPbnNLZ0w5VkRISHFuQ2h1Y0ExVTVvbVhsVWZHY3VDNkhMSWhmdTZ6WkNucEpEV1N3XzViUXBpTm1iTENoZ3c?oc=5",
+  "pdf": "",
+  "résumé": "Avant le derby de Vendée, le Rugby Club Sablais s'impose à domicile face au dernier &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "b9f2c3b38ae2",
+  "date": "2026-12-07 10:13",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Feu d'artifice de Noël",
+  "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORE5oWGZpMHNHa2V2WWhSXzZPOFJQSXVycE5yYjdMN1lMLWZIb3puek55X1NSNlE5QlZYelRMUDRPeUFKV0Jod2dNRXl3c0JxSG1aRFMxNzVZQ1lzcWFXbGZ5MTBvZDl3UTZWNEVpZU1JckM1M0U0aHZMLVFPeEtEVkdKM2JzdmtCMnZHemtOSUZxS05HeEIwdTBUUlp5bXp3OHJKV1Z5eVpuaW9pdjJKVXY5WGE0X0NxYTVTNVFKd1k2Q3dxbF9tOG02ekFmd1hIaURONnNxdktLbzBpNk9IV0NGelFVTzNm?oc=5",
+  "pdf": "",
+  "résumé": "Feu d'artifice de Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "f785c3d91eb0",
+  "date": "2026-12-07 10:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Club cyclo Locminé",
+  "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHlaTkxvS0dKU0JSOFRpMkRBZGZzMHVLX3VLamlvelBIZ0pRWTZjcTBTdHJ0aElKSFBkQlBYQmJ2OHdqLTdPeDZ1UTF2RTNPNTRsZjlPT2RBMF9FdVk1U3VSNDQwa2R1MC1mTG9PNElCeVYtYjE4dTVjNEN0VkRCekFGSzF3Nl93RnVRcWVHZGdVQTRrZEdiVk1lWTVxOGpWajQ2ZmNfWURpWXNnSlhDb2F0TzVIY0d1ODlsT2hDZV9TRlV4MVRRNFpCSGltZmM?oc=5",
+  "pdf": "",
+  "résumé": "Club cyclo Locminé &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "d9f960e4024e",
+  "date": "2026-12-07 09:54",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Improvisation théâtrale « AuthentiC » par les Candiratons",
+  "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVVFqNVJQZWFuRVVWQm1yTnVOeDJLMGtVSFdHX1puQWhYX3VPLTZid2xiOVU0ZmhpR0RDRWJmbWtfdUZmdWdKTWY3LVhJcDhkTXZuX1VWM0dUamxjOU91MUgzcnRsZU45dXktbUNUZTd0NTEyVEd2dDBCLXhMMkw5NjY2T28wOVZMTFJ2TzBSdnFoemdGSW9GWFl3S19RRUZyZFpPR1NHcjBMSlVuVWd1R1F2SkU0aUlua0dRVmdLRVVmaGlXYzNjUHZGZzJoSHBnd2lZTWRJS1ZYRDJCN3Zod0VqdXRMZlZjTzJPdWYtUDN3eEhZT3M1SzF1OVZubWNG?oc=5",
+  "pdf": "",
+  "résumé": "Improvisation théâtrale « AuthentiC » par les Candiratons &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "f822734f3d36",
+  "date": "2026-12-07 09:46",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Spectacle de Noël à Beaufay",
+  "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1pjdnpKTVlVMVp3R3F5VEhDWk1tTGlnSkFiS3A4dTdiZVJXX3o1Z0xzcUJpd2FBZE5nSWU0QWtIQmlteDlGVjk5VUJKdDJzLXJLUDlRMVA0MXRMSThhN3dZX0xaU09FN1ZWbFdLTU0zWnFmcmxHckhKbWE4VlBLWnJBRW81dnZLYXRXbW9EVk1kZ3Vua0U3Um5pZFNlZmVWWEdKOGtaSXZIdmxETWtXRm9oaHUzSkNDVjBTZEUyZ05HVHFybzBUOE82dFVYX0pxb2VHNER1b2w1QW0yQ05pWlVEMlA1Y2U5RTFtOVBB?oc=5",
+  "pdf": "",
+  "résumé": "Spectacle de Noël à Beaufay &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "7f6e9293f56d",
+  "date": "2026-12-07 09:35",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Féminicide : Le procès de l’ex-conjoint d’Aline Tricoire s’ouvre ce lundi en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRWNwdnp1R19sOW9ybjNQOW8xLUJJTlZ5UTZJbDMxNFgySzgwZ3pXa2dHb1FTSWlwdnp0aUV3ZF9hdE1UZ1F5dWVEV2RoandGZERDN0NJZXc3MFFfeks4SzNlLXoxeWhOcG43VXVTNFFoZXpFR3diclc4b2tScGRFTGdGMy1WeXNpdk1sNlVzbC12dw?oc=5",
+  "pdf": "",
+  "résumé": "Féminicide : Le procès de l’ex-conjoint d’Aline Tricoire s’ouvre ce lundi en Vendée &nbsp;&nbsp; Yahoo Actualités"
+ },
+ {
+  "id": "1913348d5514",
+  "date": "2026-12-07 09:32",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Football",
+  "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbXBreXVPeEFjLWNZaVhVbEQzNFYwanEtN210MkpFcllDRmg1V0NvYUFjZEZ1bXVQWjhvWm1JVEhlWmxfWldtNlRPdi1obnRRaDVCNVFKYXlheFVtaVRPLWV1UWdlY0ZtdTZEaS1ienZLLWVCM3dKOGV5TnQ0WkxPY3VTQUlmbm5sc0lRWVJfeURwZ2pYXzNqa0RGUGNyRzZqUVZPcDFuUXNYaF8xMGFSMWtNZy1mTU9wdnliQnl6WVBuM3N5djd3RWNPcENhbzVVWXYwSg?oc=5",
+  "pdf": "",
+  "résumé": "Football &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "1770567ae6af",
+  "date": "2026-12-07 09:32",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "AS Kergristoise",
+  "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3Q1My1sT2ZqN2hDUERCb1gyVGxJOWJXWWNZY1lSMXlGcGJuUWh4WnBMeUFhc2pqQ0RHMGtYMkZ3YTBDeHh6TVduaGkwWTlMakM1VnNZWEpTTnEtVW9lZzVSNUZlYXAwVDloUFVwTDRLX1MySWNiX0Y2S3NHcUQwOUtBUjFXWl9waHlpbV9tb0w4NW9zUlJHaXNBX2VYZ1AwUWZqeHlQbWkxU09ZRFIteGdhVnAyQ1JLSUx5NVpVN0NVWXFBVjc0N0xVazhlcVhoWHB6LQ?oc=5",
+  "pdf": "",
+  "résumé": "AS Kergristoise &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "d04c36789757",
+  "date": "2026-12-07 09:32",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Orchestre Véronique Cadanse",
+  "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZFN0T2lsV0xaQlhMWGlWZ0RoZlE1SnFVNjVrTUdaSTZha05mX3ZHZnRhbDBlYTNMWmZRME9vWVJ4N0hDYzdDdkxTYzNlSnlXZEJpblpFb29WaldpTzFPcEtha2dYS09McEFfQ1dXdUoydFZzWloyUWhSTS0yeW5BUldhWWN2NWthUkRSTGdVM1c3c0RnTmZsVWxnYzVQeG5NSkdQTHBpSzl5NDZMVlljbGpFZG1xYnpLYVVqanJfR184SkljNUllRnFaSzY2ZHlCNjVmOEFxOEVxQVJjdUFxRQ?oc=5",
+  "pdf": "",
+  "résumé": "Orchestre Véronique Cadanse &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "6624aa09141d",
+  "date": "2026-12-07 09:32",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La sagesse",
+  "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM21HR0dSVGN3bmQtSGVvd2dXTGVnWmUtN2dTaDNtZm5WMGhBVXJ0SkJVTzBCTGdaaUtPVU5GZnhiekY3dXpQVkozSTRXQVFBU3pDcWRYX09Gc2Z3SkN1MzAxSUVSOTF5N2J6cGJvcjRGX0RyejZxMHZvcmhHemZlOW85STZwSlUxY2NFanRlMlhQcEJQUV9GMEo1YVRBSWtyRXRPWHpjQTk2QTJwRkRLaFV4RWltVHd2LXNibHBDdTZvbHZ1MFVVNGZaUE4wajg3Qnp0aUY4dXA?oc=5",
+  "pdf": "",
+  "résumé": "La sagesse &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "c449dd19f20a",
+  "date": "2026-12-07 09:31",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "À Olonne-sur-Mer, Alain Afflelou s'équipe d'un nouvel espace pour l'audition et complète son expertise",
+  "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUUM2NE1LQmg3ZXpnYXc1X1Z1YXhLRlk0RVVYR0ZkcHZheDJKVUE3Qms5MVJnTE00N1RHUzkzeFBXX3EteW5HQjVyZ3FyczluTjVYTEVCMWVYLVJWWUJzZzFrcXNkWjFKaWdjWXRhY1BBRXp6QVBZczlZbmZuRXBBODgzNFk3ZW01VThGTUhDYU9VMjhaZC1EcG5RcDc5YXF6alRjZHpZS0JQM0J5UlYtanhaeUJyUTdra0xnUk13Y2o3dDF2N1g1UEduakZxN3h4eDMwRUhoWVZtUDJvZUZFT1BR?oc=5",
+  "pdf": "",
+  "résumé": "À Olonne-sur-Mer, Alain Afflelou s'équipe d'un nouvel espace pour l'audition et complète son expertise &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "065c4e2862de",
+  "date": "2026-12-07 09:28",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Eric Viot, auteur du livre « Sauver mes hommes »",
+  "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUnNjdEk0SVVEMm8wWGd3cUlFalN0N1NJa1d1bUltbTZwRExtMU91LUNnVUdoZ2Rvb0NZYURyQUdXMmlFdDFubHNSTlZZQWsxTUtYbi01S3pPdENKRm5UMHY5dXB0RjlmN0tnSWp2cElBbmo0RGFtYU9oX28wdTl2amhUbnlGU0M0NDdpYmhaZE1UY3VXbzVHZ0RfMHFCb01pdkNsYXh6MTJqRXVoc3F0OXBob3ZkVUZicDk3VHpmNWNUV2VWOW5FcU91MnRVaDBEQ09kWU1nRU95UlE0QXZ5RFE3bWNMUm11M016bFlwSE9vZw?oc=5",
+  "pdf": "",
+  "résumé": "Eric Viot, auteur du livre « Sauver mes hommes » &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "5e6e6164999b",
+  "date": "2026-12-07 09:22",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Marché de Noel",
+  "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNa1B0UEZ1ZlR5WDRLajVsZkx2SVhMZk9yaE5MRnFHT1ByaWViN3J1ZG15V053ZWM3U3dmWXc5UnNuYW9TVWJXWmRMdU1TcjF0OW51U21zdElzY29ranlseXZhVl9ndnpmX3JncS1FUEtaYVdDbE45SWhlTDlDdGpFZjkzRV9jMkJQbWpIeldkcnFOcExxUGZlMFlaZ1Y1bHZoTl9VbDBSRWFqa1J2Vng3Vm1CY1pXU2JxYzNZY18wQ2hQUlVVM1NnZFd1dkJIXzIxd1Jid1NyT2M3WUx0YzlWbmYyWVBTenppd0ZRRmtFeGRsOXVnSnBEOHEtMWRZYkcxTlVjdGNoV3U?oc=5",
+  "pdf": "",
+  "résumé": "Marché de Noel &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "3c8eeb67e313",
+  "date": "2026-12-07 09:17",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Chasse aux lutins, cadeaux à gagner… les commerçants du centre-ville des Sables-d’Olonne se mobilisent pour Noël",
+  "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSlk2X3JIbzNIZlNVWkRlMmFkeVFvZHp0eUh2VnZsQTRuSXdEcnBCSWZrRF9fakpMZG1SUi1rNVdOd3lGcXRzMWMwTVUxbndSeFZSZUpPY2Mya1pIUVZTMEl2OTFhLWF3R2JRMGdsdE00c3dMVXViT3pQVXIydmZUWk1LbTlBVGgzcVY0MUZSN2ZIeXdZLTNSMWhsMk44QXBCdUVUenhTei03Z2RrZ0xUSEh1TjVtcWNWTmF5Wm1Cb29nZkxZOEc1ZE5MMUxYRXMzYV83ajhUc1F5MllITGRkX2RJUXRuTFpnQkRoSjdFR19PSEJJcWJPOHlDVGRTU2pETHJNMFdmTHFXcFhTWmN3?oc=5",
+  "pdf": "",
+  "résumé": "Chasse aux lutins, cadeaux à gagner… les commerçants du centre-ville des Sables-d’Olonne se mobilisent pour Noël &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "b4531da85dd6",
+  "date": "2026-12-07 09:14",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Sciences et arts - Évolutions climatiques dans la Sarthe.",
+  "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOQ1dlWkdYM2FaeWFoSXMybUJkaXNJdTVQakp2OVVwQ19QVnJFYU9kUlVHV05ZWnQxOThXU3I1ODJJb0lLOE0yMjhld3FQRVk5cGU0dFFIYlAyWUZTQlBETHpBUTM1UzNKQzVfZk5CWnV4R0NBUlB4eVNTUm1kWFYzbnk2ZVBjM1J6Tk8wUU92ektVOWI2bG1qM0tmczkteVljWnJ6LTh3UGVKNDRjeGZpWG5pMVN1aWxkRWFlQ2FXZ2tOeHRiWk5KNGtTYUtwSWRYdTRPLUk4cmFBckxBNmNJRi1qM19yWG40YU50MGdUaFZUeXlJS2gxMEFINThXcFE4RGxORjhXUjJkaUlLZnpseWJKbC1lZENLRkcxWXpHRTNFZDhPa1Raby15VjhNSnhkZ04tMG54VjFjZHNpSFUzTGRZYXI?oc=5",
+  "pdf": "",
+  "résumé": "Sciences et arts - Évolutions climatiques dans la Sarthe. &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "4dd179b7c656",
+  "date": "2026-12-07 09:10",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Concours de belote en équipes organisé par le club des aînés d'Orglandes",
+  "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNTV9OaW05eWZ3cXY5cUxuaUhfQ2Q2bW9EcS1rcndzQ0YxcnZNWFM2WkNfeU5qWWF2ZVZHS2VROTJFYmtnVU5aMnoxelN6UUVxcEZNSXBXTmNEbmdITnNFM1JRRVJJVXlSc0ZPeFNqNHF2bWQxWHAwY093ZE9TQzk0TnFmTFJYaFROdmR4Z3FWMXc0NkwzRExsQ0QzWDU4M052U2hoSngyM0hYaXVpVnVKbVBBVENSckc5bnFrNzJNMS05dDJIWWRNSG15MWpMMHhtUVFvOEY5c0s1Tm85UW1FZno5dE52cGs0ZXF1aEhNWXJNOWozUmV4eUw5RDRLQ0NMT1ZyV2JYTUdnMF9zS2ZERndnMDR0Rm9sTVBmZXY5MFRzUzVENlNEMWRB?oc=5",
+  "pdf": "",
+  "résumé": "Concours de belote en équipes organisé par le club des aînés d'Orglandes &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "092300d49003",
+  "date": "2026-12-07 09:09",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« On est confrontés à ce genre de faits toutes les semaines » : La hausse des refus d’obtempérer inquiète la police à La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdDlacWFCbmtLN2g1QUZyQWExNUtzcTdQN05Cb1hpRjBkR3ZFOE1XYUhRN0JLX3Y5Vkx6OHRSR1IyLVJZQjhyVGlzbzNZRlBCd1kyRG1Udy1UWWtHUTktRjlDdEh3VUFOR0d4dzhXczh2U0MxT3JuWHNTa3d5d0xKQTk1S0hBU3lnbURvbTlwbXQyTTZjUG5MM0Exb3YzV3RaR2QwdEkxWWI0T2FiQzE5SEdsT0ZNc21IOTNEZjc1OVdlcDV4Q3FWV1hPZTJUSS10eHpBQldMWGQ1YXVjX0lEOUpYemttTExfcWtXS054dEN4RVI2ZTV6TURzbzluR29BYnJHU2ZDSmNrcExPZzRwOVNQcmVqVWNISUk5MkVPQVRwcjJnR3Fjbzh4UnFmT2NTYUx5RHQxUks?oc=5",
+  "pdf": "",
+  "résumé": "« On est confrontés à ce genre de faits toutes les semaines » : La hausse des refus d’obtempérer inquiète la police à La Roche-sur-Yon &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "092300d49003",
+  "date": "2026-12-07 09:09",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« On est confrontés à ce genre de faits toutes les semaines » : La hausse des refus d’obtempérer inquiète la police à La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdDlacWFCbmtLN2g1QUZyQWExNUtzcTdQN05Cb1hpRjBkR3ZFOE1XYUhRN0JLX3Y5Vkx6OHRSR1IyLVJZQjhyVGlzbzNZRlBCd1kyRG1Udy1UWWtHUTktRjlDdEh3VUFOR0d4dzhXczh2U0MxT3JuWHNTa3d5d0xKQTk1S0hBU3lnbURvbTlwbXQyTTZjUG5MM0Exb3YzV3RaR2QwdEkxWWI0T2FiQzE5SEdsT0ZNc21IOTNEZjc1OVdlcDV4Q3FWV1hPZTJUSS10eHpBQldMWGQ1YXVjX0lEOUpYemttTExfcWtXS054dEN4RVI2ZTV6TURzbzluR29BYnJHU2ZDSmNrcExPZzRwOVNQcmVqVWNISUk5MkVPQVRwcjJnR3Fjbzh4UnFmT2NTYUx5RHQxUks?oc=5",
+  "pdf": "",
+  "résumé": "« On est confrontés à ce genre de faits toutes les semaines » : La hausse des refus d’obtempérer inquiète la police à La Roche-sur-Yon &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "8281826b89c6",
+  "date": "2026-12-07 09:02",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Café mémoire France Alzheimer 29",
+  "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQjcwbFNLNDZZdnZvMWZZQzNtVkJBdVd1b25BdVEtUEthSmxWRlZtU1Q3OVE2MVlvQUx0OW40SG1Dc2VaTFFQLVE0WVowVW82ckoyaG9nYmt1X2dyQUVyLXdnZGdPTTVWc1NMUkhkRndfcFlwMkNYV3BvaXRyNjlnaGxzSUJNaUVPb3NZbDBCTERmamFUSWx3Zkpla3ROUllhSU9oVHoxcHhmbEFPckJ6UWVDX2FDcHJaZ1ZuSXlDWEtLZWRnYlYzNkF3bkZGamFJN2VBUEtqY3BvR19CX2RXc285SFV1MGZ0bmxNY2kwY0hMdEpnR1E?oc=5",
+  "pdf": "",
+  "résumé": "Café mémoire France Alzheimer 29 &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "472766f8dd50",
+  "date": "2026-12-07 09:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Concert de Noël Chor Unum",
+  "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMzJZLXZIMG43bUJwZVk5YUItbk05ZUg0RW9yOFVsbmk0UW8wQjB5dzVZcktYVmtHZVhUeXdRMWNjUHZlYmo4ZnBRMldUN1FCSEt0RnVMMzBtcGtZZnE5SlJMaTBpM0g1LWY1akFXcmR2RElWX0pxOFBNODhhWnFBdEtjNjdfQWFmQm1meGd4ek9HcmRqTEx5VUFXYWYwbTNRZ05iZjZFTkRvb1J3V2c4ejgyMFV0UFlVMVoybEgtb09iWGJxMWdISlJVdEQ3aFczNml4OVQ4RUJFV0N3Y2s2UGRTOWxZczVXZ2VPYllpbGNmVFU?oc=5",
+  "pdf": "",
+  "résumé": "Concert de Noël Chor Unum &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "960a48c18532",
   "date": "2026-12-07 08:54",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -290,12 +510,32 @@
   "résumé": "Pouzauges. Les bénévoles nettoient les chemins de randonnée &nbsp;&nbsp; maville.com"
  },
  {
+  "id": "f92697be44e0",
+  "date": "2026-12-07 06:11",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "Venansault. L’Amicale laïque change de présidence",
+  "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzBQVVR0cWRpZ0VlRmF3aUlTUEh1SEludVduSFhPOUhYeG42QnBWRjBuV3B0aVJKMWhEc3o0NThiaVBNaWZnTkFTRzg2SE9mUURocjZGTlBXeDRKeU9qaTJBVUo1ZE5RZVJFSHhhRHdBSG5vYWVVa0lIYjJYUWVINnQ1bFJnM3hMUC0wZnVHQUNYLTVvQnk3QXplTGdtRXhZbHZBT05LbW5DbXF5cTZMeldhUE8?oc=5",
+  "pdf": "",
+  "résumé": "Venansault. L’Amicale laïque change de présidence &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "c9305fdd10e7",
   "date": "2026-12-07 06:10",
   "source": "Google News — communes de l'agglo",
   "type": "presse",
   "titre": "Venansault. L’école Louis-Chaigne court pour la bonne cause",
   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVF9vQ3N0R2J2bkdFVm9ZRlZTZEZlRHY1YmxibllwbFdMVk9fYThwS1F6Z2VrNDJvNmh0V2hPZURId3Z2Ykt2NktxU2xyZ1NHU2tKRTVTNHI3YXF6aEpPQXlVV1dzQ2RkaUJ4NUZyMnFSX2RyT19iMEV3R0tQTklwREtGdjJjb1Vjc0lTbGhrOUh4UmwtMUtvcnI4emRZakdMVklkWnpXWTkwc2lSLVhnZUl0YmxNWGlKbHNNR1Y4VW4zdGZXQXc?oc=5",
+  "pdf": "",
+  "résumé": "Venansault. L’école Louis-Chaigne court pour la bonne cause &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "288a898a0fdd",
+  "date": "2026-12-07 06:10",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "Venansault. L’école Louis-Chaigne court pour la bonne cause",
+  "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelFlcTBudF9sNmlURU5HWjFwZW05by1XSTZLRVdVYjRqQWFDaktjR0ZUekVYeVVfNWFmaS1jRW4wR1J3UHlfVlNiOFo3dVNVd2pHV054MUgwaHVoTklhWEFVZnB6YUNJeXYtTkQ0YUVYUk5YbmJub2dpa3M5TnhJX2EtR3dfSmRSY1pzMXZEdFBEZHktTG5IQ2Fxd1ZZTS1MT3RqZS1Ddk9qeUVlcDZWTmNRQXN6OFNudU1haEgxVE9HZw?oc=5",
   "pdf": "",
   "résumé": "Venansault. L’école Louis-Chaigne court pour la bonne cause &nbsp;&nbsp; maville.com"
  },
@@ -338,6 +578,16 @@
   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQalFmWllZQVpOeGVnUWtlX1FIUVF2ODV1TmRTY21fZDVMNEZnbU0zVURSX2VwbEQtRjBuZW5Eay1hWTVJOGVVWFBSQ1ZhRm1IUE93NHFxdG9TVklmLVd5WkJIU0ZKd2xSS0dYMEg5U3pEZ1E4MlZWRkQ0Tnl0OFNIUU5LZFZsZHU2QzlJTVlPRWtueWxndDlucFFISDJObnBScXVSS2tSOEc1cFpzVS1nYjRYak9Eb3J0U2pZWTN1UXhkMmRjYU52Sk9XbS12ZWhKbW1iOFBTd25mbUhVcnNoSS13TmhMYlA2bzN0SEJYb1lfZnV0LXN5emNHUUFsWVNVWm5xakdvemhmaEJYcjc0LS1GRQ?oc=5",
   "pdf": "",
   "résumé": "Mouilleron-le-Captif. Le Petit Prince célèbre son 80e anniversaire à La Récré &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "9ea9ed436b8c",
+  "date": "2026-12-07 05:11",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La Gaubretière. L’association Des Potes et de l’art annonce son nouveau spectacle",
+  "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdDNPVjB6ai11blVEVk1XdDhhanVUb016V3NvTzVXM2FwLUs0YjFCUWVLbk0xVHBXS1ZtNko4dmx2dDRVaXdRb2ROMUFpMDdzUV9ubWo5TFkwbGd5a0tMbndwSjQxemRMVGFFOFhFeHpxNkNER3A3SGM2WUJoOGU0RWtBOUdLWmt0MkhhNFhiZThveWJfN1BZSzhFVXZYdmN0ZzhHblhqbnlaY3pxVWR3Ujk2M3ZlYXVCaGdZY3J1MEN3Z2dkTDkwZWNnNnBWLV9lT3pRS21Bc1ZvWkdLN0ZLd0FybDBZWFY1cVdhSnBQcktpNHlsZ2J2WkNiWVRfaEUyMlNrOGJzR2Z2NGN3VWc?oc=5",
+  "pdf": "",
+  "résumé": "La Gaubretière. L’association Des Potes et de l’art annonce son nouveau spectacle &nbsp;&nbsp; Ouest-France"
  },
  {
   "id": "2cfea5d39d32",
