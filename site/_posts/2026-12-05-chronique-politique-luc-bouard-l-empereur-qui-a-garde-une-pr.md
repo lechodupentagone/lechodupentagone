@@ -3,10 +3,12 @@ layout: post
 title: Chronique politique | Luc Bouard, l'empereur qui a gardé une province
 date: 2026-12-05
 categorie: Municipal
+rubriques:
+  - Chronique politique
+  - Municipal
 point_de_vue: true
 image: /assets/visuels/2026-12-05-chronique-politique-luc-bouard-l-empereur-qui-a-garde-une-pr.jpg
 video: /assets/videos/2026-12-05-chronique-politique-luc-bouard-l-empereur-qui-a-garde-une-pr.mp4
-rubriques: []
 ---
 **Dans la ville fondée par Napoléon, Luc Bouard aura suivi le parcours impérial jusqu'au bout : la conquête, les dépenses, la défaite, puis l'exil dans une province.**
 
