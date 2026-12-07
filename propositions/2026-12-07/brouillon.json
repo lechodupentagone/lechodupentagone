@@ -2,35 +2,74 @@
  {
   "titre": "Stationnement : plus de place à moins de 5 m d'un passage piéton, 137 places concernées à La Roche-sur-Yon",
   "categorie": "Municipal",
-  "autres_rubriques": ["Société"],
-  "sources": [
-   {"nom": "Ouest-France", "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/a-la-roche-sur-yon-lamenagement-des-passages-pietons-prevoit-la-suppression-de-137-places-de-stationnement-972abc68-d451-11f1-84f3-5611f158a658"},
-   {"nom": "Maire-info", "lien": "https://www.maire-info.com/am%C3%A9nagement/securisation-des-passages-pietons-la-date-butoir-approche-dangereusement-article-30404"},
-   {"nom": "AMF 62", "lien": "https://www.amf62.fr/reglementation-quant-a-la-securisation-des-passages-pietons/"},
-   {"nom": "Yespark", "lien": "https://www.yespark.fr/blog/stationnement-passages-pietons-ce-qui-change-en-2027"}
+  "autres_rubriques": [
+   "Société"
   ],
-  "article": "**Toutes les communes de France ont jusqu'au 31 décembre 2026 pour supprimer les places de stationnement situées sur la chaussée dans les cinq mètres avant un passage piéton. À La Roche-sur-Yon, cette mise en conformité prévoit la suppression de 137 places, selon Ouest-France. Voici ce que dit la règle et ce qu'elle change pour vous.**\n\n## Ce que dit la loi\n\nLa règle vient de la loi d'orientation des mobilités du 24 décembre 2019. Son article 52 a créé l'article L118-5-1 du Code de la voirie routière : aucun emplacement de stationnement ne peut être aménagé sur la chaussée dans les cinq mètres en amont d'un passage piéton. L'objectif est que piétons et conducteurs se voient mieux au moment de traverser.\n\nLa règle vaut pour les passages avec ou sans feux. Elle s'applique déjà à chaque réfection de chaussée depuis 2019. Pour les autres places, la date limite est fixée au 31 décembre 2026.\n\n## Les exceptions\n\nCes emplacements peuvent être conservés s'ils sont réservés aux vélos, aux vélos à assistance électrique ou aux engins de déplacement personnel, comme les trottinettes. La solution la moins coûteuse citée pour les communes est d'installer des arceaux à vélos sur la dernière place avant le passage.\n\n## Ce qui change pour les automobilistes\n\nTant qu'une place reste tracée au sol, on peut s'y garer. Une fois le marquage effacé, s'arrêter ou stationner dans les cinq mètres avant un passage piéton constitue un stationnement très gênant. L'amende est de 135 euros, minorée à 90 euros en cas de paiement rapide, sans retrait de points. Le véhicule peut aussi être envoyé en fourrière.\n\n## À La Roche-sur-Yon\n\nLe chiffre de 137 places supprimées a été rapporté par Ouest-France cet automne. Les sources que nous avons pu consulter ne détaillent pas la liste des rues concernées ni le calendrier précis des travaux.\n\n## Ce qui va se passer\n\nLes travaux doivent être terminés au plus tard le 31 décembre 2026. Après cette date, une commune qui n'a pas mis ses passages en conformité pourrait voir sa responsabilité engagée en cas d'accident, souligne Maire-info.\n\n## En pratique\n\n- Règle : pas de stationnement sur la chaussée dans les 5 m avant un passage piéton.\n- Date limite pour les communes : 31 décembre 2026.\n- Exceptions : places réservées aux vélos et trottinettes.\n- Amende en cas d'infraction : 135 € (90 € minorée).",
-  "legende_instagram": "🚸 137 places de stationnement vont disparaître à La Roche-sur-Yon.\n\nLa loi impose aux communes de supprimer, d'ici le 31 décembre 2026, les places situées dans les 5 mètres avant un passage piéton. Objectif : que piétons et conducteurs se voient mieux. Ces emplacements peuvent devenir des places pour vélos ou trottinettes. Une fois le marquage effacé, s'y garer coûte 135 euros.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #Stationnement #PassagePiéton #SécuritéRoutière #Yonnais #Mobilité",
-  "texte_facebook": "🚸 Passages piétons : ce qui change au 31 décembre\n\nToutes les communes doivent supprimer, d'ici la fin de l'année, les places de stationnement tracées sur la chaussée dans les cinq mètres avant un passage piéton. La règle vient de la loi d'orientation des mobilités de 2019. À La Roche-sur-Yon, 137 places sont concernées, selon Ouest-France.\n\nCes emplacements peuvent être gardés pour les vélos ou les trottinettes. Pour les automobilistes, tant que la place est tracée, on peut s'y garer. Une fois le marquage effacé, c'est un stationnement très gênant : 135 euros d'amende.\n\nSource : Ouest-France, Maire-info, AMF 62",
+  "sources": [
+   {
+    "nom": "Ouest-France",
+    "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/a-la-roche-sur-yon-lamenagement-des-passages-pietons-prevoit-la-suppression-de-137-places-de-stationnement-972abc68-d451-11f1-84f3-5611f158a658"
+   },
+   {
+    "nom": "Maire-info",
+    "lien": "https://www.maire-info.com/am%C3%A9nagement/securisation-des-passages-pietons-la-date-butoir-approche-dangereusement-article-30404"
+   },
+   {
+    "nom": "AMF 62",
+    "lien": "https://www.amf62.fr/reglementation-quant-a-la-securisation-des-passages-pietons/"
+   },
+   {
+    "nom": "Yespark",
+    "lien": "https://www.yespark.fr/blog/stationnement-passages-pietons-ce-qui-change-en-2027"
+   }
+  ],
+  "article": "**Toutes les communes de France ont jusqu'au 31 décembre 2026 pour supprimer les places de stationnement situées sur la chaussée dans les cinq mètres avant un passage piéton. À La Roche-sur-Yon, 137 places vont disparaître, dont 66 dans le Pentagone, selon les chiffres de la Ville rapportés par Ouest-France. Voici ce que dit la règle et ce qu'elle change pour vous.**\n\n## Ce que dit la loi\n\nLa règle vient de la loi d'orientation des mobilités du 24 décembre 2019. Son article 52 a créé l'article L118-5-1 du Code de la voirie routière : aucun emplacement de stationnement ne peut être aménagé sur la chaussée dans les cinq mètres en amont d'un passage piéton. L'objectif est que piétons et conducteurs se voient mieux au moment de traverser.\n\nLa règle vaut pour les passages avec ou sans feux. Elle s'applique déjà à chaque réfection de chaussée depuis 2019. Pour les autres places, la date limite est fixée au 31 décembre 2026.\n\n## Les exceptions\n\nCes emplacements peuvent être conservés s'ils sont réservés aux vélos, aux vélos à assistance électrique ou aux engins de déplacement personnel, comme les trottinettes. La solution la moins coûteuse citée pour les communes est d'installer des arceaux à vélos sur la dernière place avant le passage.\n\n## Ce qui change pour les automobilistes\n\nTant qu'une place reste tracée au sol, on peut s'y garer. Une fois le marquage effacé, s'arrêter ou stationner dans les cinq mètres avant un passage piéton constitue un stationnement très gênant. L'amende est de 135 euros, minorée à 90 euros en cas de paiement rapide, sans retrait de points. Le véhicule peut aussi être envoyé en fourrière.\n\n## À La Roche-sur-Yon\n\nLa Ville a recensé 228 traversées piétonnes à aménager, soit 10,9 % des passages piétons de la commune. Au total, 259 emplacements de stationnement sont touchés par la règle des cinq mètres.\n\n- 137 places seront supprimées, dont 66 dans le Pentagone, le centre-ville.\n- 122 autres places, dont 63 dans le Pentagone, seront adaptées plutôt que supprimées.\n\nLa commune présente ces travaux comme un moyen de mieux voir les piétons, de réduire les risques d'accident et de mieux partager l'espace public. Elle annonce aussi 84 appuis vélo, soit 168 places supplémentaires pour les cyclistes, et dit vouloir adapter les aménagements à chaque situation. La liste des rues concernées n'a pas été rendue publique dans les sources que nous avons consultées.\n\n## Ce qui va se passer\n\nLes aménagements sont déployés progressivement. D'ici le 31 décembre 2026, la Ville traite en priorité les passages où l'enjeu de sécurité est le plus fort. Au niveau national, Maire-info rappelle qu'après cette date, une commune qui n'a pas mis ses passages en conformité pourrait voir sa responsabilité engagée en cas d'accident.\n\n## En pratique\n\n- Règle : pas de stationnement sur la chaussée dans les 5 m avant un passage piéton.\n- Date limite pour les communes : 31 décembre 2026.\n- À La Roche-sur-Yon : 137 places supprimées (66 dans le Pentagone), 122 adaptées, 168 places vélo en plus.\n- Exceptions : places réservées aux vélos et trottinettes.\n- Amende en cas d'infraction : 135 € (90 € minorée).",
+  "legende_instagram": "🚸 137 places de stationnement vont disparaître à La Roche-sur-Yon, dont 66 dans le Pentagone.\n\nLa loi interdit les places situées dans les 5 mètres avant un passage piéton, avec une échéance au 31 décembre 2026. La Ville aménage 228 traversées, en commençant par les plus dangereuses. 122 autres places seront adaptées, et 168 places vélo créées. Une fois le marquage effacé, s'y garer coûte 135 euros.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #Stationnement #PassagePiéton #Pentagone #Yonnais #Mobilité",
+  "texte_facebook": "🚸 Passages piétons : 137 places supprimées à La Roche-sur-Yon\n\nLa loi d'orientation des mobilités interdit les places de stationnement sur la chaussée dans les cinq mètres avant un passage piéton, avec une échéance au 31 décembre 2026. À La Roche-sur-Yon, 228 traversées sont concernées. 137 places seront supprimées, dont 66 dans le Pentagone, et 122 autres adaptées. La Ville annonce 168 places vélo supplémentaires et traite d'abord les passages les plus dangereux.\n\nPour les automobilistes : tant que la place est tracée, on peut s'y garer. Une fois le marquage effacé, c'est 135 euros d'amende.\n\nSource : Ouest-France, Maire-info, AMF 62",
   "carrousel": [
-   {"titre": "137 places supprimées", "texte": "À La Roche-sur-Yon, la mise en conformité des passages piétons prévoit la suppression de 137 places, selon Ouest-France."},
-   {"titre": "La règle", "texte": "Plus aucune place de stationnement sur la chaussée dans les 5 mètres avant un passage piéton. Loi d'orientation des mobilités, 2019."},
-   {"titre": "Avant le 31 décembre", "texte": "Les communes ont jusqu'au 31 décembre 2026 pour faire les travaux, avec ou sans feux tricolores."},
-   {"titre": "Vélos et trottinettes", "texte": "Ces emplacements peuvent être gardés s'ils sont réservés aux vélos ou aux trottinettes, par exemple avec des arceaux."},
-   {"titre": "135 € d'amende", "texte": "Une fois le marquage effacé, s'y garer est un stationnement très gênant : 135 €, 90 € en paiement rapide."}
+   {
+    "titre": "137 places supprimées",
+    "texte": "À La Roche-sur-Yon, 137 places vont disparaître, dont 66 dans le Pentagone. 122 autres seront adaptées."
+   },
+   {
+    "titre": "La règle",
+    "texte": "Plus aucune place de stationnement sur la chaussée dans les 5 mètres avant un passage piéton. Loi d'orientation des mobilités, 2019."
+   },
+   {
+    "titre": "228 traversées",
+    "texte": "La Ville aménage 228 passages piétons, soit 10,9 % du total, en commençant par les plus dangereux."
+   },
+   {
+    "titre": "168 places vélo",
+    "texte": "La commune annonce 84 appuis vélo, soit 168 places de plus pour les cyclistes."
+   },
+   {
+    "titre": "135 € d'amende",
+    "texte": "Une fois le marquage effacé, s'y garer est un stationnement très gênant : 135 €, 90 € en paiement rapide."
+   }
   ],
   "reel": [
    "137 places vont disparaître à La Roche-sur-Yon",
+   "Dont 66 dans le Pentagone",
    "Fini le stationnement avant les passages piétons",
-   "Cinq mètres libres pour mieux voir les piétons",
-   "Les communes ont jusqu'au 31 décembre",
-   "Vélos et trottinettes peuvent prendre la place",
+   "228 traversées aménagées, les plus dangereuses d'abord",
+   "168 places vélo en plus",
    "Une fois le marquage effacé : 135 euros d'amende"
   ],
   "video": {
    "etiquette": "PRATIQUE",
-   "sujet": ["137 PLACES", "SUPPRIMÉES"],
-   "kickers": ["STATIONNEMENT", "5 MÈTRES", "31 DÉCEMBRE", "VÉLOS", "135 €", "PIÉTONS"],
+   "sujet": [
+    "137 PLACES",
+    "SUPPRIMÉES"
+   ],
+   "kickers": [
+    "STATIONNEMENT",
+    "PENTAGONE",
+    "5 MÈTRES",
+    "228 PASSAGES",
+    "VÉLOS",
+    "135 €"
+   ],
    "defilant": "Stationnement : plus de place à moins de 5 m d'un passage piéton, 137 places concernées à La Roche-sur-Yon"
   }
  },
@@ -38,19 +77,43 @@
   "titre": "Avant-première de « Somnambule » au Cinéville de La Roche-sur-Yon samedi, en présence de Tarek Boudali",
   "categorie": "Culture",
   "sources": [
-   {"nom": "Office de tourisme La Roche-sur-Yon", "lien": "https://www.destination-larochesuryon.fr/agenda/somnanbule-avec-la-presence-de-tarek-boudali-au-cineville/"},
-   {"nom": "Ma Ville Solidaire", "lien": "https://www.mavillesolidaire.fr/index.php/agenda/la-roche-sur-yon-avant-premiere-somnambule-tarek-boudali-cineville-2026"},
-   {"nom": "Sortir à Paris", "lien": "https://www.sortiraparis.com/loisirs/cinema/articles/329957-film-somnambule-2027"},
-   {"nom": "Ouest-France", "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/trois-celebres-acteurs-seront-presents-pour-la-sortie-du-film-somnambule-en-avant-premiere-au-cineville-de-la-roche-sur-yon-2224fa2e-efc6-11f1-92a4-d1a3d49e8576"}
+   {
+    "nom": "Office de tourisme La Roche-sur-Yon",
+    "lien": "https://www.destination-larochesuryon.fr/agenda/somnanbule-avec-la-presence-de-tarek-boudali-au-cineville/"
+   },
+   {
+    "nom": "Ma Ville Solidaire",
+    "lien": "https://www.mavillesolidaire.fr/index.php/agenda/la-roche-sur-yon-avant-premiere-somnambule-tarek-boudali-cineville-2026"
+   },
+   {
+    "nom": "Sortir à Paris",
+    "lien": "https://www.sortiraparis.com/loisirs/cinema/articles/329957-film-somnambule-2027"
+   },
+   {
+    "nom": "Ouest-France",
+    "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/trois-celebres-acteurs-seront-presents-pour-la-sortie-du-film-somnambule-en-avant-premiere-au-cineville-de-la-roche-sur-yon-2224fa2e-efc6-11f1-92a4-d1a3d49e8576"
+   }
   ],
   "article": "**Le Cinéville de La Roche-sur-Yon projette en avant-première « Somnambule », la nouvelle comédie de Tarek Boudali, samedi 12 décembre à 16 h 30. Le réalisateur et acteur principal du film sera présent pour un échange avec le public après la séance. Le film ne sortira en salles que le 3 février 2027.**\n\n## Le film\n\n« Somnambule » est une comédie policière mêlée d'une enquête. Tarek Boudali la réalise et y tient le rôle principal, celui d'Adam. Adam est somnambule : quand il dort, il change de personnalité et enchaîne les bêtises. Un matin, il découvre la fille de son patron attachée dans sa salle de bain, sans aucun souvenir de la nuit. Poursuivi par la police, il doit comprendre ce qui s'est passé pour éviter la prison.\n\nAu générique figurent notamment Alice David, Philippe Lacheau et Julien Arruti. La distribution compte aussi Élodie Fontan, Medi Sadoun, Gérard Jugnot, Patrick Timsit et François Berléand.\n\n## Une rencontre après la séance\n\nL'office de tourisme de La Roche-sur-Yon annonce la présence de Tarek Boudali pour un échange en salle à l'issue de la projection. Ouest-France évoque la venue de trois acteurs du film ; seule celle de Tarek Boudali est confirmée par les agendas que nous avons consultés.\n\nLa sortie nationale de « Somnambule » est prévue le 3 février 2027. Cette séance permet donc de découvrir le film près de deux mois avant sa sortie.\n\n## En pratique\n\n- Quand : samedi 12 décembre 2026, à 16 h 30. Accès à la salle 10 minutes avant la séance.\n- Où : Cinéville, rue François-Cevert, La Roche-sur-Yon.\n- Avec : Tarek Boudali, pour un échange après la projection.\n- Tarif et réservation : non précisés dans les agendas ; renseignez-vous auprès du Cinéville.",
   "legende_instagram": "🎬 Tarek Boudali attendu au Cinéville samedi.\n\nLe réalisateur et acteur présente en avant-première « Somnambule », sa nouvelle comédie, samedi 12 décembre à 16 h 30 à La Roche-sur-Yon. Il y joue Adam, un somnambule qui se réveille sans aucun souvenir d'une nuit très agitée. Un échange avec le public est prévu après la séance. Sortie en salles : 3 février 2027.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #Cinéma #AvantPremière #Somnambule #TarekBoudali #Yonnais",
   "texte_facebook": "🎬 « Somnambule » en avant-première au Cinéville\n\nSamedi 12 décembre à 16 h 30, le Cinéville de La Roche-sur-Yon projette « Somnambule », la nouvelle comédie de Tarek Boudali, près de deux mois avant sa sortie nationale du 3 février 2027. Tarek Boudali, réalisateur et acteur principal, sera présent pour un échange avec le public après la séance.\n\nL'histoire : Adam, somnambule, se réveille sans souvenir de sa nuit et découvre la fille de son patron attachée dans sa salle de bain. Avec notamment Alice David, Philippe Lacheau et Julien Arruti.\n\nSource : Office de tourisme La Roche-sur-Yon, Ma Ville Solidaire, Sortir à Paris",
   "carrousel": [
-   {"titre": "Samedi 12 décembre", "texte": "Avant-première de « Somnambule » à 16 h 30 au Cinéville, rue François-Cevert, à La Roche-sur-Yon."},
-   {"titre": "Tarek Boudali présent", "texte": "Le réalisateur et acteur principal du film échangera avec le public après la projection."},
-   {"titre": "L'histoire", "texte": "Adam est somnambule. Un matin, il découvre la fille de son patron attachée chez lui, sans aucun souvenir de sa nuit."},
-   {"titre": "Sortie en février", "texte": "Le film sort en salles le 3 février 2027. Avec Alice David, Philippe Lacheau et Julien Arruti."}
+   {
+    "titre": "Samedi 12 décembre",
+    "texte": "Avant-première de « Somnambule » à 16 h 30 au Cinéville, rue François-Cevert, à La Roche-sur-Yon."
+   },
+   {
+    "titre": "Tarek Boudali présent",
+    "texte": "Le réalisateur et acteur principal du film échangera avec le public après la projection."
+   },
+   {
+    "titre": "L'histoire",
+    "texte": "Adam est somnambule. Un matin, il découvre la fille de son patron attachée chez lui, sans aucun souvenir de sa nuit."
+   },
+   {
+    "titre": "Sortie en février",
+    "texte": "Le film sort en salles le 3 février 2027. Avec Alice David, Philippe Lacheau et Julien Arruti."
+   }
   ],
   "reel": [
    "Tarek Boudali attendu à La Roche-sur-Yon",
@@ -62,26 +125,53 @@
   ],
   "video": {
    "etiquette": "SORTIR",
-   "sujet": ["SOMNAMBULE", "AU CINÉVILLE"],
-   "kickers": ["AVANT-PREMIÈRE", "12 DÉCEMBRE", "16 H 30", "TAREK BOUDALI", "COMÉDIE", "3 FÉVRIER"],
+   "sujet": [
+    "SOMNAMBULE",
+    "AU CINÉVILLE"
+   ],
+   "kickers": [
+    "AVANT-PREMIÈRE",
+    "12 DÉCEMBRE",
+    "16 H 30",
+    "TAREK BOUDALI",
+    "COMÉDIE",
+    "3 FÉVRIER"
+   ],
    "defilant": "Avant-première de « Somnambule » au Cinéville de La Roche-sur-Yon samedi 12 décembre, en présence de Tarek Boudali"
   }
  },
  {
   "titre": "La Ferrière : marché de Noël, tracteurs illuminés et feu d'artifice les 12 et 13 décembre place du Marché",
   "categorie": "Agglo",
-  "autres_rubriques": ["Société"],
+  "autres_rubriques": [
+   "Société"
+  ],
   "sources": [
-   {"nom": "La Roche-sur-Yon Ville et Agglomération", "lien": "https://larochesuryon.fr/agenda/marche-de-noel-2026-laferriere/"}
+   {
+    "nom": "La Roche-sur-Yon Ville et Agglomération",
+    "lien": "https://larochesuryon.fr/agenda/marche-de-noel-2026-laferriere/"
+   }
   ],
   "article": "**La Ferrière organise son marché de Noël samedi 12 et dimanche 13 décembre, place du Marché. Au programme : stands d'exposants et d'associations, arrivée du Père Noël, parade de tracteurs illuminés et feu d'artifice le dimanche soir. Le marché est organisé par l'association Facil'Ensemble, selon l'agenda de La Roche-sur-Yon Agglomération.**\n\n## Le programme\n\nLe marché ouvre le samedi en fin d'après-midi et en soirée, de 16 h à 22 h, puis le dimanche de 10 h à 17 h. Des exposants et des associations ferriéroises tiennent les stands. Restauration, bar et gourmandises sont proposés sur place.\n\nLes animations prévues sont nombreuses :\n\n- l'arrivée du Père Noël, dimanche à 11 h ;\n- des tours en calèche et un manège ;\n- un Marching Band ;\n- une parade de tracteurs illuminés ;\n- de la danse en ligne.\n\n## Un feu d'artifice pour finir\n\nLe week-end se termine dimanche 13 décembre à 18 h 30 par un feu d'artifice, tiré dans les jardins de Wandita.\n\n## Un rendez-vous parmi d'autres dans l'Agglo\n\nCe même week-end, La Roche-sur-Yon accueille aussi son marché de Noël place du Marché, du jeudi 10 au dimanche 13 décembre. La Ferrière fait partie des 13 communes de La Roche-sur-Yon Agglomération.\n\n## En pratique\n\n- Quand : samedi 12 décembre de 16 h à 22 h, dimanche 13 décembre de 10 h à 17 h.\n- Où : place du Marché, La Ferrière.\n- Temps forts : Père Noël dimanche à 11 h, feu d'artifice dimanche à 18 h 30.\n- Organisateur : association Facil'Ensemble.\n- Entrée : l'agenda ne précise pas si l'accès est gratuit.",
   "legende_instagram": "🎄 Week-end de Noël à La Ferrière.\n\nLe marché de Noël s'installe place du Marché samedi 12 (16 h - 22 h) et dimanche 13 décembre (10 h - 17 h). Stands d'exposants et d'associations, calèche, manège, Marching Band et parade de tracteurs illuminés. Le Père Noël arrive dimanche à 11 h, et un feu d'artifice clôt le week-end à 18 h 30.\n\nLien en bio.\n\n#LaFerrière #LaRocheSurYonAgglo #Vendée #MarchéDeNoël #Noël2026 #FeuDArtifice",
   "texte_facebook": "🎄 Marché de Noël à La Ferrière les 12 et 13 décembre\n\nL'association Facil'Ensemble organise le marché de Noël de La Ferrière place du Marché : samedi de 16 h à 22 h, dimanche de 10 h à 17 h. Exposants et associations de la commune tiennent les stands, avec restauration et bar sur place.\n\nAnimations : calèche, manège, Marching Band, parade de tracteurs illuminés, danse en ligne. Le Père Noël arrive dimanche à 11 h. Le week-end se termine par un feu d'artifice dimanche à 18 h 30.\n\nSource : La Roche-sur-Yon Ville et Agglomération",
   "carrousel": [
-   {"titre": "Les 12 et 13 décembre", "texte": "Marché de Noël place du Marché à La Ferrière : samedi de 16 h à 22 h, dimanche de 10 h à 17 h."},
-   {"titre": "Les animations", "texte": "Calèche, manège, Marching Band, parade de tracteurs illuminés et danse en ligne."},
-   {"titre": "Le Père Noël", "texte": "Il arrive dimanche 13 décembre à 11 h. Restauration, bar et gourmandises sur place."},
-   {"titre": "Feu d'artifice", "texte": "Le week-end se termine dimanche à 18 h 30 par un feu d'artifice dans les jardins de Wandita."}
+   {
+    "titre": "Les 12 et 13 décembre",
+    "texte": "Marché de Noël place du Marché à La Ferrière : samedi de 16 h à 22 h, dimanche de 10 h à 17 h."
+   },
+   {
+    "titre": "Les animations",
+    "texte": "Calèche, manège, Marching Band, parade de tracteurs illuminés et danse en ligne."
+   },
+   {
+    "titre": "Le Père Noël",
+    "texte": "Il arrive dimanche 13 décembre à 11 h. Restauration, bar et gourmandises sur place."
+   },
+   {
+    "titre": "Feu d'artifice",
+    "texte": "Le week-end se termine dimanche à 18 h 30 par un feu d'artifice dans les jardins de Wandita."
+   }
   ],
   "reel": [
    "Week-end de Noël à La Ferrière",
@@ -94,8 +184,18 @@
   "video": {
    "etiquette": "SORTIR",
    "theme": "culture",
-   "sujet": ["NOËL À", "LA FERRIÈRE"],
-   "kickers": ["MARCHÉ", "12-13 DÉC.", "TRACTEURS", "PÈRE NOËL", "FEU D'ARTIFICE", "18 H 30"],
+   "sujet": [
+    "NOËL À",
+    "LA FERRIÈRE"
+   ],
+   "kickers": [
+    "MARCHÉ",
+    "12-13 DÉC.",
+    "TRACTEURS",
+    "PÈRE NOËL",
+    "FEU D'ARTIFICE",
+    "18 H 30"
+   ],
    "defilant": "La Ferrière : marché de Noël, tracteurs illuminés et feu d'artifice les 12 et 13 décembre place du Marché"
   }
  }
