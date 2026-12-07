@@ -21,13 +21,13 @@ content:
         label: Rubrique principale (couleur)
         type: select
         options:
-          values: [Municipal, Agglo, Vendée, Société, Économie, Sport, Culture, Faits divers]
+          values: [Chronique politique, Municipal, Agglo, Vendée, Société, Économie, Sport, Culture, Faits divers]
       - name: rubriques
         label: Toutes les rubriques (la principale + les autres)
         type: select
         options:
           multiple: true
-          values: [Municipal, Agglo, Vendée, Société, Économie, Sport, Culture, Faits divers]
+          values: [Chronique politique, Municipal, Agglo, Vendée, Société, Économie, Sport, Culture, Faits divers]
       - { name: point_de_vue, label: Point de vue (texte d'opinion), type: boolean }
       - { name: source, label: Source (nom), type: string }
       - { name: lien_source, label: Lien de la source, type: string }
