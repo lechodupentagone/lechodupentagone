@@ -1,5 +1,155 @@
 [
  {
+  "id": "113d28383feb",
+  "date": "2026-12-08 09:06",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Randonnée Castine",
+  "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEZac1ZkQmNFWkZxcVU4dXp5Y0NKeDJoak9aem9YZlE1MkNoYVI2MGw5REF1T3RjUmVfVXpXOThwNWNESWFFektZbkpDcTRrZEQ2amVHbldYVjdENkVCYU1lakJlZ3FWdjF1RG9aanVlclhjelJrTTBFQ3JXRGVGQVFQbEFIMVpJbzNGUU52b3JyWUlKTERVX3ZTeWFWNlZuYnlUM3U5WGIyVHZ3b3ZyRHpNWlJ0eC1zMGFtNDFVZnpwNkdoenVrc183enk0cHJ0bjFzc2RTakNfUUEzbFE?oc=5",
+  "pdf": "",
+  "résumé": "Randonnée Castine &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "61ecb40b34d4",
+  "date": "2026-12-08 09:02",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Comment décorer les fenêtres à Noël ? »",
+  "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOXFuT2hmbVRtMWtpSk5iUXpUdU51WG9wSldfTUE2TGdmazYzOXQzbnVQV005Zi1iWFY1QkNkc0hlZnRVWWtPb05FLVdBX2t3TEczRkkzSWJnNnVxV18wZy1uMERSMGNtdnViMFRSejZOQjd2d0V5QUZzcVRuSUZlbGt1dU1BZ2RGWDNhYWhwTFdkYzgwUlIwdWFCa1FlS3VNLW50YXdHM1RMYUZRM3BJYldfWGE1eXZ0Vm1XZVpBZ2l2MUppN0NTb2Z0aHV2Nmd1TTlQa29CLTdTWV9MYzhScjd4ZUxSM0FrSzU1VHNrS0dkZlBhdklpVktR?oc=5",
+  "pdf": "",
+  "résumé": "« Comment décorer les fenêtres à Noël ? » &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "0235587026bb",
+  "date": "2026-12-08 08:57",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Chorale multiculturelle Ofatakè des Herbiers",
+  "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOb05LZWtfQjRrRW1oMDYxMnlOSUdEUFZMUUVQM3REYUVqSGw4TDNRSHJlNXk3MEYwLXBJQ1NOUGtPS25hQnpsQUIyUEd2X1NUVXJ3S2xCTXl4cWtkQzhfa0xzUF9oOXJrMUpQN2kwOE51Qzgwc21KSTdad2tCODlqYzRFT3lBSThyblFPMVlidkZlZUtURU94QTdBSG9lV3hRMnl3RWtaVWNRT2NFNVJ1MXY3VlpWdGJnMzlzYmZjc1dBcHJlUlNWMkN0NUZoZ2VwTkpxNXkwVTNGWXRQeW9sU3B6NHktZmp4ZWFhSA?oc=5",
+  "pdf": "",
+  "résumé": "Chorale multiculturelle Ofatakè des Herbiers &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "bd4ff22250e8",
+  "date": "2026-12-08 08:53",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Marché de Noël",
+  "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMUlQXzBidWlqRW9sVGZ6SDVyMnhYSk1fNUludVlZcmhfUE5lenYtb01pUXlPekc4c1NBQzRHS0U3WGUwS1Y1c2RiR19uZWtjRXFtcHcydjhRSGRuZXJoV0NmcGtKWkF5NEFtTFR4RDI0RkVMNG1vT213VmxGd2pIcUxSMFJpTmY1bVBtNzgwbmxSYTFzMTdnREFuMlFPal9ZSlJMQmxIOFEyZw?oc=5",
+  "pdf": "",
+  "résumé": "Marché de Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "376179c0f13a",
+  "date": "2026-12-08 08:46",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Anim'Écommoy",
+  "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWxoZjJEQnJjUzdSZTBUVGNPNmRfTWZfZkItMkZ3RXhPRVYzWkFidGQtU3dGUXpuZnktQmpKUTNIYWdDWWktcDUxUFNpT3lrMkFiaURmSXZ5c2Z5NWxyWW00bzBhVThrZDNYUDRabUFmOUN0R0c5Z2d5QVZidlBtSDdzT2xXWHdHc2FGSlZGUEo1UDZQRGFPRUtOaG02cjBEaHJWaHR3WkdxUlkwQkR1N1FCRldVRW5uTGN0TmdnYw?oc=5",
+  "pdf": "",
+  "résumé": "Anim'Écommoy &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "9a3177ed2af2",
+  "date": "2026-12-08 08:33",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Une femme aujourd'hui",
+  "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0prWjJiWVlHS3ZwWWZUV0dxUUNLSmoyMzVzc1FHeWZCdTVsSXgtTVRRTTlpLW1Qa0FiN0VyTlZueUNaQi0zMFlVQWNyLU5YNTFWWlViTXBZQll3a3Q3YjdYOXkxTk15b0RIWE9jcHpoSXBoeWsyNlhQTmVLN3dTTHU5N2M2THF6cmxhU2dpU2hBU1RUbFBEUXdrY1pGTzdEVGhjbDJCeGRHQm9mZk5NaDYxRDdOTTRQYTBaQi1oa2pGS1l0eldsaldtdHk?oc=5",
+  "pdf": "",
+  "résumé": "Une femme aujourd'hui &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "c2ae49b5d48f",
+  "date": "2026-12-08 08:30",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "A La Roche-sur-Yon, des séances détox dans l'eau pendant les fêtes de fin d'année",
+  "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMEg2MHBsY2RzTTZ6QlhaYUJTRkRvcHNJRnhLNTRuRFEtV3Zfa2JtaG91NHJsbks5V3BTOV8xUXo5Y2plVVVXV1hfdVlfWWRsSDV0cE9QaDQ2WjRrSzM4OGtUUjB3R1RBakdoVXlOd253aUU0RlU5ZzBraUUwZlFzSjRRbTJUNnZzd1p3Mm8yczhRYlhZQVVHRFZ5dVhzb2VMUkExd2lEdjJJV2FLenZvY2xhbEc5QURHWmdNSTRLT1hubGV2QlJ3UTdUbUxrUnV0RVZnT2FLakNrWHJVNUdKd0tB?oc=5",
+  "pdf": "",
+  "résumé": "A La Roche-sur-Yon, des séances détox dans l'eau pendant les fêtes de fin d'année &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "c2ae49b5d48f",
+  "date": "2026-12-08 08:30",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "A La Roche-sur-Yon, des séances détox dans l'eau pendant les fêtes de fin d'année",
+  "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMEg2MHBsY2RzTTZ6QlhaYUJTRkRvcHNJRnhLNTRuRFEtV3Zfa2JtaG91NHJsbks5V3BTOV8xUXo5Y2plVVVXV1hfdVlfWWRsSDV0cE9QaDQ2WjRrSzM4OGtUUjB3R1RBakdoVXlOd253aUU0RlU5ZzBraUUwZlFzSjRRbTJUNnZzd1p3Mm8yczhRYlhZQVVHRFZ5dVhzb2VMUkExd2lEdjJJV2FLenZvY2xhbEc5QURHWmdNSTRLT1hubGV2QlJ3UTdUbUxrUnV0RVZnT2FLakNrWHJVNUdKd0tB?oc=5",
+  "pdf": "",
+  "résumé": "A La Roche-sur-Yon, des séances détox dans l'eau pendant les fêtes de fin d'année &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "a88c98cc425b",
+  "date": "2026-12-08 08:30",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "A La Roche-sur-Yon, des séances détox dans l'eau pendant les fêtes de fin d'année",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/a-la-roche-sur-yon-des-seances-detox-dans-leau-pendant-les-fetes-de-fin-dannee_65149124.html",
+  "pdf": "",
+  "résumé": "Le complexe aquatique de La Roche-sur-Yon Agglomération propose quatre rendez-vous détox pendant les vacances de fin d'année."
+ },
+ {
+  "id": "1de736f2b555",
+  "date": "2026-12-08 08:19",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "En Vendée, « il est urgent d’imposer un moratoire sur tout nouveau projet routier d’envergure », selon les Écologistes",
+  "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQazVZVXZQZmNVNUxYcWxsQWdHa0QyWElSUUFwNFFXdE8tT3RROHV0bFVoX0NQSGtzdHhTcVBLbmEwWlFQU2hwal9qM2VtcC01TkJ0dEUtZ3BvUUNZUmJXYUVmRWdFNEs0OFpLMUs0NXh3bnhveWxleHgtYjNvOUxNUGNkcmZOX3k4QUFmeld2ZzBqVHZaZjRrRS1yLWpNb29qSjVhVmlITkZScmlfcDlRMk55aGdfQ2xLajhKdGZhYjVKVUNuLXdCR01TYjJCQURjX1lSQWpaVE1LYWFIOVNHNG5vRWFHUWhCeHN0MUFydk5zazN1ckZtTkVsT2NtRjlLNEtIeFpLM29tRi1iUUpueHVvM0hkYURxekVBaVgtck0xa1M0YXFTOU1B?oc=5",
+  "pdf": "",
+  "résumé": "En Vendée, « il est urgent d’imposer un moratoire sur tout nouveau projet routier d’envergure », selon les Écologistes &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "1de736f2b555",
+  "date": "2026-12-08 08:19",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "En Vendée, « il est urgent d’imposer un moratoire sur tout nouveau projet routier d’envergure », selon les Écologistes",
+  "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQazVZVXZQZmNVNUxYcWxsQWdHa0QyWElSUUFwNFFXdE8tT3RROHV0bFVoX0NQSGtzdHhTcVBLbmEwWlFQU2hwal9qM2VtcC01TkJ0dEUtZ3BvUUNZUmJXYUVmRWdFNEs0OFpLMUs0NXh3bnhveWxleHgtYjNvOUxNUGNkcmZOX3k4QUFmeld2ZzBqVHZaZjRrRS1yLWpNb29qSjVhVmlITkZScmlfcDlRMk55aGdfQ2xLajhKdGZhYjVKVUNuLXdCR01TYjJCQURjX1lSQWpaVE1LYWFIOVNHNG5vRWFHUWhCeHN0MUFydk5zazN1ckZtTkVsT2NtRjlLNEtIeFpLM29tRi1iUUpueHVvM0hkYURxekVBaVgtck0xa1M0YXFTOU1B?oc=5",
+  "pdf": "",
+  "résumé": "En Vendée, « il est urgent d’imposer un moratoire sur tout nouveau projet routier d’envergure », selon les Écologistes &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "790450a60daa",
+  "date": "2026-12-08 08:18",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Cinq joueurs du Vendée foot club en dédicaces à l’Espace des marques ce mercredi",
+  "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNXFyTUNHOHJxdG9aZjFicWZWVEhRYnM0S004UDU4RjNmRW56ZlNtN2E3WjlVWW5lT3FZMlJhVURSd0J5el8tcmEtU2ZScHZRTTUyWS12RHBQMTI0NFI3QThqU3F1OXZLdm42SW5IV1FrUU1UaFlQNVNjd1BxcU9RQ2t0YklnT1dVb09jY2JyLVNJTDR6VjFuSEFySmtkRUlWb29KUzVRbTdnNGc1dmxzSFpsbUcwalNwWGIwcFl3VHB0aUlvX0lHdXUtbGk3TVU2YWdiQXY1OHVCX1RRelN2bDA5RQ?oc=5",
+  "pdf": "",
+  "résumé": "Cinq joueurs du Vendée foot club en dédicaces à l’Espace des marques ce mercredi &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "790450a60daa",
+  "date": "2026-12-08 08:18",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Cinq joueurs du Vendée foot club en dédicaces à l’Espace des marques ce mercredi",
+  "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNXFyTUNHOHJxdG9aZjFicWZWVEhRYnM0S004UDU4RjNmRW56ZlNtN2E3WjlVWW5lT3FZMlJhVURSd0J5el8tcmEtU2ZScHZRTTUyWS12RHBQMTI0NFI3QThqU3F1OXZLdm42SW5IV1FrUU1UaFlQNVNjd1BxcU9RQ2t0YklnT1dVb09jY2JyLVNJTDR6VjFuSEFySmtkRUlWb29KUzVRbTdnNGc1dmxzSFpsbUcwalNwWGIwcFl3VHB0aUlvX0lHdXUtbGk3TVU2YWdiQXY1OHVCX1RRelN2bDA5RQ?oc=5",
+  "pdf": "",
+  "résumé": "Cinq joueurs du Vendée foot club en dédicaces à l’Espace des marques ce mercredi &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "46eb1a735a78",
+  "date": "2026-12-08 08:18",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "Cinq joueurs du Vendée foot club en dédicaces à l’Espace des marques ce mercredi",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/cinq-joueurs-du-vendee-foot-club-en-dedicaces-a-lespace-des-marques-ce-mercredi_65150864.html",
+  "pdf": "",
+  "résumé": "Avec l’ouverture du corner Vendée foot club à l’Espace des marques de La Roche-sur-Yon, cinq joueurs seront en dédicaces ce mercredi 9 décembre, de 16 h 30 à 18 h."
+ },
+ {
+  "id": "caafb98bb395",
+  "date": "2026-12-08 07:54",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Installée dans une église de Loire-Atlantique, cette crèche provençale XXL s’agrandit pour accueillir 1 200 santons",
+  "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWmZpTWd2OXUxb1FoRk9rdkNNQ1FaWXdhSVZMalpSRXBNMUJ6M0dxUVdHSlhldFB4TjEyaTNBTnRiSXlOcjFIUHFWbmtlYTJVeHFJa2RaQnR6dkV3YkcyUFZ4QmhIOGR3TWRlYW9FLVJTRmpsY21rWHMtbHpwS1ZKaEs1X1Z5dFNZbWo5dGxMZGEzYUZfajh6UGxSanJmTjFlTXUyN2tDSm1wNUNBc1R0eF9yRW9YT3ZQQ2RfNWFUaDBYMU1YVVdiT2h1TUxwcll5Q093Y1RjUmdsaEw5cHRKU0pqMEdKYld1NlBDSmdLNzZxT1AtNV9DUkdoSXVlYmx5LUVj?oc=5",
+  "pdf": "",
+  "résumé": "Installée dans une église de Loire-Atlantique, cette crèche provençale XXL s’agrandit pour accueillir 1 200 santons &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "fb617fa5f305",
   "date": "2026-12-08 07:32",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -60,6 +210,16 @@
   "résumé": "INFO OUEST-FRANCE. Après les championnats de France de judo, la Vendée devrait se porter candidate pour un évènement plus important &nbsp;&nbsp; maville.com"
  },
  {
+  "id": "5b1ae3abea5a",
+  "date": "2026-12-08 07:05",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "INFO OUEST-FRANCE. Après les championnats de France de judo, la Vendée devrait se porter candidate pour un évènement plus important - Caen.maville.com",
+  "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNzBkZGpienBubDhMMHlOWEtITEhvTFVrUjdibkFNenZvWEdwdXhjQUhidktMZjJINjFETVphVVV1RkF1dEpFeUhDQjB5cWd0YUlNckUyN19PaXBKUXk5TUtmUWRtTkVPUHBaQUY5LTBJWVNKanlVSDI3RWMtcW4tY25NcUVEanhSU1dqVURMY2pIZ0hlTHlEdHB6azdNdEdZdGlKZndtRjVIcHFXYXlZV3N1NEpyUWdySUFWazg0M3MtUm9kRFlQT2xBMlpsbHgxZWg2OE1UUlBkYTA4bHlXRW9aTm52eWlRc0FkYkZCMDFvTzBSdWI2bUNNZ3YwYlZNVVFPT0JKRlRpa193Z3JVcE1abGRHUHlKemZ0cg?oc=5",
+  "pdf": "",
+  "résumé": "INFO OUEST-FRANCE. Après les championnats de France de judo, la Vendée devrait se porter candidate pour un évènement plus important - Caen.maville.com &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "ae7df5face8a",
   "date": "2026-12-08 06:40",
   "source": "actu.fr — Vendée",
@@ -116,6 +276,16 @@
   "type": "presse",
   "titre": "Venansault. Le Vélo-club fêtera ses 20 ans le 11 septembre 2027",
   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPakl1QkhwUlFIM19xNFdYbldNXzVMU2d4U0RIVGxUQ0s0NnpPa1VLLUZGcl9WSk1zM0t0Yzh3SWZFaFpqemhFOXBDd2xLb05LdDczd2NOeVJPSFVLWW0ydzdtemFUZXNidGJxdEx4dC1DVkdBczB0eFF6aWFtOVRwYWRCVXh6VjlHUW83SThRMndVTVpqMWNiXzR5TjFzNE5SN1M3cVVWbXZ5LTJXOWpVQWJLY3dydjlQRkJCV09jZmlpM0R4S213ZTNZTQ?oc=5",
+  "pdf": "",
+  "résumé": "Venansault. Le Vélo-club fêtera ses 20 ans le 11 septembre 2027 &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "3e142c84e778",
+  "date": "2026-12-08 06:19",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "Venansault. Le Vélo-club fêtera ses 20 ans le 11 septembre 2027",
+  "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMzdkOGFfelZ5YnVvYmdLMmVVNXhnQ3d2cEdMN2ZkRktHZ25Yak1JZVFBTFpSRGtTb010bVdJTmxoTFFxVGs0S3lTa1lNX1FpQXB4VGdUNXIzb1RvUWZIeDlTZzVNWUlkTml5eHZWVEk0TWdNUFBPbWtsVEowaVV3amtpLVJ4Y2JDVTlES0pzem5IV05GVkxsQnB4SXpNbmg2Q3ZjUVhKM25sMXVLdzNUYmxrVy1MYUpyMHRJSkVvZzVEY2FpbFg2czIwTVNiclE?oc=5",
   "pdf": "",
   "résumé": "Venansault. Le Vélo-club fêtera ses 20 ans le 11 septembre 2027 &nbsp;&nbsp; maville.com"
  },
@@ -190,6 +360,16 @@
   "résumé": "Apéro des randonneurs — Sens &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "0d4c72a0b1c6",
+  "date": "2026-12-08 05:28",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "L'Intl Ballet à Mouilleron-le-Captif 2027|La Belle:billetterie de",
+  "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalNtWnVmV09wT2ZPdUx5Ml9Qemg3Q2VzZkdXTUhXOUZ2cTlBRnlFQ1RQOTNLRUV4ckUxM3BwbmZyNTc0UjJxVFB3NEhvYXJHaTFhczVaNnR6VmM2RlQ3Wm5rRGlWRU1CaE9KQjBQc0JJWHd2NEU5anNFODVnQUJReFVGUkU1bkk5eHJZY3RWaExKRWNtSkJOMV95UTJER3dwZGpjMFZ0eHZYQ2drV0cxejVPS2RlUkhm?oc=5",
+  "pdf": "",
+  "résumé": "L'Intl Ballet à Mouilleron-le-Captif 2027|La Belle:billetterie de &nbsp;&nbsp; jds.fr"
+ },
+ {
   "id": "b6aeb5d35eff",
   "date": "2026-12-08 05:19",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -198,6 +378,16 @@
   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVElMQUpiaDJaNlUyT2o0N0NfZWZvbzgzTG1ReGplN0tzamgzdFVOTnUzcmthbzhIMGgtQ0JfU29LYmtQOW5fT3RtY3E5Yno3NGFBRVF4bkZJczFIblhNVGZ6dUk3dUZ3TWN3eTZvLWdPN085bTVUSW0wcUJqWVNUUjYwZkM5MDNJOEZOeldBckJ4aGFGWjFVVGxpUGt2TVozLVFrWDU2UVNLSEg3dElMV0x0MVNoX3dIX19USWtVeVdwUWJTWE1oaVFZYXVyOC1uS3hGcFRwSDlyczVJY1VkRFQ4OUxObFdRaHBUZHl2SlV5R0p1WkxSb1pVZXc4emNWU08zOXA1TVBMUDM1TlpIUnR2WkRseGRES2hr?oc=5",
   "pdf": "",
   "résumé": "La Chaize-le-Vicomte. Les enfants du centre de loisirs visitent l’Espace du Marillet &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "464c72ab9ff2",
+  "date": "2026-12-08 05:19",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La Boissière-de-Montaigu. L’espace jeunesse reconduit sa soirée humoristique",
+  "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPd25vX3lOUm9hN3QyME5rTTZsaFZBWjh3WDhKd1hVMmhwRGxYR3pnYm8xc0l4U2tMNE5vdC1FWXVrTW4yV09oTVpxbUdKb2VVWGRhQ2xIRmE4NDY3QUVjVk1PSFB2WUF3V0dXVjlqdHJFcnpldmVHdmZJelNoZHFOQnRLUVBJeFFqTlBBUXJYU3NkVUVJaUJXQjBCeDhFcjROUTZCMUEzTUVESzVmWlQ1VUI3NlUtS0VvVjNHNlVnNXN0SFFWVGZlVGZ2THBRenkwc2h5d09fMTdrRTJVUU10TFFCd2dfYjVkMERyaHVnT2piZGN2N2F5THcwSWN2cFRoQ0o0NzFWZ2lWdGZUMjJ5TEx0SFd6Zw?oc=5",
+  "pdf": "",
+  "résumé": "La Boissière-de-Montaigu. L’espace jeunesse reconduit sa soirée humoristique &nbsp;&nbsp; Ouest-France"
  },
  {
   "id": "ebc12c4dc808",
@@ -490,6 +680,16 @@
   "résumé": "Fête de l'Immaculée Conception &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "02a098b1f4b1",
+  "date": "2026-12-08 03:06",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Réunion mensuelle des adhérents France Parkinson - Équipe du Pôle Ouest",
+  "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQWU9oaTRsZW9mVE03MlJOVkFfYUlmZHBEa3NSZWQ4WVVkdGVGaF9WZXFnRy0teUdEX3AtYXB6YUljSVNsR2FzR2xKVFZMRFRBT1hnV1l4RERNR25PRjF5VFpoQ2xxeFNaTFRKeWJWQ2tKSUxYcHZ3WjRJaHJDZXBnZlV2Qk53cHJWb2RGdTVJbldQaTlBTWN5M0EwTjFfT01TSjhFX0tSMnhNQ3FZWGg2MnBVZHFrVWxtMjV3S2g3ZGxMeXdLMUlLR3hQOFBTWEIxT3Q3VlBRR3lPeEtYbWcyaGttekZFejJWZzRQQldYUzAwZTF6aE1Falo4UEs2bjY1UlBnS0RxdUtrYnJEV1ZMRmFnY01acDlDdi14TjVoOHhjNlo3bExzMkdiS2laelI5TjIxNnFENlJRM1Z5QndiRWFWcw?oc=5",
+  "pdf": "",
+  "résumé": "Réunion mensuelle des adhérents France Parkinson - Équipe du Pôle Ouest &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "f1717d596431",
   "date": "2026-12-08 03:05",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -558,6 +758,16 @@
   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUdhZExLNmJfM3FuQ2pTRVJsWS1PSHVsUzI5UlNGRGNfS3Exb1VBanZZSno1ZUhwU2lwUGNjR2pIRHJJYkNLY2xmQkpURzdVemxIekRRT2toSzlpZXUzcWd2a25nT0NjZ3k4U0Y0NV92VmNqUDNuQXpybmdEUGlxS2VqWTZuZll0bzdNV0xMQzhOb1FKT3Vpb3hjelNjMGZuZVR1elRadXdKYnZFUTlvY09RbnM?oc=5",
   "pdf": "",
   "résumé": "Cour d’assises de Vendée : le procès d’un meurtre conjugal s’ouvre à La Roche-sur-Yon &nbsp;&nbsp; Seven Radio"
+ },
+ {
+  "id": "c2df213b8282",
+  "date": "2026-12-08 01:32",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Don du sang bénévole",
+  "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQeG0tQTZrSGxHOUpfUEtySUpqa2xTZHZYVGEtNkYxV2lCcUtRdnp6NTc4UWNuUFZNdnBDYVFrUlRleV9lOG5tcDJuNDFwUEo3OFQ4QjJaLTYtUWtpRHVXX2pKaGVrSGg4dG1zcVpuNnEtR1R5YnpsNXdTR0NuLThmLUtQd0NfS192NEFsXzBQVWZjVFRYcE9xZ0VOTkdLMFVTU243a29qLWFhc0Y2RTB5MUpSMDRoeWhUQ3RoenRWV1FORS1uZk9kUUc2dnlLU3VYNmhfVjZyYVZYVEpsa1VIRl9iam5uVVMzTzR2WFFzdWMyYk9vOTE5YkJYSGR5SUtnTVp2NngzelpwYW5WZWVRVWNRUHVpczFxajJzZVNta28xQUpjdmtVbWhKWG1xMEFrcWRSM2FoYWlweHJmc3d2SDhlYw?oc=5",
+  "pdf": "",
+  "résumé": "Don du sang bénévole &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "15181fb7db9f",
@@ -798,6 +1008,16 @@
   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaFJnWEZCLWJIVkNQcnhUN2VRQ1Nta09lZHVhWHNrQ29VRU9xd29kZ3BYdk9HTnFrZTFPcEFGRHU4MzQ4N2ZmRjlFT1h6Q25sc09uVnVTcWJTVU1lYi1JNW13bjg4OWlLRnkxbWpzTF9ja0NkeHg3VUZkeVlYUFYteEgyNXNXaks4ZTRaT3hJZmNGdFk4TUtVWnNkLW95d3U3UmhwVHBJRmRuV3RjTEEtUFVjcTNUQ2MyVnZiVk5DbmxncUlCZXdrMmFwTnAtRGMxMTJxcHNaT3hyZ29jNDFOVkd5WnBSMjlvLXFtbC1aQ3RrbW4zekxkQUVMVlo4QUVNdXM1TFJRTFdkQ2d4elkzcg?oc=5",
   "pdf": "",
   "résumé": "\"Aucun regret, elle a eu ce qu'elle méritait\", l'ex-conjoint d'Aline Tricoire jugé pour meurtre aux assises de Vendée &nbsp;&nbsp; ici.fr"
+ },
+ {
+  "id": "d1872435c478",
+  "date": "2026-12-07 19:39",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "\"Aucun regret\" : les mots glaçants de l'ex-conjoint d'Aline Tricoire jugé pour meurtre aux assises de Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaFJnWEZCLWJIVkNQcnhUN2VRQ1Nta09lZHVhWHNrQ29VRU9xd29kZ3BYdk9HTnFrZTFPcEFGRHU4MzQ4N2ZmRjlFT1h6Q25sc09uVnVTcWJTVU1lYi1JNW13bjg4OWlLRnkxbWpzTF9ja0NkeHg3VUZkeVlYUFYteEgyNXNXaks4ZTRaT3hJZmNGdFk4TUtVWnNkLW95d3U3UmhwVHBJRmRuV3RjTEEtUFVjcTNUQ2MyVnZiVk5DbmxncUlCZXdrMmFwTnAtRGMxMTJxcHNaT3hyZ29jNDFOVkd5WnBSMjlvLXFtbC1aQ3RrbW4zekxkQUVMVlo4QUVNdXM1TFJRTFdkQ2d4elkzcg?oc=5",
+  "pdf": "",
+  "résumé": "\"Aucun regret\" : les mots glaçants de l'ex-conjoint d'Aline Tricoire jugé pour meurtre aux assises de Vendée &nbsp;&nbsp; ici.fr"
  },
  {
   "id": "b0d5c1c2708c",
@@ -4216,6 +4436,16 @@
   "type": "presse",
   "titre": "Basket-ball. Ligue 2 féminine : La Roche Vendée signe une victoire sur le fil face au Centre fédéral",
   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMWhJdXN2UnZpUFpwYXRtdlBMQlZqMFRXYkg2c0djX0p3TXNjMkdBMTNmVXFZNWZVak1XU3B1NXZXSTFpa2ViVHJnRnh6U0lpYkdMNUVPaS1YYkVxck5BVDhEMEVQNG5KakRNcTAtZzdEX0tGT1FvOWRmZkFjVHBXVWVINllmOThNWjA3RHBFU3hQY2VjaGhBc2xiMXdLZlhTQUdoODAwLThxcWF3azRydHB0U0FSRHNBeGdqNkt3QXAxZW5iU29naU41VG1Nd0FyZW45c2J4dmgyeFlacUc5Q3RDV21lVmZ0aURfSHZQZVBjemIzT3c?oc=5",
+  "pdf": "",
+  "résumé": "Basket-ball. Ligue 2 féminine : La Roche Vendée signe une victoire sur le fil face au Centre fédéral &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "78f401bcefb2",
+  "date": "2026-12-06 06:05",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Basket-ball. Ligue 2 féminine : La Roche Vendée signe une victoire sur le fil face au Centre fédéral",
+  "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQmRHRmZXVkFoaW8zNzBJQTBQUzh5VnA5NEFjOXZrcnRxcFBpTlQ2MDhaLWlRd0dOTjU5am1xNmtvSlNaRnZhMUtqbWo4LU5wVlY5UkY3Vjk2NlE4bW1yX2dXUjYwWHFwLXU1a2ZicnBaU1l6MVdoYUVpa0VlQVlTZmFoejF6UVl0eTdDWFRNdzZCdEpXaExnckhaUW05dTI0SmRRcXd1djNmRG54ZnB6ZUltMkQwNnhEOW9DUml2VlF1cGptSGRxdnN6SUJfbVNQd08zeWpLZ2Vsa3kzZGdVYndPVlBSM00yc1JyRHdOLWNlQXVmUVFnWlRR?oc=5",
   "pdf": "",
   "résumé": "Basket-ball. Ligue 2 féminine : La Roche Vendée signe une victoire sur le fil face au Centre fédéral &nbsp;&nbsp; maville.com"
  },
