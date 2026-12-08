@@ -1,5 +1,75 @@
 [
  {
+  "id": "fc81acd8a34c",
+  "date": "2026-12-08 12:03",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Bûche de Noël du Club du temps libre de Lanouée",
+  "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPejEyamZhMGNLdmpwNVRpa0lJb2dEZi1yOWZHdU8zbnd1Yy13TThPMndSaFd6bmFfTEtzOER1YlM1SXlSUVpJc1Iya1VjTGhtbzkwWnYxZEZ6Ql80NlY4azZNSHU4dG9reVYwNS1LR0NMdU1pbjlpYldsRXFubVZqOUhIOUZDeGNvdmFnLXVNRWluaGhFNV9zekJyZ1hHNzl3NWdNNzBkX0xveW5UNFZPdEItNUxxakQtN3hhVmphYWt0X2ZRQWtTQXl4OUtuZjZZZjZUWFE0R05GZ1h2eWZkVGNJaE1vXzFWcTZqLXBOQ2Z3ZzBqOHN5NTdMRV9yRWJKVGhzYU9WQXJyUG5GODRR?oc=5",
+  "pdf": "",
+  "résumé": "Bûche de Noël du Club du temps libre de Lanouée &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "21004901dd1f",
+  "date": "2026-12-08 11:58",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Nucléaire. La centrale de Chinon choisie pour accueillir des EPR2 : quels impacts sur l’emploi, l’habitat et les transports dans la région ?",
+  "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQM0RjcGpFRUpnaDhHWkhiU2dOVVM2MFJQdWhoeGlsMDhLU0h2QXBlZ3RZSW5BSWFXdTlpcDVaLUg5NzA0d2VJZWg1MjZjcU1mRFBBZFN2UDBfdG90M0JlejlibWY4Q3dYUU9OVE9yVEpuWHd1ZnRQRW9DcWZuQUlqRVQyR0kwSllQWGdiM0ZUbDd6MUJJbDV2MldqeFhjVFoyLXZId0lnMWhuRjdlbEgxUG40Ty02TVZpNno1RHJZdmVlR2lxeXZ5b09mNEEtY0JLV3VpTVVwMjU0V3piWXM4dVFJeTRhNVc4Q0VKOFpYbFMtY2tpLUMtR0dSdV9KeWUxcFRIYzIwdjRSSzJrVnNDb0NhNHhEV0pGWURoRndhTHpEc3U3VmNyUFdIRHNsNWhMTEd6NW1wRjZONUtTZ3BDSjRNcw?oc=5",
+  "pdf": "",
+  "résumé": "Nucléaire. La centrale de Chinon choisie pour accueillir des EPR2 : quels impacts sur l’emploi, l’habitat et les transports dans la région ? &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "426ff97b920d",
+  "date": "2026-12-08 11:39",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Nous souhaitons mettre la pression sur les grandes surfaces et les distributeurs » : la Coordination rurale a mené une action à Challans",
+  "lien": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQd2ZyODgwNmdvLVRTWnE0eW45UFJOOXNNS3lXV2ZDaFFHUlQzeG1oRmE5NkIxSFU5d3RNdmRXZGg0YXMyWGVkS05CcFp6TTg3Q2FhOUJPdmZyZ1d5MWluMlduQ1NVZVBrd0RvWjFJOS04alM2b28yZ0RhY0RnUGNDWUtxNG8xbHRCLV9Gdm1ZSHpOSk9zRmYzdjZzTDlGeWduYnFoclVQaXpsRkxvbk0zNTRnc0xzeENreXd1MnFNcC1ULXNydThPczkwcFpSZG80SzNDcGxtUmxJNnRqRU5KcnJwbjFGUHJVTEVySndabWdHcFdWcEt3Z0dHd0FCYUZmX29yV1Jxdi1JaXBJYy1Wb1ZWczl4N0RKaTVTNnRNLTdxWThVYlBDUmI0RmREQXBua2NxV1p1VndCdkFhUTljT2thT3NTdDJXLXFuMHRR?oc=5",
+  "pdf": "",
+  "résumé": "« Nous souhaitons mettre la pression sur les grandes surfaces et les distributeurs » : la Coordination rurale a mené une action à Challans &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "dc6d3e552c51",
+  "date": "2026-12-08 11:27",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Générations mouvement",
+  "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUTRQMkxQdWRQaTgxbjVtWmJfNGEyWlByLVl2dDEtRVV4YmtlaTNvQXBlc3FOZkc0SmQxa3RPeDZuUWFrWUhTekQ2YnVkeUt2YTlxckNjSURFM2RwclhVZmJjX1ZiZ0NtY2hIWEJPZDVMeEVWTmJqZ3NXSGpRR3A3S2xBQ2IzWXZQZGdzdWMwX0YwT1hKLUlaU2Q1ZEJhTE4wWkZzcGtLb3FsR1hYTWxrNmdoa21TOG43Tmh0TmozZVFjcGI0NzFqY1lEelhaUXNWbDN5eEVzVTVQQTM1M0E0bXBlTXBtblJ6Um1vejdCWlpKZldDc21yaFJzbUQ?oc=5",
+  "pdf": "",
+  "résumé": "Générations mouvement &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "8a3519c866ce",
+  "date": "2026-12-08 11:15",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "De nouveaux composteurs en libre accès disposés sur ce territoire en Vendée : comment s'en servir ?",
+  "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORnd2bmd0REZYRFpjRjBsVmcyNkVyVWZzc0V1ejg1eUtacTRCR1Nxa3N0WnUzNWRHQmg4SDJVejliVmRaS0JDNnNZbExJankwdkoySEpkeXdQTmMzQ3U0em9SaERpQ0RRRjltUUZMX05DbloxdjR2bng4eS05eTI0SGZnUVQ0a3ZNeFgzRUFBclI0X045WUwwZ0luSElmM0VxMFlubVBIM2V3X2ZGREZOMjlBTWRRYUFiODJJSWI0RzBaMFl4UXUwdVljRHljNndSNkI5U0tHRTZVVjFWcFh3X1J2dTc2ckE2ZjRSR0FLMkxhcW5XZzBEckRlZl9tZw?oc=5",
+  "pdf": "",
+  "résumé": "De nouveaux composteurs en libre accès disposés sur ce territoire en Vendée : comment s'en servir ? &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "88170a209bcf",
+  "date": "2026-12-08 11:10",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Entre 2 rives » - Concert de l'Acal",
+  "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNVnRlOHpIVFV6TVBoWTFzcGNVQjJ6Nm05NC1HcmJOczMyWHpyWEZfRFdQX0lDdnUwaEZYQ1hGZzlvN0MxNE5tM215bmxXaVFWLW52dFMtSWlpNXo0TDl3TnhORUJmWE5Zdk5NbTdGc0tOT2Z2b1pOTDROUjFnZjlnQVFfVnctOXJNM1lLM1RmVEpBaE12TlRuSTBMNTZzU3lSNnhlekI1OTdvbGxFcnNfbTY4dlJzeHRtY21KVjY2Y1dUWVZWMnU1ZktWdnRVM2diMTlHS25xTWVrVjJXbks3c1dfV29yckxxUUlmMTYtSW8yY1pTeXNma0VZem1YZHV0THM3Rk90S0pkNDdBNVI1VWJCb2s?oc=5",
+  "pdf": "",
+  "résumé": "« Entre 2 rives » - Concert de l'Acal &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "7de1718fa94c",
+  "date": "2026-12-08 11:08",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Basket-ball au COC Chabossière",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcmVXRXRfekZRZnZwRHQza1RpWTF4S2NSREg4cGJQMUx5QVlDbmw4Y3k4LXptcExMOHozcEVtb3NRVy1yU0NDQlZMWklpX1dXbGdPRGhfZm9QOFdLczhKRVg1bVJKaW9iNnNval9mSFJvUlpRNDJTbERfbURYdk9WNU84dHc0aklmejBvYWJGc2tZZlRGQWFFTmxJcV9OcGgtcXdZeU5ySTI4YjZjTFczd0JOSHZnUWpMdnE2MVBSY3ZyN0c0bmRqbl9SR0RPQVBtbll2OUdZck50T2w1Yi1sSGczdENIM21EZE0teHF5NGxCTUxUMFItVg?oc=5",
+  "pdf": "",
+  "résumé": "Basket-ball au COC Chabossière &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "818c4c6f6e5a",
   "date": "2026-12-08 10:58",
   "source": "Google News — La Roche-sur-Yon",
@@ -58,6 +128,16 @@
   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaW95Tk1iT3BBVU9DTWJybFV6YjlseVp1ZXpMOElOTW1YQXRvY1VjUzVYQUNjUUE4ZDkzSWQ4VnpmaWxXOUdIN2taZXNuZXFXUGw0clZNVi0xa3A1dURSbmlUOV9VWV9RRjJHekVleDRPMTRTeXotd2tPVWt4RGdveFRpVGNLZzFoTnN5M0JYTWFIVDVPd2wtLUdUQVRaY3hMcUpRR2dsZ1RBNWZSLXFIeEQwN3I1R2M?oc=5",
   "pdf": "",
   "résumé": "Maison passive en Bretagne, conçues pour réduire drastiquement la facture énergétique &nbsp;&nbsp; Hit West"
+ },
+ {
+  "id": "baff90eb196e",
+  "date": "2026-12-08 10:34",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Maison passive en Bretagne : des maisons conçues pour réduire drastiquement la facture énergétique",
+  "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaW95Tk1iT3BBVU9DTWJybFV6YjlseVp1ZXpMOElOTW1YQXRvY1VjUzVYQUNjUUE4ZDkzSWQ4VnpmaWxXOUdIN2taZXNuZXFXUGw0clZNVi0xa3A1dURSbmlUOV9VWV9RRjJHekVleDRPMTRTeXotd2tPVWt4RGdveFRpVGNLZzFoTnN5M0JYTWFIVDVPd2wtLUdUQVRaY3hMcUpRR2dsZ1RBNWZSLXFIeEQwN3I1R2M?oc=5",
+  "pdf": "",
+  "résumé": "Maison passive en Bretagne : des maisons conçues pour réduire drastiquement la facture énergétique &nbsp;&nbsp; Hit West"
  },
  {
   "id": "d1d98a40cca6",
@@ -1168,6 +1248,16 @@
   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVGlGOHRXVXd5cW54TVdZT2hubEVZRG5jOEZBcXROaUF4V1hPTU9zYkF4eHNXRUpqRzlYR0xLemZsQTZTeC1yQ3VUY1hsTTRXSlRjS2ZtenJOelhkZl9BSXdCZDlYOWVET2JWdnZ0aVpHbzVhajlmSTQtelZVWnR3dUxneTBoTjVjZ1ZMRExGS0xGZkdKYVdoZmRXS3ZEY2ZYaFIyVDRfTkJQY0dVaDhIUy1iY3pMNVh5dHFzdDhJcE5GRXl3M2RF?oc=5",
   "pdf": "",
   "résumé": "Les Galopins &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "15a99d966f60",
+  "date": "2026-12-07 21:30",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Elle a eu ce qu’elle méritait, il faut bien mourir un jour » : jugé pour le meurtre d’Aline Tricoire, Fabien Bouhier avance sans remords",
+  "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNUVVoLTE4TEhuMUxjZmlGcTZJT2Znb0Z1SlZBNnpyTW1pSloybEtqS2hOTjhTSF9RR1dGWjZNZ0NKRmQ0SUJKdGcxMHdYdnpBWk1pdU11SFBhY2UtQ0hrVVBLdzlvTFhtSERqbFJTeV9URU5IVzEzM0lMUGhzZTFQeVpPS0loUTdISElmLUZBQUJpRjZ4Qmtfa2RmTXI3Vy03N2QxTm55REVwbkE5TnVhTEtjQV9PbkJSWlliUGtodFgtYnpFTDB3TEFpSThCYW0zODU2LXExZ0VkMWNNb3pvYVBmSkxpT0R1WG9aQWNvUEt2WFkwR05JN0d6Q2ZTVlVucWVqb1pHeEQzUHFPcTNuNTB6c1BVMjlzNzBhUEM3YllTeEtPRld1ckZ4N3dTOWIxOEJLaGFsSjd2M3lhcnc?oc=5",
+  "pdf": "",
+  "résumé": "« Elle a eu ce qu’elle méritait, il faut bien mourir un jour » : jugé pour le meurtre d’Aline Tricoire, Fabien Bouhier avance sans remords &nbsp;&nbsp; Ouest-France"
  },
  {
   "id": "94e9226ad516",
