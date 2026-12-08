@@ -21,7 +21,7 @@ def couper(d, texte, f, larg):
     lignes = []
     for para in texte.split("\n"):
         l = ""
-        for m in para.split():
+        for m in para.split(" "):
             essai = (l + " " + m).strip()
             if d.textlength(essai, font=f) <= larg: l = essai
             else: lignes.append(l); l = m
