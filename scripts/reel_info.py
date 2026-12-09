@@ -66,7 +66,7 @@ def fond_anime(t, photo):
         rw, rh = photo.width / z, photo.height / z
         x0, y0 = (photo.width - rw) / 2, (photo.height - rh) / 2
         im = photo.crop((round(x0), round(y0), round(x0 + rw), round(y0 + rh))).resize((W, H), Image.BILINEAR)
-        im = Image.blend(im, FOND, 0.45)
+        im = Image.blend(im, FOND, 0.68)
     else:
         im = FOND.copy()
     # bandes diagonales lumineuses qui défilent
