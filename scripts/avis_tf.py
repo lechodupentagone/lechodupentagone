@@ -84,7 +84,7 @@ def video(sortie, base, reval, points):
         (4.2, (), "2026", "EXEMPLE 2026", f"Base {fr(base)} : {fr(v26['montant'])} € à payer", ""),
         (4.6, ("base",), "2027 · simulation", "ÉTAPE 1", f"La base augmente de {fr(reval, 1)} %", ""),
         (4.6, ("tc", "c"), "2027 · simulation", "ÉTAPE 2", f"Commune : +{fr(points, 1)} points", ""),
-        (4.6, ("ti", "i"), "2027 · simulation", "ÉTAPE 3", f"Agglo : +{fr(points, 1)} points", ""),
+        (4.6, ("ti", "i"), "2027 · simulation", "ÉTAPE 3", f"Agglo : +{fr(points, 1)} points (vote la semaine prochaine)", ""),
         (4.6, ("s", "tot", "frais", "montant"), "2027 · simulation", "RÉSULTAT", f"{fr(v26['montant'])} € → {fr(v27['montant'])} €", ""),
         (4.6, (), "2027 · simulation", "SOIT", f"+{fr(hausse)} € par an, +{fr(pct, 1)} %", f"+{fr(hausse)} €"),
     ]
