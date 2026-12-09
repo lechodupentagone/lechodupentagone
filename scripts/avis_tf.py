@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from reel_photo import W, H, FPS, NAVY, JAUNE, BLANC, F, ecran_fin, MUSIQUE, FONDU
-from reel_info import FOND, entete, bandeaux, defilant, ROUGE, ease, tampon
+from reel_info import FOND, entete, bandeaux, defilant, ROUGE, ease, tampon, glitch
 
 VERT = (30, 74, 62); GRIS = (90, 90, 90); NOIR = (20, 20, 20)
 SURLIGNE = (255, 236, 150)
@@ -89,6 +89,30 @@ def video(sortie, base, reval, points):
         (4.6, (), "2027 · simulation", "SOIT", f"+{fr(hausse)} € par an, +{fr(pct, 1)} %", f"+{fr(hausse)} €"),
     ]
     tmp = Path(tempfile.mkdtemp()); n = 0; cour = dict(v26); t_glob = 0.0; dernier = None
+    # Accroche choc : le pourcentage claque à l'écran
+    gros = f"+{fr(pct, 1)} %"
+    for k in range(round(3.4 * FPS)):
+        tl = k / FPS
+        im = Image.new("RGB", (W, H), (120, 8, 16) if (k // 4) % 2 == 0 and tl < 0.8 else (25, 4, 10))
+        d = ImageDraw.Draw(im)
+        for x in range(-H, W + H, 160):     # bandes d'alerte
+            x1 = x + (tl * 300) % 160
+            d.polygon([(x1, 0), (x1 + 60, 0), (x1 + 60 - 400, 140), (x1 - 400, 140)], fill=(200, 20, 30))
+            d.polygon([(x1, H - 140), (x1 + 60, H - 140), (x1 + 60 - 400, H), (x1 - 400, H)], fill=(200, 20, 30))
+        d.text((W / 2, 470), "ALERTE", font=F(70), fill=JAUNE, anchor="mm")
+        d.text((W / 2, 570), "TAXE FONCIÈRE 2027", font=F(68), fill=BLANC, anchor="mm")
+        z = ease(tl / 0.35); taille = round(250 * (2.2 - 1.2 * z))
+        f = F(taille)
+        while d.textlength(gros, font=f) > W - 60: taille -= 8; f = F(taille)
+        d.text((W / 2 + (12 * (-1) ** k if tl < 0.7 else 0), 900), gros, font=f, fill=BLANC, anchor="mm",
+               stroke_width=10, stroke_fill=ROUGE)
+        if tl > 1.0:
+            d.text((W / 2, 1180), "À LA ROCHE-SUR-YON ?", font=F(72), fill=JAUNE, anchor="mm")
+        if tl > 1.6:
+            d.text((W / 2, 1320), "On a fait le calcul.", font=F(52), fill=BLANC, anchor="mm")
+            d.text((W / 2, 1400), "(simulation)", font=F(34, False), fill=(230, 200, 200), anchor="mm")
+        if tl < 0.3 or k % 23 == 7: im = glitch(im, 0.8 if tl < 0.3 else 0.4, n)
+        im.save(tmp / f"{n:05d}.jpg", quality=90); n += 1
     for duree, cles, annee, kicker, texte, tp in etapes:
         depart = dict(cour); cible = melange(depart, v27, 1, cles)
         nb = round(duree * FPS)
