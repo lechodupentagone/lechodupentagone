@@ -57,7 +57,7 @@ def grille(d, p):
     y0 = 520; cw, ch = (W - 100 - 30) / 2, 200
     for k, (nom, n) in enumerate(ECOLES):
         x = 50 + (k % 2) * (cw + 30); y = y0 + (k // 2) * (ch + 18)
-        q = ease((p * 7 - k) / 1.2)          # les cartes s'allument l'une après l'autre
+        q = ease((p * 11 - k) / 1.2)          # les cartes s'allument l'une après l'autre
         if q <= 0: continue
         d.rounded_rectangle([x, y, x + cw, y + ch], radius=20, fill=CARTE)
         d.rectangle([x, y + 22, x + 10, y + ch - 22], fill=ROUGE)
@@ -105,7 +105,7 @@ def main(sortie):
         (4.8, "LA DÉCISION", f"La Ville l’a baissée à {fr(MAT[1])}\u00a0€",
          "", lambda d, p: cartes(d, ELEM[1], MAT_INFL + (MAT[1] - MAT_INFL) * ease((p - .1) / .4), ROUGE,
                                        1, ease((p - .1) / .4), fantome=MAT_INFL if p > .5 else None)),
-        (5.6, "ÉCOLE PAR ÉCOLE", f"{ECART}\u00a0€ de moins par enfant",
+        (9.0, "ÉCOLE PAR ÉCOLE", f"{ECART}\u00a0€ de moins par enfant",
          "", lambda d, p: grille(d, p)),
         (4.6, "AU TOTAL", "Il aurait dû augmenter. Il baisse.",
          "", lambda d, p: total(d, p / .6)),
