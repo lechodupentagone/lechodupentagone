@@ -196,5 +196,38 @@
     "EXIGENCE"
    ]
   }
+ },
+ {
+  "titre": "Plus de 250 000 vues en un mois sur nos Reels : merci à vous",
+  "categorie": "Société",
+  "sources": [
+   {
+    "nom": "Statistiques Meta, 10 nov.-9 déc.",
+    "lien": "https://lechodupentagone.fr"
+   }
+  ],
+  "article": "**Publication réseaux uniquement, pas d'article pour le site.**\n\nMessage de remerciement : plus de 250 000 vues sur les 30 derniers jours (10 novembre – 9 décembre 2026), d'après les statistiques de la page. Appel à suivre la page et à la partager.",
+  "legende_instagram": "Plus de 250 000 vues en un mois. Merci 🙏\n\nL'Écho du Pentagone, c'est une info locale gratuite sur La Roche-sur-Yon et la Vendée, avec des faits vérifiés et sourcés. Ces dernières semaines, vous avez été très nombreux à regarder, commenter et partager nos Reels.\n\nPour un petit média local, c'est ce qui compte : être vu au-delà de ceux qui nous connaissent déjà.\n\nPour nous aider à continuer :\n➡️ abonnez-vous pour ne rien manquer\n➡️ partagez nos publications autour de vous\n➡️ envoyez-nous vos infos et vos questions en message privé\n\nÀ très vite.\n\n#LaRocheSurYon #Vendée #Yonnais #InfoLocale #Merci",
+  "texte_facebook": "Plus de 250 000 vues en un mois sur nos vidéos : merci à tous.\n\nNous avons lancé L'Écho du Pentagone pour proposer une information locale gratuite, claire et sourcée sur La Roche-sur-Yon et la Vendée. Vous êtes de plus en plus nombreux à nous suivre, à réagir et à partager, et c'est ce qui permet à cette info de circuler.\n\nSi vous appréciez ce que nous faisons :\n👉 suivez la page\n👉 faites-la connaître à vos amis et voisins yonnais\n👉 écrivez-nous si vous avez une info ou une question sur la vie locale\n\nTous nos sujets sont aussi sur notre site : lechodupentagone.fr",
+  "carrousel": [
+   {
+    "titre": "250 000 vues en un mois",
+    "texte": "Entre le 10 novembre et le 9 décembre, nos Reels ont été vus plus de 250 000 fois. Merci à chacun d'entre vous."
+   },
+   {
+    "titre": "Une info locale, gratuite",
+    "texte": "La Roche-sur-Yon et la Vendée : décisions municipales, Agglo, sorties, patrimoine. Des faits vérifiés et sourcés."
+   },
+   {
+    "titre": "Aidez-nous à grandir",
+    "texte": "Abonnez-vous, partagez nos publications à vos proches et envoyez-nous vos infos en message privé."
+   }
+  ],
+  "reel": [
+   "Plus de 250 000 vues en un mois",
+   "Merci à vous",
+   "Abonnez-vous pour ne rien manquer",
+   "Partagez à vos proches"
+  ]
  }
 ]
