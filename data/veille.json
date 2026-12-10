@@ -1,5 +1,85 @@
 [
  {
+  "id": "b332c62f7009",
+  "date": "2026-12-10 06:45",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« J’ai décidé de créer une ferme paysanne, dédiée à sa culture » En Vendée, Maud Rivard cultive la spiruline à l’Atelier de l’eau",
+  "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPXzY2NXJEcDluamtjUlB3NUtyYU1vMldZUkNqV1dfc2hudXFFWTRDdlVzYTlDVTBWdFQ3dktPUi14UjhjcXcxaWpaQlB6cnFxM05VaFVXeVh2YmxTT1V1V3JuLXZFREVBeW9JQUIyMWZuUUh5YS1HUkJ0U1dGa3hQOTItSlN0Tl80U1MxQmkwX2VPSDJjVEtUblBuSlZtM1F2blV1V2lzWUZkY2F1U3JLN21ITHhYQkx0SXJxV0pYbnd0THJ4Y3p1OTJHWUtTSnlXN01JMmZlVnFSOG1EVVpYa19lajdlSmdVUWxGd0Q4WllHUVdkNTJYRXo5RVYwbWZkVFNVcVJhcUc1Nnc2Y09GS0owazZHNFlVMlVCZTFIenE4Sk5kTGF3Z1U3YnBNX01JTzNxWXVrenhaQQ?oc=5",
+  "pdf": "",
+  "résumé": "« J’ai décidé de créer une ferme paysanne, dédiée à sa culture » En Vendée, Maud Rivard cultive la spiruline à l’Atelier de l’eau &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "e7c38c8d0944",
+  "date": "2026-12-10 06:20",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Les Essarts s’initient au roller",
+  "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYWRDN3pubUdZVjYtVmdvOEFER1kzc2t1R1NXTS1mcFJLQ0RGUkY4MFREVHdGRjlLSzQwdUkxb2dkVmw1S3pTOG5QdkpwdUF4MWRoSnBIWWFiTUJ2d1o1dDJEVzR3b21aek53a01RNTM3a0diV3hmbnQ4bXJmc09vc283MkZ6S3F4Umc1Rmlpa1B2UmNMdG82MzEtUEFfTmlaeTNn?oc=5",
+  "pdf": "",
+  "résumé": "Les Essarts s’initient au roller &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "5cc843a001d3",
+  "date": "2026-12-10 06:20",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Sainte-Foy. La journée Téléthon a mobilisé",
+  "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUlNyMURYLXIwUENSZE9ndVFBV2ZlSnBzQ3VjVGVPbnpLNGVwdTdSZEJseFpUN0JvaU40TG1kckY4TUU3R1VBbUYyTU9kS2Y2VVFjT0ZXelpHeGZxZlBqNVpXX21OV056cDF6MVFydXZhX05MRWEwWnVMTlN6My00Nk9EWC1EbjcwaG1ZNHNqVDA0RTlDdnJxdnhzRXBLTG1aNnAxWW9Ca1VWM0djc0c0?oc=5",
+  "pdf": "",
+  "résumé": "Sainte-Foy. La journée Téléthon a mobilisé &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "f68d1fc326e1",
+  "date": "2026-12-10 06:20",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Avrillé. La caserne célèbre la Sainte-Barbe",
+  "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGxlLWJwaGZEM2t0OXFhMkFJM0Exc2F1cHFYSEVLUjdja2xHVHFWbGZKalFqVTl3ZjZtcjdTLWR2b3JIbnJXQ2hIOG9aVTMyeTNxazJTaUNNcDdfbXlSRjdJSDlENUk0ZklMdWh4SDZwQ1BRN2xIRjAtS3U3cUY5V0JzcDdXWGdqM05ibnU0anN2c2R2WFdYTDRZTEZ0M2R2TE03Z0dIa1Bla2NxdjB1bg?oc=5",
+  "pdf": "",
+  "résumé": "Avrillé. La caserne célèbre la Sainte-Barbe &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "f4c7790f44c3",
+  "date": "2026-12-10 06:20",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Soullans. Miguel Sousa a créé SMC Menuiserie",
+  "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkJta1VuQXhHNUtUNTZCd0h5VWRZVEVESUNadk5hWHhfX0Uycl9salBlcERYMFVwcXAzZFVDS0g3R0pRM25BUTV2Qkh1b2lvamVSMERSY2JzemJTME54aGRycXBlUTRrTnVzbk5tN2lHV1hyR3FkZU4tNU1NUllzemNrUWJQNElrVjVXemxaOEhFZVg2ZnBUQ1ZUQ2xoZ1F3anlLT0hjNlVtTGZrbno2V3pR?oc=5",
+  "pdf": "",
+  "résumé": "Soullans. Miguel Sousa a créé SMC Menuiserie &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "e40864d77646",
+  "date": "2026-12-10 06:20",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Saint-Mathurin. Un tournoi caritatif annuel bien suivi",
+  "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGE2dlY2eEtNWFlQQTV3M2JPT2dCcnhJS3Ewa1BOX1Utd29Ob3pTNU4yU2hlS1NuRUFUZ3FYZmkzUUc5UmlHWEUxZnpXdlE1ZGdCUUxFdkZhRFd1VS1GbHl1STdNY09NUjFzdFlCeDRWVmJXRkwzNHZFYjhqQTR2eVBXUkZRMzY3NWw1emRUTVY4akpiOTdTNGFZeUNKWi12blhTcGZ2OS01bGx3UTZ5WlhCVEQ3aHBnWVIzLW1qUQ?oc=5",
+  "pdf": "",
+  "résumé": "Saint-Mathurin. Un tournoi caritatif annuel bien suivi &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "3f63b46532dc",
+  "date": "2026-12-10 06:18",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Chevaux contre vers marins : une bataille judiciaire « très spécifique » sur l’île de Noirmoutier",
+  "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaWllZy1USUU0ODc4c0R1Y2hWcWtJUjNBRUpNcU1oaFpEUldINTVvTWpXNmRJYmdwVUNKdTZwX041UWM2bUZzVDBxUFNwNGY1LXhsZkd2Uk5KdEFXMFozTFRzQXk1WkxHVDVPejBFMXIxcnF0SlV2c0sxbWh2cEtlYnVOTTF5bUo4RTAxRkhvdy1meldxRm45aDhaemVaaTZnY3pnU2d3ZXR1X0tNVWZaN1Joa3VHZWJKTVFCX3BybUg1anpfT0s2dzI5aFVueVd4X0tIT1VKOUNsZTdXUERHdldOcXhaQQ?oc=5",
+  "pdf": "",
+  "résumé": "Chevaux contre vers marins : une bataille judiciaire « très spécifique » sur l’île de Noirmoutier &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "b4a5d09b72c2",
+  "date": "2026-12-10 06:17",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Saint-Gervais. Soirée blind test : c’est samedi",
+  "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWc0cnpJMkRRazBLYUx1Wi1Ld21jd1dPREZwT2dubE95U2dsTnRUQlVmVGEwX0otZnhQRVFDR2RkSE52OHdjSWlwOEN4aUNQRDh5Tm92NGNHUHRPMFJZaTJGYjhLa0x4U2ZMcjExNTB2Q2RKSU0tOGVGTXZlOUZqLW9UakJZTlVyaEg4dXJPUnY4T3VTRDJGRlpqM3hOSVdlWGx4cFM3aDNwSFNtYTVlejcyaw?oc=5",
+  "pdf": "",
+  "résumé": "Saint-Gervais. Soirée blind test : c’est samedi &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "23c74b7fcbf6",
   "date": "2026-12-10 06:05",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -320,6 +400,16 @@
   "résumé": "Billé Club de l'Amitié ; pot-au-feu &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "2ce626358fe8",
+  "date": "2026-12-10 00:19",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Atelier de création d'objets décoratifs pour les fêtes de fin d'année",
+  "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPeUpVY0xMS3huVkQ4ZGl5ZEw5Z0NTRUdIZ284Ny00Rmt5Mk5UajRvSGRyVzFzOVlkejNERVlnQ0ZDTVFIUm1QNm1Ldi1JLUliS2pSS1FybGdnZWJmbC1mYkdfMzN2N2ZlOHItWlVGM2hNcm5JcXh1UXMya0RoSnBuRWE4TENjTzZzb1BycHdTNzFHMUFuLTk3X2YyLVpBams0QnFhVnJiTDU0YTAySnAyc0FUdXZXU2xTbkJIMnp3OGdLeTJRRy02VTBZRjB0TEdIWWxUQUpnWENCQlU1RVdzNWtsRUMxUEpqeEdzQzQyLWM5YURqNkViZXhpc1V0Ql9BaWFWenQ4N1gzN0M0YTNteVJUeE9qRFJJNkozdklsczlCanA1enFZMmFKcE8wemNud3gzMA?oc=5",
+  "pdf": "",
+  "résumé": "Atelier de création d'objets décoratifs pour les fêtes de fin d'année &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "888a72c6da2e",
   "date": "2026-12-09 23:54",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -380,6 +470,16 @@
   "résumé": "Basket-ball. Ligue 2 féminine : revenue à un point, La Roche échoue finalement de peu face à Mondeville &nbsp;&nbsp; Ouest-France"
  },
  {
+  "id": "b8fc00459d8c",
+  "date": "2026-12-09 21:35",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Carl Pineau : « Le sacrifice des innocents »",
+  "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcXlNalhyWUtHYWI4T3lSOFR1QU4yVzRDYU9RQnhGMEtzUkpQazFGbVRqZXE1Q2o2TTlnRGp1NFppLU9sbjlVb3RUTjZqb1RXb3laV0lXdGszTDNSR0l3SEFfVDI1RkNoczM2eE45b1lZS0FpbXUzNVRoakRvU2FFS1A5Q2FmYVI1cXJrVHhVMDVPUGZXSElwbGY5T2hVSXp1MXlrWk5FSDNjdkc2UHlMbE11TVF1YlBlajVOcVdtOFd1MHB2VDBMbEw4eVhTU2xkZ1J3ejJpY290aG1XRVdDcHR0V1FYQ2hRUTFKUGVJVDNCN0d4SklhMlE1MnVmcjA?oc=5",
+  "pdf": "",
+  "résumé": "Carl Pineau : « Le sacrifice des innocents » &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "dea8bb489aba",
   "date": "2026-12-09 21:27",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -388,6 +488,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYVdkQ19KMlBETThDb2RySkM3RnRZVDFGV2JLVXlBT0RjYmQtaktnYUhWUnBwTVdDUHpucTdPcFZzWWpHLUNyODVUdHZ5YWF5WHhVTVVIQzVBM0lOUF8xSDFSUldhajF2V0FfLTNpN3J6N0JLV2d1ZVdUaEJuNzJuMWY1Z1JmSFBqUVdQR09SQzB0dDhibDZ0c200UDJad29wRm1FYjBnWlZib0NISkRRS1FEbVhoaEhjSG9GZWF3TjlXTkJBSzZmU2FtVnE5eU5OYko2eDQtNmN0SlZxb3VZbUh5Y1RFUjZwNS0yUVRpT0FOTzgtVTFrQk1SU2Q5R2cyb1pyNnhpRFRjUQ?oc=5",
   "pdf": "",
   "résumé": "Opération 2026 « Bons CCAS » &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "4da57b9e488b",
+  "date": "2026-12-09 21:23",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Ike - Blagues - Théâtre Bo Saint-Martin - Paris",
+  "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOE9FZWtqNmlndW03QndSbXpPbWpVZldjN0pQQVhwWTZvR2xuazRZal9kN2VZcVJwZzFGOFE5aXdsd1VWZXhaVmVQUE9QNFhjQ1B3Mzhtcml2MzBYMUhCVm43UlpSeTNVWmZLOHV0UlRUQW4tY1laZEkxNWZNUlhvRkhITDVoSUZGY21rMWpPZ3RsQklSRjFXLXFMY2tSbm4yRnRUeWkzdjh0QUl4bGE3cjhCWVhYbTE3c18zZXlTWTU?oc=5",
+  "pdf": "",
+  "résumé": "Ike - Blagues - Théâtre Bo Saint-Martin - Paris &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "20e1faa00be2",
@@ -3876,6 +3986,16 @@
   "type": "presse",
   "titre": "Mouilleron-le-Captif : la billetterie des championnats de France de tennis de table ouvre cette semaine",
   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUkxGYmRNbDgzR01HZDdaMUNoSFFRVzJjNlBjRmZlUGx6ZjF3cW1QYUl3cnYxMS1PWTJLazY5X2ZFOHZObFdGbnFnS3Z4Y1VuaVFQM0tIZTFhenBUZmRqUzFGQnpQUko5aU9KMkpXbnJLSEp3U3ktbXVQQzJkbVUzT20wMDhhTVlfYUI2bWczTnZaTC1xNUw2dWRpNU9lbnBmX2JpUzRvMUhZdjczTXJYM1JpNXczMHloam1jWm11NkJjVFg4Z0t6V2gwOU5pNmdldGQ4eWY3bXpOV254Rlk3MXp6UTFmMVBk?oc=5",
+  "pdf": "",
+  "résumé": "Mouilleron-le-Captif : la billetterie des championnats de France de tennis de table ouvre cette semaine &nbsp;&nbsp; Ma Ville Solidaire"
+ },
+ {
+  "id": "96ee3dbe47fa",
+  "date": "2026-12-08 09:22",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "Mouilleron-le-Captif : la billetterie des championnats de France de tennis de table ouvre cette semaine",
+  "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZy0yNlllVzZ3c1lJN1dnSS1fc05UeHNQSWc5cGp0VUpTZkp1MTBUcjRUM2RjRFpDaXJpT2FlMndVZVdGMXRXUGQ5Y1k2ZG1OSVpFVTFNQ2JULXlPLWVZSWViVmVoYTlOeFZHUDBLUmJzNHZUbXhWNFF3d3NrLTdMSjVvMTVhN28taFN1OEpNWXZUdU5EV1hDZDNVU1VyZGZhQ1I4SjZreTkwcllVcy1WdWpCZ1NNNEYzNlZtcDRnX2JyX295UTNLbkRKeFZlc3Z5a295ZEM1Qm13Wm56WVdGbkJDekxnTFBOVVE?oc=5",
   "pdf": "",
   "résumé": "Mouilleron-le-Captif : la billetterie des championnats de France de tennis de table ouvre cette semaine &nbsp;&nbsp; Ma Ville Solidaire"
  },
