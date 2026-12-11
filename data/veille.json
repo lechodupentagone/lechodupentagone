@@ -1,5 +1,45 @@
 [
  {
+  "id": "ffa4ff3a7114",
+  "date": "2026-12-11 22:07",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Trophée Jean-Pierre Sorin",
+  "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWmFvUFpTeHFHMXJrekdFYnNoMjVtNHZCZUR0TmU1a0xYdHBxRmhlbmJYVHpkN1NXZUJBRnRDc1VaX01BWHh3YXJCTzhrcmQzWkRKUUU2MXlRRVZ6a2YzYno1RlUxVVA2OW01M0sxSXczdTg5LXR0SVBMV21GSWs1a1lBaGFCQjg4UFVJUW80TUNDckJoelZvNHk0Q1U1enU4LWZxOEk0ekhORUtzNDZjME13YnZoS0s1TEtfS1BOOVNaWkNYbS1SakhJbDhZX1lUSG1XZXYyV2MwQktUdzdZRnBlNnJZODZqS3JsTA?oc=5",
+  "pdf": "",
+  "résumé": "Trophée Jean-Pierre Sorin &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "1acf6f026f1f",
+  "date": "2026-12-11 21:17",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "L'apéro du Père Noël",
+  "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFdEZF9oLXYtbl9FTWRQUWN2Qk9SRzlQd2JhZTV2d0JMSlV0cXFxYkhpRS1TaGVYZUk3djN3Q1J3czF3bkxEUTFrVUtIMnJFa0NqZlBGRDJMMGg5ZGtUQl9kSGJJenJ2N0pqQU1Ydy0yNVhfQmV0ZmIxN1JqQ3RpWnNBWEpjcVA1cFdYYnR2N1E5WXdubHBfdlNMRXFER0otRENFbTFB?oc=5",
+  "pdf": "",
+  "résumé": "L'apéro du Père Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "dacc13a7af84",
+  "date": "2026-12-11 21:08",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Concert de Castel Swing - Jazz Manouche",
+  "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObHNKTXZHbHoyeVduZ1Y4WlB2ME1lTnprc3MxeHJ6RDFjQXFVUV9oS29WalB6S05OdHk4RGt5QU9Hb2dpcVJYRHJpbUZOYVRnQXJNZE1LdmJOUUhZaVg2VExVOUNZZnN6ejg2c1d4cmZpSXVrUFpQOUlHdnh2QzRhTEFUXzhwTTlodmJaaFZtS0lJUmJUYlNSOUJqTHJwMEVhci02XzZlaUZHOUwwRG43MTU2d1g2Q29zQ01aV2FIYWtOSTFWMWFpcDNRaHI2T0RTSmxLWk1qMzdKSjFrcW9Vbm42Vlo?oc=5",
+  "pdf": "",
+  "résumé": "Concert de Castel Swing - Jazz Manouche &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "625b249e7e49",
+  "date": "2026-12-11 20:57",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Atelier créatif : trésors à offrir",
+  "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOTE9oMlQySk5hRTVQTktUVC02czFQa3hNNlh4ZWR1WnhWZXFiRUZHQjNiS3VQNWo3RGRrRWxzSnZjTTFMQ0hpOUViVEUzdkJDb2p4U1dnMDRJYl85NGQyU3VSc1dfcTU5ek1VSzJSU212SENQYUNORnVGVHltaW1pc0NNa3dfXzNuUFUwLVYxMlVGbklYTUIydXlpdEk1WVhsaVBBWkdpOVhtM0dqRWxaejRna3BGOUNfdFZzVG1tdm1lZHlXVlZqYnkwbDBiNldQdXZRRjVMSnpSNWxJbnI0T19vbzRSOTdtanNaclZuUWtmU1dQRUowY3U1WG1hMHYzZzk5ZEVib1JETDlScTNUNFN6QlFRNUtRT3NlOU5abzZNRDg?oc=5",
+  "pdf": "",
+  "résumé": "Atelier créatif : trésors à offrir &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "51e228c0db50",
   "date": "2026-12-11 20:26",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -338,6 +378,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOR1AyWFBOYlJ1NkNldTd0U3VJS2gwSmFRc0xhcjI4czVWNDM0ZUwtXzdGLW1iMDZzTlZPT3JrUlBRTEsydlBaMjBrRTU2a05rSmhfOTY2NXNTa1IzTVUzVXpEelNzbjFOYVV3dkZ6SFEybHRNMXpFTUpLSXY5U21HSXlZV2w5eF9IckhrdlJEaXVNeXVHX24yV0YtVHgxcy0tLWhhdkVhaGx3QTdnR0ZRQnRtZzl2WWxMM0MyM3k4TVdKNzVVOWNNLXFvNnRXMWwybTZnYURoQ3JraEkyUWVnRm04cnFuRFdUOEhUTndhTS1YSHRuM3U3V0l1c3V2bnF6MG9zd0dVd3FqN0JCRWZBOGNPWGl0V0ZYaDlIQzNhQWlVdVVpYWs2OA?oc=5",
   "pdf": "",
   "résumé": "Il menace de mort son ex-compagne, une avocate et les agents de sécurité du tribunal en Vendée : une expertise psychiatrique sollicitée &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "3a34b620c103",
+  "date": "2026-12-11 17:32",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Depuis six à neuf mois, le nombre de demandes explose » : les associations sociales réunies à La Châtaigneraie",
+  "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOT0w0aE1lZ2hUWnNZeDlWRUtuRXhBdEluMVByS1hLcmdJc3N0ZDNDQk1qcW5sWFBoVk9vc2ZkSXFDemhZcWhGaXllWnVBS2pBRUNvZFNkZFJPRGZ3ekMtenRLVFY1bnJaWjBWTWxtbWZ0WlRUVlQyT0g3d0ZUQ3Fkdm1Jek5QT1VuODhuS3VjR2ppam0wT1VtUlA1YTFJUFJkU3E4SnJRdHJKU01FUjY1ZjBKdEdPeGl0eWRiSHFCSHgxU2FOb2t6VTM1emdfTU0zempsLUYyeERoU2NPQlZaVjFPbEpzZ1hCVlh1cmdKdzNpLUYwVGFHQ1FLRnVLU0ZVdmVXN18zcjBPUDRDdTVzRk5yWDBKcjlfWXZIdUVMQm5CempSeGxrejRHVVdKRnJVR1dlMg?oc=5",
+  "pdf": "",
+  "résumé": "« Depuis six à neuf mois, le nombre de demandes explose » : les associations sociales réunies à La Châtaigneraie &nbsp;&nbsp; Ouest-France"
  },
  {
   "id": "d5f28a06db70",
@@ -2500,6 +2550,16 @@
   "résumé": "Alcooliques anonymes &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "33804975f090",
+  "date": "2026-12-11 00:49",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Sortir aujourd'hui sur Malicorne-sur-Sarthe",
+  "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHVzTmFBZnNsaG9Md19Fb0hkTXU2c0JDVDZZQUN3eFZfUFpnMjV6a1VOYlRaaE8tSTZJU0IzOElSX2JMdjUwMmxfc3ZqXy0yS052UE8tdEViRGRnWmFfRTB2R0hWTDEwT0NDbmJRZHpzZHo4SXhha3lVdEhNWmhkSFZVc1lXSnZpOVRpQjQwYjBnU3lYWVdZ?oc=5",
+  "pdf": "",
+  "résumé": "Sortir aujourd'hui sur Malicorne-sur-Sarthe &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "e0e7fb3542a4",
   "date": "2026-12-11 00:35",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -3256,6 +3316,16 @@
   "type": "presse",
   "titre": "La préfecture prend un arrêté pour renforcer la sécurité du marché de Noël de La Roche-sur-Yon pendant quatre jours",
   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdk4tSEh6bWNpYWY2S05lYWh5Z3hZYUxoSnRCNWdoODFzZVRHZ3FMelZwNmJNcExrdzMxWFdHcHpJYUp4elVVX0ZFOHk4azFVcjJWRWhVdWpLY0pHd19HLXIxdE9GZmtmNHhyQkZVdXZLOE9uNHJGUU4wTnQtbEJ5M2lPTm1YUGpUN2oyNFJNRlcza0JJVm1leFNZaEZJV3JQWEhobHlRcjBpYUxSQ0xiU2dUclUwX0pUWC1CRlR4X1AyZ0lqeldLUkItN2VFWGNmOUFmdUwyRGZycWI3ZWlialUwb21iLTZDeUtMRzhkTEdFcjMyazlFRWJjZ205WGtrRGxycDR5SV9mRW9oVnlRakhQY0Z3QQ?oc=5",
+  "pdf": "",
+  "résumé": "La préfecture prend un arrêté pour renforcer la sécurité du marché de Noël de La Roche-sur-Yon pendant quatre jours &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "ef56fc9a7d16",
+  "date": "2026-12-10 16:17",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La préfecture prend un arrêté pour renforcer la sécurité du marché de Noël de La Roche-sur-Yon pendant quatre jours",
+  "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVHNlLVBqOWRRczJQc3VmVVBjWXhDUDJvVW9LTHNMaVoxZnpLTUVJWkFoNjBpenItNERnTldtVHFESTRZVWc2VEU5d2xQV1N2NTlVZ1ZlVmtyWWRPT1RBNDFYZ0RKWkhtVVpaaTQzMkx0OEx5Z09qZzZzX19GemxZUmt0ZlBDTWRfUlRXaG9RZzQ2WVpLd1NvaGtxVE44NWJ2LXQ2eTFnVk1JQnZidGxnT1R1UlRka2VLS0xxeGthMTI5YTZsbHUwZ0g2R2RJalgtREw5RjRpNVJ1YmpzYkxRRjgyQjdaN3BUYWtUcGtrWWw2TkFGcVE4UU85bWpsVlJaMFN5X19RZExLN2lvS2NhYUVB?oc=5",
   "pdf": "",
   "résumé": "La préfecture prend un arrêté pour renforcer la sécurité du marché de Noël de La Roche-sur-Yon pendant quatre jours &nbsp;&nbsp; maville.com"
  },
