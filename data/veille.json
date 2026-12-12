@@ -1,5 +1,85 @@
 [
  {
+  "id": "6e77feb16a2a",
+  "date": "2026-12-12 19:23",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Exposition",
+  "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMUV4V1hYT2QxUS1DcFFaeFB3c2ZiODJ6clFwWDZ3Vy1sQVlUeHpldFVrLTZ4SEdYa1RkVzJIbjk4cVJ4VzU4RU45bzlHdmRjUG9TWkFiS0tGVXkxRVk1eEcyeTh1SHZUYmk1TUdHNlVMVWg4cWRBYm9PTEpTeTZtMllpeU9kcVdNSFlBMU82VjMzSVltX3V6bHNaZ19xV09yWXAtS3FR?oc=5",
+  "pdf": "",
+  "résumé": "Exposition &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "7650fa2aa223",
+  "date": "2026-12-12 19:23",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Noël solidaire",
+  "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc24xVDV3N1Q1UHRMTmZQRmRMbVAwMGNMMmMwaWNtQktHWEJ2ZHdEemlPRHN5SHJHN0d0TnZwbGdSZHJkc3hGcjdqTTJuZFpzNFhXVkFubTR2MUhnaThtTURWV00ybjJXcVpqaHNtNDlNR2NtbnZ4aFh4ZUk5cXJ4Ti13MTJBejVTQ19seWpvMHVReGwteGYyTWhrakt4Zw?oc=5",
+  "pdf": "",
+  "résumé": "Noël solidaire &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "94c22fe45bfa",
+  "date": "2026-12-12 19:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« On a fauté » : en panne d’efficacité face au FC Fleury 91, le Vendée FC La Roche a lourdement perdu et conclut 2026 sur une mauvaise note",
+  "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxORHRhRUpMQWMxeklMdC1RcFFGU0pVMHFSc0E5LUo5dGtCazBGd3h6WnpEUkNBQ1RiYWMzTEd1Q3ljd2FDV3J5YkMxM3EtWVp1cUt6bElfZ2E0dUhob1BqNHJOSnUyNnpicGlGbTVnWExHTE55NzRwQk12eGxlZnE4aDd5TkZzV1RnR3BSdlNYNG41Nkppa0pYcXh5YkY5bC1ydEJTa0lHVnpKaG9hUUQwc0xJRXpwRDBUa3NITjhRbXdWcWxFT25seGhqeEdLS1FwWHdsTV9jMXZNcGt1eEFjRFJCV1FiMTkyQnlaUjJOajZlZ1JUYWVpOG5uVDI1ZGFpSmtQdkNiOG0yU0piYmJ5bVI5cUlZd2FVNjh2Vm5qNFhWZ3lQb01tOTczNFBNam05M1dpYzVPaVNJVkhERzZwQUd0RjZRWHNXdGc?oc=5",
+  "pdf": "",
+  "résumé": "« On a fauté » : en panne d’efficacité face au FC Fleury 91, le Vendée FC La Roche a lourdement perdu et conclut 2026 sur une mauvaise note &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "f6606a4ef301",
+  "date": "2026-12-12 19:00",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Quiz. Testez votre culture générale en 20 questions",
+  "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHgwMVMyelhXeXNnamRaOFVUd01DU2NzQzFsc054U3JmdUVBUlJWelRoY2tBaHp6YWY1RmoyTXZkaXB1bm9FVjRTR0ZycUUwN0RWLThLWGRpc2pCU3RoQ0E1VW5iR1FkTXdYbHU2TEJLYzU2S3drb1lvUDE2V2x1VnVKaFFicGMybFh2QU03RzdVS1hXUVV1Y1JHcS15bWN5M1pTbHJqaHpYR3ViZkFodUVVYThMc014LUxQY3VB?oc=5",
+  "pdf": "",
+  "résumé": "Quiz. Testez votre culture générale en 20 questions &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "af08a7f28f22",
+  "date": "2026-12-12 18:51",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Boîte aux lettres du Père Noël",
+  "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUzlaeTU4Wi1NME54QVo5eTgxUzVqbXk5MURiZHBkeFRWR0YtV2w2ckVDdWNhckFnOGFOZ215cngxZi1YTUt4TzcwLW5VZHI4aXh3UTFRUy0teDlpUnNVQXBDMkU1Z19lT2xGY2ktbnNsRC15Z19ZdkptWHNweXpIZGQ0Z083STRPc3c5VG8ya05aYlJMS2FiMFVLcWtMa2o0YnJHQi0xNFg3cWFna2YzbkVmU09sZw?oc=5",
+  "pdf": "",
+  "résumé": "Boîte aux lettres du Père Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "1ceafd19fa5b",
+  "date": "2026-12-12 18:45",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Mobilisation de l’Assemblée des luttes 85 : « Les idées de l’extrême droite ne doivent pas se banaliser »",
+  "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdElsZzRVRXk1R0ExYmZWTzh0bjFXMlNxQk82YjQ0d19HdUZ2eGFZcU9XY3MwSmdHNHRoMGlOSU9RNWFQNzlYUGxNYVlDQWN3NE9Nb2l1ajZ6clUzTWdCTm54S0Nfd0lMYkVXLTl1UEgwdFVTaFJsWUc1VFpRbHRncjZYSXJyM3ozTHRWdUpmM2Roc3hGbEt2cDJyYmRRbzB4TUp1aGNobHZ4V0FfenJQUGlZdUlHRlkyXzNmQlphaVl6M3cwT0tKYWxnTDIxVTluc1plbExNeF84LUtOUk5MblBveHlublVycFlkM1ZBMlBqVFNGT0NXWUd3RDlGS1BoNnp5clVkUWhzdVIzV19lVDl0dWk?oc=5",
+  "pdf": "",
+  "résumé": "Mobilisation de l’Assemblée des luttes 85 : « Les idées de l’extrême droite ne doivent pas se banaliser » &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "1ceafd19fa5b",
+  "date": "2026-12-12 18:45",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Mobilisation de l’Assemblée des luttes 85 : « Les idées de l’extrême droite ne doivent pas se banaliser »",
+  "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdElsZzRVRXk1R0ExYmZWTzh0bjFXMlNxQk82YjQ0d19HdUZ2eGFZcU9XY3MwSmdHNHRoMGlOSU9RNWFQNzlYUGxNYVlDQWN3NE9Nb2l1ajZ6clUzTWdCTm54S0Nfd0lMYkVXLTl1UEgwdFVTaFJsWUc1VFpRbHRncjZYSXJyM3ozTHRWdUpmM2Roc3hGbEt2cDJyYmRRbzB4TUp1aGNobHZ4V0FfenJQUGlZdUlHRlkyXzNmQlphaVl6M3cwT0tKYWxnTDIxVTluc1plbExNeF84LUtOUk5MblBveHlublVycFlkM1ZBMlBqVFNGT0NXWUd3RDlGS1BoNnp5clVkUWhzdVIzV19lVDl0dWk?oc=5",
+  "pdf": "",
+  "résumé": "Mobilisation de l’Assemblée des luttes 85 : « Les idées de l’extrême droite ne doivent pas se banaliser » &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "a38f34484001",
+  "date": "2026-12-12 18:10",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Une voiture se retourne sur le toit sur la quatre voies en Vendée, son conducteur est transporté à l’hôpital",
+  "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYXdpVmhYLXZSSmI4YTg4Nkl2OUl1NktYVWJIMGwtWVNvSGNpb1E1NlNqSXYydU5YY1VvNzZ2bGRLcUNJMkhwVjY2QUlDcXV0SEJsMUVvX1dablJ5Zkp5WXV1MW0tMW1NT0taN1VOZm1sS1JiU3dUZGtVZWdMT2VYLVNTc2QyVWIwU3VDeDhRVnl0bzNwTWg5M0g3Tk45NS1vbHZORThGbTBuVUp3ZU1qU1lycGQ4cVU0ZV9LRFZTQ25kRHdSZjNkbzhNVVcyVGtvWElLNUJXM200MmtoVU1GU1E3cnhTVXEzZkxLbE1UQjRvNmtudXd0X0VfUVFlaGROc0JxWFoyRkVPU00?oc=5",
+  "pdf": "",
+  "résumé": "Une voiture se retourne sur le toit sur la quatre voies en Vendée, son conducteur est transporté à l’hôpital &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "dcce176a44ec",
   "date": "2026-12-12 17:21",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -38,6 +118,16 @@
   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNRi1aZHJoZl96UEZ0VDh1d2VYbkNrLWFOSEpzWlJmNHNhOXI5YXhVa2tSb3p5RDFIQWxlVVVzQkpZWHduRXB4MFFlWm9PX284UndSVlVmQXZ5c3JMa3E5Q3J2Y093T2owS1pnTU5WeFhBZW1Lams1Y2N3ZWp6eHE2cVpnSVpLX0FGYmRzdkVNRmJXcHRNVlhIVk4tMFd6Z2l2b2RneS1icU9iV1ZRU0NxaG5pdlNZc241cHdDQXk2Y0lZdHlZUXhnajdjZ0c1ZE0yRGxKWGwtZ3p0bFBzdnBqSzBYekU0bnljblZGeEFZb0luSUVlMU4zd0JLNU05aEhjc3RyQWJvWVMxN2VFSXpjVWdic0Zqc0ZSRks5TG5fRQ?oc=5",
   "pdf": "",
   "résumé": "Une voiture se retourne sur le toit sur la quatre voies en Vendée, son conducteur est transporté à l’hôpital &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "d4033b740fcd",
+  "date": "2026-12-12 17:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Soirée théâtrale \"Un pas de côté\" - Meulles",
+  "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS19EcXBBNjhDLWl2ZGdFeHY4SERYbVNKb3VkUnN5YmlNTER4am5kajNldHlVWGJNczVyZXZMTHVpTFhwcFRxVzA0NXpaT2plT2VERkN6ODBSa243VUgydllqQm1lVVdtTHZxZXN4a0ttR3JmUGRwNUlUWkRKNlkwcWhxYzR6R2Vzb1lJMWM0eFExSHk0Z0dtc1VmZnBhbE8ydWhkSXd2OHl0cWswUGhXWXFPZFRnN2R4SlRodWZXWHR3N0Q2cDZ5X0hzcDJSYjVGUUd0Z1BObmhDN05iZ3dr?oc=5",
+  "pdf": "",
+  "résumé": "Soirée théâtrale \"Un pas de côté\" - Meulles &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "9d5397437334",
@@ -108,6 +198,26 @@
   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX1kzTV82Q0F3V2Zhd0ZKOVJwdVV1dC16aUhBSldNeEFxRzlVVnpjcl80VUZMaWVkSlJtSnZGcW85MnRkNHBsY2R2VWN5Rk5GRWdHZ3ZBV1pIVnRUVjRhLUtPVUR2NE9lbko3bGd4U0ttXzFkUGp5blFpZkpXZ282UzZSTnd2alhULTd1R1ZRUHZ2ei1OeXFqOGtnZ2VGSVJoVWs3MEZOQ0pWRkJNTEVYRHNYWUJqdFozLWMzaTRMQmFPcTRSdXBGX0piV0Y2X1BZ?oc=5",
   "pdf": "",
   "résumé": "Soirée salsa &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "88a820b3997c",
+  "date": "2026-12-12 16:14",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Football : le Vendée FC La Roche lourdement battu par Fleury mais conserve sa place de leader",
+  "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDNYMV95TkYzbnFyanhTYjl0MlNxV1k3VXM5aFpxclZybWd5QVhyelpuaFJGMV9oTmVQb2FwMmJzSjBXSS16MGt4eXVEZ1VGY1JpMGlMV0NMdE9JUjNpMEdUaTlyaFEwc2d6M3R5Q1RaYmxKclNidDNCblNTdUR5Q2tRWFI4MzVOT0k1dlEycC1kc0hDZ2p6UkMwdjdiZTA3VmhDOHJQdzlkWjRrVmlOU3g2SFFMQzc2WE1tYU04NEt3cnJRUXc?oc=5",
+  "pdf": "",
+  "résumé": "Football : le Vendée FC La Roche lourdement battu par Fleury mais conserve sa place de leader &nbsp;&nbsp; Angers Info"
+ },
+ {
+  "id": "2cb06513cfca",
+  "date": "2026-12-12 16:08",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Incendie de maison dans un bourg du Morbihan : deux personnes relogées au camping",
+  "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQjk2WmE0VXJVTjQ3bE51cjItb0s0TFNqeHRDNE1TMmwzNmdJOXlXQ1EtUGQ4ZUwtU1p3M0paX01oTW9OeVp5QWIwUmQ1N295WDlyMXdiWWdTd0NuR0dkSEJlZEhWZGY5SjBlZmE1SUQ3cjdvdE1yYmlRZ0p5dHBRSjB4V05RblZnaXNWVHZCeUdGV2hUTWpweVlQN3NCQmloeGxfdmYwZENjSDB4N095enJWbmNaWVhxMnFMVV9OdXJzMmRaY3NlRG1DbnFIeVU?oc=5",
+  "pdf": "",
+  "résumé": "Incendie de maison dans un bourg du Morbihan : deux personnes relogées au camping &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "0d5aec87462d",
@@ -2018,6 +2128,16 @@
   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcUpvMzNZdkd1UDk2dmdzRHM4TGozUElLS2NkRmhHclkwM2d6dzVXZE9BYUItZElRekUxMGtoZlYwQmg1bndRRzVydW1DYUE1V3pEUjhlbXlWWDAzckdiZ3BfbUN5bVdQT2E0Ml84T0tlMzkwWHo2VjdRcVZGblAxUjNvZXc2TFRSaVlLLU1XTFEzOFY0UjFqS2RfZlo2RVl4T2RtZnFuRlhMelZIVVlISVk3MFJ5UWg4MTdQMkJtX1dxeXpYeWN3cGp3QUhzZzdBSUFLcU1ldjZELW0yTkZyNENoa0tUWFo5UEkwalJTcFlZVkRzSXEyLXQ4QV9EbnJaMkhYYUNOS1BLdi0yRWN0bjA1c1hWR2gxRk1WMzVPUQ?oc=5",
   "pdf": "",
   "résumé": "Lili Cros et Thierry Chazelle « Le cahier neuf » &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "8a1374a2816a",
+  "date": "2026-12-11 17:28",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "DNCG. La sanction de Lyon La Duchère confirmée en appel !",
+  "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXdQbGpqZ19nVFlYSDBYbW9NRGItYUpSdWlvUnVyc0tmbVpzUFRzTUtMZ3MwZEVQYWl6SnY4eVkxZlRMZjVwelFyOVZIcGx3MWw2a0piRk5XX29HYmoxWFpjZHc4NnlQY2dWOXliaDBqbFZOZWh4NHplY1ZWQThqVHY1ZnhoNFNTZktPMHlhNnNWXzY3dVE?oc=5",
+  "pdf": "",
+  "résumé": "DNCG. La sanction de Lyon La Duchère confirmée en appel ! &nbsp;&nbsp; Foot Amateur"
  },
  {
   "id": "600286b65f7d",
