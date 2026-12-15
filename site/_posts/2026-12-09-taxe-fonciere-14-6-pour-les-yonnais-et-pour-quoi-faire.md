@@ -12,11 +12,13 @@ rubriques:
 image: /assets/visuels/2026-12-09-taxe-fonciere-14-6-pour-les-yonnais-et-pour-quoi-faire.jpg
 video: /assets/videos/2026-12-09-taxe-fonciere-14-6-pour-les-yonnais-et-pour-quoi-faire.mp4
 ---
+*Mis à jour le 15 décembre : l’Agglomération a annoncé à son tour une hausse de 2,9 points de son taux de taxe foncière. Son budget retient une revalorisation des bases de 2,9 %, mais l’inflation de novembre publiée par l’Insee le 11 décembre (+3,1 %) devrait porter cette revalorisation à 3,1 %. La hausse serait alors légèrement supérieure à 14,6 % : environ 2 297 € pour un avis de 2 000 €.*
+
 **C’est la facture que la majorité municipale prépare aux propriétaires yonnais pour 2027. Présentée au conseil municipal du 8 décembre, la hausse de la taxe foncière s’accompagne de dépenses qui continuent de grimper, d’associations épargnées, d’un plan d’investissement de treize lignes et d’économies introuvables.**
 
 ## Près de 300 € de plus pour une maison moyenne
 
-La majorité propose de porter le taux communal de taxe foncière de 45,69 % à 48,59 %. La même hausse est prévue à l’Agglomération, dont le conseil communautaire se prononcera la semaine prochaine. Ajoutée à la revalorisation des bases, la note grimpe d’environ 14,6 % en un an. Pour un avis de 2 000 € en 2026, il faudra payer 2 292 € en 2027. Notre simulateur, en bas de l’article, permet à chacun de calculer sa propre hausse.
+La majorité propose de porter le taux communal de taxe foncière de 45,69 % à 48,59 %. La même hausse a été annoncée par l’Agglomération lors du conseil communautaire du 15 décembre : son taux passerait de 5,00 % à 7,90 %. Ajoutée à la revalorisation des bases, la note grimpe d’au moins 14,6 % en un an. Pour un avis de 2 000 € en 2026, il faudra payer 2 292 € en 2027. Notre simulateur, en bas de l’article, permet à chacun de calculer sa propre hausse.
 
 ## L’État a bon dos
 
