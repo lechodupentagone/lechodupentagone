@@ -1,5 +1,175 @@
 [
  {
+  "id": "66604560151b",
+  "date": "2026-12-15 14:55",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Hazy days",
+  "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWpNc19YdmlLZWpGWl9NamR3b0VpWEIzR081U2VMMHBNc1hnT2lPaWp6RWd6cE9PNVNVbVl3VFhjXzJOMVoyWXhWaU1Ba0szRUsxYkZWS1lNcm4zc0diMDZ1ZjRrVEx5ZzdtUUFfQlFlM1NJWFFmb3lCTGtIcmZBVjh5blZUMEFkckN2T054UVhPNTBJa2dicFJNTmRmcFZTaEMxSDVxQmVzV3FtN2JFaVNLMVEzUmpQUDVJWU8zN2duOGVLUmlWUXNLTGxnN1BpSjN3?oc=5",
+  "pdf": "",
+  "résumé": "Hazy days &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "3bac9af1db85",
+  "date": "2026-12-15 14:11",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Soirée jeux de société",
+  "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONlV0NDNJb0pOUzdXb2hmU2RVVlNyczFSVmYwREloTmJxRHVrY0Rld1lsWGwzRFdDY2g5OGg0WU53TUtwOUpsZmlnNTFnbUpQcl9xZzdQVXVER0djTjE3c1B4YV9RQUViMnotRzJGUk9tV3hheV9wX2JCWkVIRDZLVWotR3N3Q095ekpKYzltMVRFRExUREM1a2lFM0xJT3dkSUtqWlc1WkVNbVFDaDVEMjNQbVExdlhsVVUyNy1SYjRock8tSkJENmp2cWFFQzZfaGhabjZEZ2RJUVZTTFVLOXFLU0NoQXQ1MWQwNjRFdTEwSk5h?oc=5",
+  "pdf": "",
+  "résumé": "Soirée jeux de société &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "d6127b127dbf",
+  "date": "2026-12-15 14:07",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Orchestre Aurélien Liennel",
+  "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObnNPcEdvWHVibmdhTXV1Ukhmdk1GYUJUMTllU3kzeXU0LXlxdC1XVzg3NGlNRW0xbDVpR2dLczEyQzY4b3JNUDYwWkkxWGhxNG1yczlvS2l3elRKQWliMDY2RnJmb0YxelByR0xhcnU1YmpZZ0hFcDQtVE91N1hhZFowUnB2LWxvY1Z0UFpGM3BHMnlCSGxzMXp4RDZaaXc3QlNIZGFfYlV1NzZrTlVzdi1DMGViVndBNE55bHV5TnFtejBPOEVpRmJPdWZ0dWRLMWJFTGw1dkNtR1ZYZ2IwV3hpMjZjUQ?oc=5",
+  "pdf": "",
+  "résumé": "Orchestre Aurélien Liennel &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "b70065f28f60",
+  "date": "2026-12-15 14:05",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Randonnée balade",
+  "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcW82MmFib3RIMW1hX01maWtieEE1VHJ1T29RTlQtRlEyeTdxWkpLS3RiOHpsNzNmS1VrcmpUTWFud0otQmEwZ09uYlY3VU1oYmZKcjBsUlpCYjNlSGRSVnVVWXlzeHJvc0o5NUJEQ1FQV2Vfd0s2aVZmU2EzZ0pXSVZTSmdReDFUYkhDSVlmWkxrZWFXTThNdkVsRGRRaG81QTNSNlZ3VWdacm9jZ2ozOVRxQjRFVjE4Sy1ydjBjV2ExbG42b0JfRUo4VE42NUxQLUE2UElHSWhCWnhoeldYb3M0Mlphbk1CVkxyUHNlMFZ4QQ?oc=5",
+  "pdf": "",
+  "résumé": "Randonnée balade &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "3770e4402ffd",
+  "date": "2026-12-15 14:05",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Danses Bretonnes",
+  "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPckJtSEQ2UXVHc1FRWkpxZmhxS0ZsMXloT3k1UDJhV2l2R2FVS2UyUXliLTBHVklDY0U0ZFpGYjc4UXRhemNab0ZlUUJXU2pMSm5WQWYyeU54SDNLbXl6Rk42VnFfbE5ycFdQR3RBYkltd3BKejRfdGhPUHkzbWdlT29sSmRsTDBzYURCenZjTTVKUHJvVUw4VGlHRE5UQTBMc2YxUWw4MlNlMVQza2ZLOXlZWmJrZlUtdVB3TVRGSTZvWEZjYXB1T2k4NUNaY0MtY3lmRjV5ZVluempOYjRqMw?oc=5",
+  "pdf": "",
+  "résumé": "Danses Bretonnes &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "efd2d30901d9",
+  "date": "2026-12-15 14:05",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Déjeuner dansant et galette des Rois de l'association Soleil d'automne",
+  "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVjZ4c1NKVl9pZVdSWkEwQ0tGWDF1U2s1Njl2QURQNEhERTg0dDFJTnNDYXhUZFJvOE14TExfbXFVV0R2elhGM0tGVnROR3hFUWVGeEV0ZHZ0N3owZ3UzSE5Va25nS25Bd2lfaHhUdUg1WVFSdzU4RXR2ODIyTzFLMVZFdy1DWE1PMWx6RDFidHVjWU45SF9PNGUyWHAtTmRTMVVVNFBLOXM3d1RMSDJpU0NQSWswUDk0cXhaVXRhTm1ESmRRdEpFUUhXQTcxQUZhMmd1UGZLdXBad0tJWWdVTEQzUHVMVzZaMmg2aXV0RUJtOHQ2YVpkZUdzaGZnLVZHLXVzTDhiUVNyRk9UX0lmMW1Ecks4X3RPT0o4SkRVM3A0bVU?oc=5",
+  "pdf": "",
+  "résumé": "Déjeuner dansant et galette des Rois de l'association Soleil d'automne &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "3e936d997053",
+  "date": "2026-12-15 14:05",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "L'alimentation en Ille-et-Vilaine aux XIXe et XXe siècles",
+  "lien": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPY3NHWVZTWEJtd3k0UTctVmtlYXAtcVU3TDNfdTM0TmgwaWw4ai1CTEptQmV3eUJTSkFLMVZZcVdHd0ZGWTA0V3d2c2ZoMU52Yy11VmJrSXRqSk9YUTAwNUJPeDNLZzV1RFJpeHl1WFREc2NfRWFHaUt1NlU2OEJnYmh4RkZBS2pnRk4yUDVGUnFPY05CTnMwbmNfTTVUdnlyZUNTUDAzQjRxaG01M1paSWF5ZUE5M19NVzFLaTZoTEFBbVlUYk80MlBxYUtiSUIwVi1jcEpCQXpCWFhYTUl2bUxNX3hCaFRFMTRNMFljcDhDRTZtU3F6c2djM3lsUjQ1LWRFanRLUDFVSzZFT1E0R3kzNGQ2OHdNZUlKYTFYelFKREhwWnAyZmIya2h5OGxYSC1sMHBhUGJ0RXNlQVlZTlVGa2VhMHVrRXg4cHV6SkFONFV5b3Q0?oc=5",
+  "pdf": "",
+  "résumé": "L'alimentation en Ille-et-Vilaine aux XIXe et XXe siècles &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "5858fad375f5",
+  "date": "2026-12-15 14:05",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Spectacle d'improvisation caritatif",
+  "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTU8wV3FBLTMtY2t3MnZpcXlxWjZVT1lQcnRSbE9Sc016ajNWQU9YNjVIazNuWUpCS2tQekZGWmlEajBHUWNiMnRmVWtWa2p5dmhIcklmdXlCSk5DUjllQXgwcU0wTEhmWkl0QmV0LXNST0xuVW5Td2VBVENTNm5WaVhwN0RkNWZKWjBIQzQxcE5ESFpzRFQ3SFNYRWVCYjZHUUw3VVFSaGE3RWlnUGNuSmw2UjRLd0VodjZ1T21Ua0JTbmktZFhuSWlMbThpMVZJc19mME8zdHRuWHpQWWN1OXltU2pvUQ?oc=5",
+  "pdf": "",
+  "résumé": "Spectacle d'improvisation caritatif &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "b28b52ceae74",
+  "date": "2026-12-15 13:57",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Escape game",
+  "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeGFnVnl6bnljUS14UlJhYXREaGlrODFwckF1ZzlFY2xtVjNIYXZzMzd3cmFSMThVNlA1NTFCSmNCeFZYNDBXaTAwSDl3Tm94RnJ4UFBhenppblNsS3Eyd1ktNFJLdXZQbzlVMFZ3dEpzYkhKZWtfSEwtSmJYYWtiY0J5cWo3N0RYRVlBS0Vtb3JHcE1qbHVsQTQzanhtZzY5Vko4azJra1F6M0tZRGxyU2E4dmpJc2RnT0dqV29KbkI1MFpPLWtUMDVxVUZPSjk2UlJ4UFpuSUxxM3VvR2NobjN4TWg?oc=5",
+  "pdf": "",
+  "résumé": "Escape game &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "1c71729045a4",
+  "date": "2026-12-15 13:55",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Monsieur Moustache : spectacle d'humour et quiz",
+  "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVnkxTmVyRnpOQS1semtMOVlQdW5sYmtrNV95MVd5TS1QaU1ZTHNRTmNfWEVnRjNEYkJWaUdIUDhQTWpjcnlxNm9jT19lSjRLLUY2WHRwRnJCTGlXSk1VQnAzZ1hpNzJ4cDk1dEZTV2Y1bGFrdE9leVl3QjFKZmdpVE14RTY3NGhaRUNPbnJxWmx6MnlwWC11UXJuQ0pScjVuZ29GLTdaRGNxaEhfaFVIZHdodjhPX1pFVThxUzhDMlliTWFrMXhBanlmOXRiTHBvRWFrSGxuM2dOZl9fTkUtd1l1SHd6RDU3cENJR3dB?oc=5",
+  "pdf": "",
+  "résumé": "Monsieur Moustache : spectacle d'humour et quiz &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "c10009e1a120",
+  "date": "2026-12-15 13:32",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Culture : « La Folle Journée de Nantes en région » fait son retour à La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeHN3SFVJUU5yQ3lqdVFpVW12LUd4Q2t3NHhHNEtvR3BCVk0xNnhqaXp2T3h2RmNzWXFvMkliUnlpQ0dpbEtTVmNreFBCZ00xZk13RWxMWUJfWVdTSmV3blc1N1E1Z3Z6WU02Zll5TVlmM3Q0c0dHV1JyM1dkSXV3RXBERWozRkRpc1czQTFtR0syWjZpa21GNEFFRjl3c3pRdGRtMW1WalY?oc=5",
+  "pdf": "",
+  "résumé": "Culture : « La Folle Journée de Nantes en région » fait son retour à La Roche-sur-Yon &nbsp;&nbsp; TV Vendée"
+ },
+ {
+  "id": "bff73540ac13",
+  "date": "2026-12-15 13:29",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "DJ Bluff, DJ Set",
+  "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZmxOV241U0NXTkk2VVc0QmJZc1ZyLVFBd0tPR3ZhOHRVOWFvam9oTURPNnpVRzVsUHFfdXcxRWlSSE9WOUk1c0cxLWxjNWp1MjVNTmRkNzZjVGFLcDBKVWZKR1NjTFdMT1RXN0dSeDFGRDdpeGtEYWRMWXo2MzQ0U0ZtYXRYTC1uNTluWDB0Zm5vejZOVXZpb2w4dGc5c0NWaVQ1bW9XbktnV3JmZW81MlFzY0g0YXpyck13NVlSY3VLb3c2NHpvRVh4Mll2b2ZRamZMSC1ST1pzbTNwbkE?oc=5",
+  "pdf": "",
+  "résumé": "DJ Bluff, DJ Set &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "294e4d7d4aec",
+  "date": "2026-12-15 13:15",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Agenda du week-end RCRG",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV3lyY0dmMUZQWVdZV0FaZ0VDMl8zWFNycjhEOTJJSVVnOWZtVXZRXzB0QVlhc0VFWENvZktoZTJ0ckoxZTEzQmdXZ1JLWkNNempEdURTdERucGI2Y3kyOEsyYjJEZHJ6T2gzWHNqenhuQ1pCajFFQUVVeXpzWmk3OEhtaVhUTlNaVHlhNHF3LTRnWVgyU25BSFA0djNncHh5eGQ3Z2wxM2J4UUhuQ2Z4LVhZRk5TZTROUE5rT1ZmUFMzUjFYWjM1akdfLTBmRUFLZ1RfSFQ4bXR4Q1hzNWdHSFJXRklWVDZlaGxXN1NZQWdjallwbEhWUA?oc=5",
+  "pdf": "",
+  "résumé": "Agenda du week-end RCRG &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "0c03471f1dbe",
+  "date": "2026-12-15 13:11",
+  "source": "Actes administratifs LRSY",
+  "type": "actes",
+  "titre": "2026-Agglo-0404-renouvellement-ligne-treso-b55",
+  "lien": "https://actes.larochesuryon.fr/2026-agglo-0404-renouvellement-ligne-treso-b55/",
+  "pdf": "https://actes.larochesuryon.fr/wp-content/uploads/2026-12-15_01:13:29-pm_2026-Agglo-0404-renouvellement-ligne-treso-b55.pdf",
+  "résumé": "Données de l&#8217;acte: &#8211; Entité : Agglo &#8211; Date de Publication : 15/12/2026 &#8211; Expiration : 15/02/2027 &#8211; Date Visa de la Préfecture : 15/12/2026 2026-Agglo-0404-renouvellement-ligne-treso-b55.pdf - Fichier PDF : 15 décembre 2026 - 2026-Agglo-0404-renouvellement-ligne-treso-b55.pdf • 265 kB"
+ },
+ {
+  "id": "2e5681dc3256",
+  "date": "2026-12-15 13:11",
+  "source": "Actes administratifs LRSY",
+  "type": "actes",
+  "titre": "2026-Agglo-0405-renouvellement-ligne-de-treso-budget-ordures-menageres",
+  "lien": "https://actes.larochesuryon.fr/2026-agglo-0405-renouvellement-ligne-de-treso-budget-ordures-menageres/",
+  "pdf": "https://actes.larochesuryon.fr/wp-content/uploads/2026-12-15_01:13:30-pm_2026-Agglo-0405-renouvellement-ligne-de-treso-budget-ordures-menageres.pdf",
+  "résumé": "Données de l&#8217;acte: &#8211; Entité : Agglo &#8211; Date de Publication : 15/12/2026 &#8211; Expiration : 15/02/2027 &#8211; Date Visa de la Préfecture : 15/12/2026 2026-Agglo-0405-renouvellement-ligne-de-treso-budget-ordures-menageres.pdf - Fichier PDF : 15 décembre 2026 - 2026-Agglo-0405-renouvellement-ligne-de-treso-budget-ordures-menageres.pdf • 265 kB"
+ },
+ {
+  "id": "93203860bb72",
+  "date": "2026-12-15 13:02",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Coupe de France féminine. Le PSG en déplacement en Vendée, le FC Nantes à Saint-Malo… Le tirage au sort des 16es de finale",
+  "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNam5sSjR4ZDlQcWFYVVJpcU1USERrQ0hxYWtIVWhzbXdKY2htVG5fU2JNWlJDN3A0Wk4tUU1MU3lhbFNQRXJ0ZzJSTnBucFA0bmtIaWFUOEVuUnJhOHJmTVV3WkVHSmx1TE8wSmZadHM5b0VVWHkxd0hJdTZYWDd4ajRQM19xR0JxTjE1RlFyOUJZVjRzWnBxbDY4Y081U2VVd3ZUdGlGMEl5c3UwcGtnZUR2TGdkdTdsZmhkWVpINWR5ZW9Tb3l4cUF0ZTZlRXQzYjAwTTFRckVlQzh6U25NclhXMklMMWJ1SFRxV0s5Mlp2SDNuSDdhRXpNc09ySDBzTnlEZXY5THZ1d1ZjWUVpLWZJNmRXOVZyaTZxeG01Z2QwYndxdjdmTkVNUlY1M3huelZuOURnMXFLdjg?oc=5",
+  "pdf": "",
+  "résumé": "Coupe de France féminine. Le PSG en déplacement en Vendée, le FC Nantes à Saint-Malo… Le tirage au sort des 16es de finale &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "93203860bb72",
+  "date": "2026-12-15 13:02",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Coupe de France féminine. Le PSG en déplacement en Vendée, le FC Nantes à Saint-Malo… Le tirage au sort des 16es de finale",
+  "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNam5sSjR4ZDlQcWFYVVJpcU1USERrQ0hxYWtIVWhzbXdKY2htVG5fU2JNWlJDN3A0Wk4tUU1MU3lhbFNQRXJ0ZzJSTnBucFA0bmtIaWFUOEVuUnJhOHJmTVV3WkVHSmx1TE8wSmZadHM5b0VVWHkxd0hJdTZYWDd4ajRQM19xR0JxTjE1RlFyOUJZVjRzWnBxbDY4Y081U2VVd3ZUdGlGMEl5c3UwcGtnZUR2TGdkdTdsZmhkWVpINWR5ZW9Tb3l4cUF0ZTZlRXQzYjAwTTFRckVlQzh6U25NclhXMklMMWJ1SFRxV0s5Mlp2SDNuSDdhRXpNc09ySDBzTnlEZXY5THZ1d1ZjWUVpLWZJNmRXOVZyaTZxeG01Z2QwYndxdjdmTkVNUlY1M3huelZuOURnMXFLdjg?oc=5",
+  "pdf": "",
+  "résumé": "Coupe de France féminine. Le PSG en déplacement en Vendée, le FC Nantes à Saint-Malo… Le tirage au sort des 16es de finale &nbsp;&nbsp; Ouest-France"
+ },
+ {
   "id": "a5c55bd726b2",
   "date": "2026-12-15 12:13",
   "source": "actu.fr — Vendée",
@@ -8,6 +178,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdWhfaEowOS11dHZteHRTVHdUelREQjZ0WnNKUTJPbWNUQ01abnBsY2dEdWZrcHhpRFNHRmIzYzhsTzBSSDF1MzkyWFFjOERYWm5hNlBqcTl2V19icDBHdFR3dm1EYlFXMHVaQ1psQlJEaXFGcHRHYUtHSmdNeWM5M3BaNVllV1lLS21SOUtYZktHNURXZXUyZll5bGVkYkduSHZMUXNZUEpJX3ZmQTZwWTNNdU9OQnRuN2ZIb2lTSEpQbjMtcDlfTnFlQ0laRENxYm5NQkJaX0ZKTjNKRG12RTRvaEU?oc=5",
   "pdf": "",
   "résumé": "Vidéo polémique dans une église de Vendée : le rappeur BORO700 écope de prison avec sursis &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "e97df0cf5f57",
+  "date": "2026-12-15 12:12",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Changer l'eau des fleurs »",
+  "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjVOX21WSGR0MzREOGlSMkF6YVFkVVJnakhYbVhRZDdNamxSVEF6eFRFbkRVR254RHdQTERZUXN3U2xlY3gwUlJLRGRWZnVxS293U0JTcHZ1QWcwZ1ZwRHRDSDlUYi1LTUlvcU1Tbkh6M3g3WnF0eGpIT05XTWVLWWdldWN5M1k4dEpYeGxGellBWV81LTlKOEVNYndWUHBWREJBS000S2ZLRE1mNFRYRlBMQU9EVnVYejNJNkdleVJUd19aZnNldC00eGpPNUlL?oc=5",
+  "pdf": "",
+  "résumé": "« Changer l'eau des fleurs » &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "153649619655",
@@ -38,6 +218,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM3hnMDRaajJOdlgzNGpZLTYxbG9pOG5MNkQ5NkFkMUJoNDNsVzUyLXRfb2tOOThXYkpjRUF3MTRaZVEzWm9LYjhmODNHVEJVVVdGWktTWUxabHJQTk5wLWZkZWNpVXdrRXFCSDJKYzZMWkJoRHZTNEl0UUVhc0E3eUIwRW9vWU94eTdJR2p1REdiTkRvZnpfZ3RBN2h5OTBRNERKajNGY3ZLSk13dTg1T1FTTQ?oc=5",
   "pdf": "",
   "résumé": "Coupe de France féminine. De très belles affiches en seizièmes de finale &nbsp;&nbsp; Foot Amateur"
+ },
+ {
+  "id": "b219eb8d90d8",
+  "date": "2026-12-15 11:40",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Ciné rencontre : former pour sauver",
+  "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcHVIRjB3VWNLTE5jOEdXUW9HVWtEWDdlZGQzcmM2cy14UDVhTTZBRHJsU3hka1FMb1NLRFJ6OXdUelA0eTBnaU5IMlExd0FpZFVHVmp0djhvZzV0VVVjZ3ZPWVh4UFMzY3VOeW5WYWVWQXQ2QVViN0FHb2s4ZnAzMUp2VjZtWGF2d3p0WGVyenhrUHJBT01INzBZNXFfUWxDZHV3ZUdPU0lTcHdVT1JDMXFlcU9lMVg1YTR1TDFYblN2MFo2OW1RZHRVQkJHOS1JQVU4aHJxZGszOExJY2FVVGZEX0d3QU53Q1h5bTRpUnZIZEFZTjRPSmdGck9wZWtv?oc=5",
+  "pdf": "",
+  "résumé": "Ciné rencontre : former pour sauver &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "145de3d4afdd",
@@ -80,6 +270,16 @@
   "résumé": "La Roche-sur-Yon : A l'approche des fêtes, des milliers de postiers mobilisés pour les livraisons de colis &nbsp;&nbsp; TV Vendée"
  },
  {
+  "id": "6a542352b8b5",
+  "date": "2026-12-15 11:34",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Coup de cœur surprise de l'AFCAE",
+  "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOUw5aFB1VkVXUzI3RWY3XzRWY0IwUGdKUE1URWl5WTMzYTlNQTZIcmJ2OE5mYlpPSldILTFsNGlCQnh5VHpmVFVZUmhUZmhhWWRGMzA4SEpFRFFMSTI3Qk9mRzZ1OWVGaDBsZ3lGdVYtOEhmRXFjWk1jdkxURzNEVkF6RkhJUW9yS0xBaUREa0RDaVljbzdGQ3ZDOS1fclpJRnBIeTJaNy1ZZW5CbmR4SmNtZ3dsY19DV3ZIVUhZcXI5ck9yVzZPVS1LSlVXbGFqX0FYQzRNcTNUTU9rQ3J5cmd3ajlseEdrSm9JelJuYU1kQUI2REdic0NyQndNaDA?oc=5",
+  "pdf": "",
+  "résumé": "Coup de cœur surprise de l'AFCAE &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "e4e79ef370e5",
   "date": "2026-12-15 11:28",
   "source": "actu.fr — Vendée",
@@ -88,6 +288,76 @@
   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92YnpfU09tVmJEWGRxQms1V2NFZXhQWjNxdTdEaWpwVklQTG0tQThNaWF4eWsxU3ZWNVpzMjFfcnFnd25adWdBdi0yTTBzQnhKZXV5Uw?oc=5",
   "pdf": "",
   "résumé": "Actualités Pédocriminalité : Info en direct - Vidéos et images , page 2 &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "7f033f37739f",
+  "date": "2026-12-15 11:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot",
+  "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOTVFOVmxxaHhrdVd6WktoT1NvSU9pVER3TWdGZVJ2R0pUbWJsQWhFZk1vLUFUNFRUQjVhNGRhdW9Nd0pOdDVKS1ZVQ2loT21BQjB0UjJ4bTE5UUpXYkRNcWQwa2VlempqblhwdWRzSGhRcEF6N29GZFRZaVhzMHdLUUk5YUNDYWtBRm5PUlNBdnI5MzRTUjlITVljdTEwQUpJTEJxbWstaFk0d1hFdk1zMkoyWEpwTVcwRW0xbk1XRjJQVnRRQzQ4VnhWNF9PVlplOW5ob1hKUFF3N293WGVtbmNzZUdja3hReTVaVlVWZnRTNzB0aFUxdGpPcC1kRHdNdWxiZmdyM0VlTzF0VlpsNmhwR2E4cmFNa2F6Ry1OS0JZTEVjUDlsRg?oc=5",
+  "pdf": "",
+  "résumé": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "50285adebc36",
+  "date": "2026-12-15 11:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot",
+  "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQejJmN2dFOWp3bzdha2RPMzVtQlk0bldyU0tEekpqS19lUmswSlprR0hmRkZycXpUQnpiWHpoS0NXUElBSFdEckZ4T1p4eGhrNmFNUFZMVzFQYlhMaGh4UkNHN2FOS2QxUHlnaTZBeEloRWM3dmptaWQxaHlfZGJaU1pFX05MZ0VvSWFsSE14alBBVFNWT0JTQVNhc1AtSllld3pqV2R5VmQzajhOYVNIYmZPNkgtVTJtNzNmZWVMemJyZ2pEWFpEaG5BSFFmcEllblMwd3VRV1dIUWVoelM4eTAxanpqeGJjenVRNXdGOGt1MGltUFViOFVCM1BZdXNmOVdpcndBZF9zd0dPbkVXV09pTkhOOTJ1YkVCQm5pZm5ZVVF4NV8ySw?oc=5",
+  "pdf": "",
+  "résumé": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "87f1e6769727",
+  "date": "2026-12-15 11:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot",
+  "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQenRtY0ktWEFtZUhZRVdPSHBwLVc5LWViOTFUVjZxb1hJcjY3OWR4NDhISEJJanJJMHJOWGtEMFBUR2ZOUnV6NDJhaHdyOUZEWnRqeTg5UldxSlZlRjhFUC0wbGxyQklXNEZrVDY2Q0NKNXFTVUV0MUVOOWswZW9GSU5qQ3J2ajRKeHI2VEJmczN6XzFQSThQOXhhWmV6ZFhkTWp5Y3RsMXZNeUFSWW9UTGc0eXE3YlJtdW1PdmlkSnlFSjFKMXNpSURBclM3cXdWanRuVUlrQjNMX3NuS1FNakdlX0lhWUU1TlJHd1BxY0xfdHpkNF9NakRBZWZLblpUbjVYNGMwYnRTMFNINjRVQjNvNl9uMDlpc0ZtSmdCWldFdGxqcl9KWFFnaw?oc=5",
+  "pdf": "",
+  "résumé": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "bf4959a7fb36",
+  "date": "2026-12-15 11:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot",
+  "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQZENBUy01dHRuYVZDSnprRXVqcXkzbkZKckZILXVlQjJ3d0ZZYWtUbzNYbzZPdjJMM19GRmlhU25GY2FmYTltOVNDUkk3R1BJOTVEeGEyUDhDVjNBWGRrQWt1UnJjdG9jT2NuT3dlX2llSUJBUlpyeEsxQmtWSXd6SkZfY2M5RHVOUm5hZERaaU5wRFJXdDMwWTlhWHFiSy16ZnpqbDctS3NLZ1JVaGhWSkx0aDctRDBWcVMtd3EzVzRycS1IcE54YnExS0o0ZWtPREdLWVVjbjBMc0hxQ3Q4b0VUSVlsUEJDQXRlSVNyU2FfX0llWGhMVUMxVXJyWHIwZUhpMHZZRURfbEw5dC1xR05hTzhDWlJwVE9qSF8wcS1ibUlCT2ZzbFAycFE?oc=5",
+  "pdf": "",
+  "résumé": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "c7c39ec17bad",
+  "date": "2026-12-15 11:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot",
+  "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVTQydmNEYzV0WE9Za2pXdjFyeXQ0bTNUejRuTTVLb21FX3BiSmo4V2RPcERGeFNPd2doN3AzUHVjRFZWR2RxQTlTeUIwUTlHb28yY2lVb1ViYVhUSlpVVFhnblprOW1wVlM3OEs3YVVXdFJ3dkJtcHFyT2xYaURvUGFDcGFHaWE1SGNTSTdFem5tVC13ME5sUGVlc3NUd2NlYXEwSk9nb3dIcHB1Q2VwV1VyTFhONW42dGdyZndDaWpkTHhmNWgyWFhxNDJCYkZ5V3poNzNvbURSWWRDY2FFQ0Z2VkRaQ29Zamlwd2lZc2oxSGxWbTFvQU1OeHpvN1VmaVNoeTFYbDRrYU90ZEdnX0dGR3M5M0w5aG44djBmeDBEc2d0REthRw?oc=5",
+  "pdf": "",
+  "résumé": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "77ff2c07ae6c",
+  "date": "2026-12-15 11:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot",
+  "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObEIxdWR4SEJ4NFU3YXFRdnA2dVJsQm1RSDdNQWZHWFB3akV5ZUVsdWVQaTRFYjJDUmhLeTV0Ums0REQzaW9MSUE0SkZLRVJHdEhSY1JyckNBSk5NajZpNERfS21qRjdraVYxdXMwRDRMaTdhYU5NSENOX0lIcEhTMW42QlNwR216UHQwNlVvMU9PX0t6eW5aUUxnR05PeUVPWGdZQ2k4ZkZwUlg2NFg5MG1xRExJenZqQ2Q3X0UtMUNkUEFhc0RfejZ2aGk1TUFYbWdzMHVLQktYRVBTSEdQV3dBTHFXeGF3dGhwVnhSUFZkVlRHdzB0T3M2THFxOFJjdllpZmFKblRCeDJGZjcyb2hvWXlCOXFmbjFKc2VYczV5RmVBanZjV192Q0hUQQ?oc=5",
+  "pdf": "",
+  "résumé": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "1f8ca903247a",
+  "date": "2026-12-15 11:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot",
+  "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPU3ZqOHhUQ2wyd1h0ZG02RDlrMld3bkdIbHk5cW0xWVlIeFZTX3hTX1liZERSbUk1S0FET2trN2pZQzM0djRlSThGOGFRQUJudE50cHh6d1ViQTY3cGpIclIxTkY0TzlrVUZtN2tzbjA1OFI3Z3pFNlpEMm02UFptTUI2TGVTY0otV19lamFQWGZXdERWTUkwRjVyZzVUSTlmdFZGVUgzYnZ6cUc5a0FUcmtvNHZfamVpaEc3QzVCT2tlSXUyN1M2MEFpdzZnajhKeXhTd0wyaEVpYW5wZ3V3MHllR0taTm9RY2RoOTlFVEFCWHRDVG9fTkxRd0FJWC1WVTdMR3hZRldSZ3hPTVM1cnRQWE5OZVVjUUJoaU9PVVU3WEN3eUd2ZWxSZHJTc3M2eUE?oc=5",
+  "pdf": "",
+  "résumé": "INFO OUEST-FRANCE. La directrice générale des services de La Roche-sur-Yon rejoint la communauté de Perpignan présidée par le RN Louis Aliot &nbsp;&nbsp; maville.com"
  },
  {
   "id": "b384918db687",
@@ -128,6 +398,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcjc2V0hicWI3cVpqZnNqSTRidVIxZG1hUFh5MkNhQm12WW9IZzczZXM3MGV2NWRjSXdORzNhSnVtbU1XVzVGV0luLXYzM1lyUS10ZExvQ0RjbmpDTWN1RkdMdTV3bS1NTk9zc2ZZQXVjMTNTX0lJNllMd0NTNDUzS3hwcC1JaVg3ckRaTERxd2dvN1BFdEttSGR2TGQxRmJMdnhoTk9CaHB4UlV2TzlSdE1fdlIxUjdPSW9zOV90SUt2amc5dTRMczRnNUNWdEtzWnc5VEJRZE1vZUFZWVRHVnRBRWwyUjA?oc=5",
   "pdf": "",
   "résumé": "Un chœur d'hommes chante Noël dimanche à l'église &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "ce0d8add8b3c",
+  "date": "2026-12-15 11:13",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Noël en Hautbois",
+  "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdW5JTnVRbDhtRV8tbm1Ra0wzUlNlWW4xaGV2Uk1xMVc3RlFoZWpzYjVaaTdPMm9oTC1XaVZVay1BSENhVzB4M3ZBVzFOQWkwamc0VHRzQnAzcU1JMzlHY21QZ1Y3Ry05N2h3Smh5aGhNY0VUelJLYXhmNDVHTGNLWFNoNHk0Y2dNaFd1REhOZHFrWDVKemlocXdqWHZHVnowRDZNN19BSjZmNnh0RGlScFNubXpVRjF2cW1XWjRmN1dqMUNqZjBlZEl3bXBxaElldVFr?oc=5",
+  "pdf": "",
+  "résumé": "Noël en Hautbois &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "356adf757ff2",
@@ -728,6 +1008,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVYzTEtIUzZzOGhEMnFVX2hLbUw1eHBzRmtwcEg5UFFsRVhNbm43b2J4OXgzb0pkSG9NRVpGX2hHTzV2U0kzZkdOYTFLNXNKREhNTUJaUEZRWlRzLXFCQnBLaGRFVXItMmVtcUxNY1lLOC1tcTljdmlGandsTkdqQ3pzSXBRLU5Vb0Rnc2hld3BCRHpCTFVxY1J0NW5tWmFaMWFjWS1qeUdVZ0NJN3d3MlhXdHJfcEVweXBHaXhZSXNXNGNlX0d2dHJ3?oc=5",
   "pdf": "",
   "résumé": "Mouilleron-le-Captif. Le marché de Noël à la hauteur des attentes &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "317a85e74136",
+  "date": "2026-12-15 06:37",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "Venansault. Le conseil des jeunes lance son concours « Venansault s’illumine pour Noël »",
+  "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMmhwUnVXbHdkSlRFVnRiSFRqd093TjVYS2RXVU5oNkplcUVlTUZqUGhMYUlFSGdWelllRXFwNFN0LXVsVFd5SFhFblJhYlgya3dHaUVrRVN4Y3Uza1pEcXEyUkx5VGl3N2FDd3VtSHItX2lFdDNxSzlNVFEtazVyV3BsVTVVTHVnQnFRdjdhRmhnMmI1S0xnQmkyWmUtTnhkRE52aV9zOXd5VkE4QlRVME1xdlVLaFlIbElYVUI0aWtHNElfM1ZpSUFodkR6dFhJVXRfRkxpN1ZzeTd5cjcxRUdsRQ?oc=5",
+  "pdf": "",
+  "résumé": "Venansault. Le conseil des jeunes lance son concours « Venansault s’illumine pour Noël » &nbsp;&nbsp; maville.com"
  },
  {
   "id": "6bfdc77f96a9",
@@ -1430,6 +1720,16 @@
   "résumé": "Météo. La météo du mardi 15 décembre 2026 à Biarritz et ses environs &nbsp;&nbsp; Ouest-France"
  },
  {
+  "id": "6bdde8154ce5",
+  "date": "2026-12-15 04:15",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Clôture de liquidation | actu.fr",
+  "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUGl5OEdkMUYyMklXZU9RbDlxYmcyblJ3QkQxcEFja3hqXzVGeDJ6c05jbW1Ub3gyNnpMcmluVlZXWTA0NUFwWU1teGc0MENObXdWeS02ZU83ZldTRnZQU2xnYXNwNFNzcWpKQzFVVVZVSDI5ZlpnOU9QMDZERU5ZWkxJUG16Y094?oc=5",
+  "pdf": "",
+  "résumé": "Clôture de liquidation | actu.fr &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "3d671f4d08ac",
   "date": "2026-12-15 03:24",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -1538,6 +1838,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDczNG5qVG5YeXExd0NLZ1Z1QXo0bElmV1p2VzN6aElRVEFlMVA0a3hCS0xHSXF0WnJYZE9uVC1WVkYxeC1Oc3J5UnhUaHJkc29EMVB2VlVUaDJPcEt4QWptVUN6NmZKOEdQREhQV3Z2ZWJTeHVWNWM5SzBjalFYRzdMNE9RUVhPZ1FF?oc=5",
   "pdf": "",
   "résumé": "Offre d'emploi Collaborateur Comptable F/H - La Roche-sur-Yon (85) &nbsp;&nbsp; Ouest-France Emploi"
+ },
+ {
+  "id": "da27506828c5",
+  "date": "2026-12-15 03:03",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Transformation | actu.fr",
+  "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmt3ckU4THBSd2MzalZmQUtsUGhfb2t3VFEzTi16OW1vek5tNzdzcXhzWGQtV0RNRTFuUXEtb1ZpdE1DckNPT3NHNE5CMExTUms1Z1JsN0NQUHdCS203eHItSnFwTFhPTXE5UWVsX19yODRlcHB6Zm8yWkd0VElQc2Zxdw?oc=5",
+  "pdf": "",
+  "résumé": "Transformation | actu.fr &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "f4c32eed8bf4",
@@ -2098,6 +2408,16 @@
   "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQc3czZWV3Q1hwNzE3T2d2X1RaNDRXc2ZFSWlJM3U4YUJncnhQLU1kTmJ2UEdnaEJaYjhzRkhpdTg4Z0huZkI1X3ZIOExqODBWcVoxcFUwQUZPcXR0Wk1RLVpKdVRTdnNLc256R1M4WHFEUUZNSUs3V2ZkeEVUdlVhQ0lfTmhPeHpMWTJyY040QnNrU1FneURIWmwwcUx1MFNHU2lwZEZLdUJ6YVhPMlNsdDVWTmRiQnhWcTRNVHhVMEdTRWp1Nk13TjJycy1TSFlseVV1SWNLWC1Db3Y2LTM0YVFaX3dNbWpJckVEN0wwOWIzcExxandIRlpWN19IVkR0VFphX2ZPTk9TS29qakVyOTN6d0hoXy04RVltRlNOWkdkdjZLVFBuaWRORmUtQklocC1KemxmU0RiMWJqc3lPWGg4ZWRSM1E?oc=5",
   "pdf": "",
   "résumé": "Laure Bonnamour devient la plus jeune présidente du conseil régional de l’Ordre des experts-comptables de Normandie &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "7f87f8ac4915",
+  "date": "2026-12-14 15:48",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Offre d'emploi Expert-comptable manager F/H - La Roche-sur-Yon (85)",
+  "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnVOVzAtSHYtV1hTWDJROElfU295QzE1UUZqVnozWHFWZ0JBVWZIOTlXS0tIQ3hPaEJBWmNDUU96MnFwcWQxTTNuMkVleDBLOXlwbWJFckxMVzV3a2dzZkJIVkt0VnljdFd5QTZxNGJLS3pPR2lURkQwTVUtbmp1S2RhNXVXT0JMQjA2RA?oc=5",
+  "pdf": "",
+  "résumé": "Offre d'emploi Expert-comptable manager F/H - La Roche-sur-Yon (85) &nbsp;&nbsp; Ouest-France Emploi"
  },
  {
   "id": "2ef5d810c69e",
@@ -3708,6 +4028,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUFhNE8ybF81aUUzYWpCQzdrWi1SUzNCMmpVLVpQTGZycWEwMEJsNXdhRFNZN0VZWkt6bTdmLV9aM2lkbnJmZDRGY0NheE15SG5xQmhjM0pEcFh4b2JIZG1JaF95bF9RMXpiVlJkbng1WUY4MzFUeWJHUXBmSmdKbDIyWHY3bF9FZ1IyRWMxSHhXemJJYTVBTGRYal9pdmV6RTBULVk1TFhoOThmN003ZWdjcGZ1eXVn?oc=5",
   "pdf": "",
   "résumé": "Venansault. Pari réussi pour la troupe des Faut Rire ! &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "3c21edffab98",
+  "date": "2026-12-14 06:25",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "Venansault. Sept citoyennes se mobilisent pour l’environnement",
+  "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb05KZTFhUXVESGZpZjBTZFNTLWxEWVllcnRYYk93Mk0tRFFRUUV1dEJHMzZyamxlSE5iZ3p1R25reGRQSVMyd0U0MVduSWlFUzVZUUI3U1JNTzRNaE5yY2VMQmNQNkNCRWJQT3R4NE9tRGp3NjREdlRaeUF0T0dHTFhMSFl0R2xqRDJEYV81aTh4ME1ScWVEVmhWbWhpY05OeDRkQXBOdDFwdjFXbWRqT3ZYR3FNQWRscDV0RmFHS0xvX3dtZFE?oc=5",
+  "pdf": "",
+  "résumé": "Venansault. Sept citoyennes se mobilisent pour l’environnement &nbsp;&nbsp; maville.com"
  },
  {
   "id": "3a5ca5c4f04f",
