@@ -1,5 +1,125 @@
 [
  {
+  "id": "0c3f30e41160",
+  "date": "2026-12-16 16:48",
+  "source": "France 3 — Vendée",
+  "type": "presse",
+  "titre": "\"Désolé on a pas reçu l'affiche\", avec son affiche de Dune 3 faite maison, ce cinéma de Vendée fait le buzz",
+  "lien": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/la-roche-sur-yon/desole-on-a-pas-recu-l-affiche-avec-son-affiche-de-dune-3-faite-maison-ce-cinema-de-vendee-fait-le-buzz-3467408.html",
+  "pdf": "",
+  "résumé": "Au cinéma Grand Écran de Montaigu-Vendée, le hall d'entrée ne ressemble pas tout à fait aux autres depuis le mois d'octobre. N'ayant pas reçu le visuel officiel du prochain volet de la saga de science-fiction, l'équipe a misé sur le talent d'un employé pour dessiner sa version de l'affiche de Dune."
+ },
+ {
+  "id": "0ff66a04b5fa",
+  "date": "2026-12-16 16:32",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Vendée : les bus gratuits pour les 18-25 ans dès janvier 2027 dans l’agglomération de La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQekZJSGtGRFAxUkI4SmVGQVJXeUtFT1U3MWFqa1BJRGhQSmM0NGdkM2t2NG51UFhVX0gxZFRLSnlETm9yeWE3LVZlXzBoOC1JQzNwbW1oWnVId3Mza2dGVm1pcWltRjNSZWUyTlhJZzBTdmdrbHlVcFZtbXhUeExHbnNfNU83YWdZNGNXNmJjX3J6RFVaN1pHMUcxdXlDLVhYSGlSd2xCRTdqZkJrcmpWVnduTC1uTmxoR1hDSTVBSEtKc1YwRkZ6QnlQWlo5Z3lf0gHWAUFVX3lxTE9WNDc5U04yTTFoaTdfZDNmWWEzR09PN1ZMZ3o1c0RCNE9XZmoyVVZ5aUd2a0txTTVoYUt2THpJWDFkc25YOXVjSHQ2SDA3Ul9ENTdxU1VsY3lObUdoYWJ0SzcxdTNiNE1aSWJyMzRhTXJJY2loc0FLV0Y4blNiTUstZkR0amZyZUJzMS16QVpoNjNXVVR5RkNzUjRoWFdKNXZNelRfeVViNjJ0bnhhekRXYXVNWjc3XzJTVVh5UVRZLXdfX3gwNDJTT1Q4c2MzaFZLTERMcUE?oc=5",
+  "pdf": "",
+  "résumé": "Vendée : les bus gratuits pour les 18-25 ans dès janvier 2027 dans l’agglomération de La Roche-sur-Yon &nbsp;&nbsp; Angers Info"
+ },
+ {
+  "id": "e6715b7a5af5",
+  "date": "2026-12-16 16:31",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La question du jour. Hommage à Ginette Kolinka : le Rassemblement national doit-il s’abstenir conformément à la volonté de la famille ?",
+  "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPc3dUR3ltSkxkc294UXdiT29MYUdzcURKYnZldjZfcDcxcms2NXEtRlVFTkZZd3ZmY2U4MkNmM2RRSG56UlN6TW1jeDFOVldFMUxKSTNZdUdJQ0tCeDM4WE1BazM2Q3VVUjZvT2ZZZ3QyLVRPM0pMNnlVWVVRdEVObGs0bVl4YV8xWGVQbEw0WjU3SGIybTNLOTRIT3EtLUFLS3lwSE5yaGszdS1oNGx5anV0dGhiaXdUSFVpWGQ0bkxzMlR2NTBwM2JQRVlrTzRWNVNKTjlJUklSVGZHX2M4dG8zcEtYeXplcmdxWkxKTEpnSzREQ0ZZYWJvTDE3OFFEM0tkWjVoMmVVVjliWlFCbDVZOHlmQjlrajR2SDhsWEhMR2V1bnQ5SmRXV29aY01pTXVFdS1wSnVpUkpUOVlKWXlfdjFYUDNUWHhz?oc=5",
+  "pdf": "",
+  "résumé": "La question du jour. Hommage à Ginette Kolinka : le Rassemblement national doit-il s’abstenir conformément à la volonté de la famille ? &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "91872056ad14",
+  "date": "2026-12-16 16:30",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Grippe : la Vendée entre en phase épidémique, vigilance renforcée pour les fêtes",
+  "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWFnbUE1Z0VlYl8zV294eVNjZDlDVUpad3YzVjRuTjZWTXoyVXBDeFQxVEpIOU5YakthTVoyMy00SU1hV19QREp2VHBKQ1FFNkZhNWVvRHZrSk8zak5iRUxMY3BUVzFFbmdpbTJYQ0UyZ2RZQ3FwUUV0UWtPU0lmbmYzMWpzYU1qME02Z2ZZNmstN281dDVkN2YtRnFFSGpoMTVkLWNTaHNwSzJoN3JGQ2NLR1B0ZndVWTlkMTZwNVg?oc=5",
+  "pdf": "",
+  "résumé": "Grippe : la Vendée entre en phase épidémique, vigilance renforcée pour les fêtes &nbsp;&nbsp; Ma Ville Solidaire"
+ },
+ {
+  "id": "584802c0c3fd",
+  "date": "2026-12-16 16:30",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Malgré la tempête annoncée, le marché de Noël de ce week-end est maintenu et s'adapte à Talmont-Saint-Hilaire",
+  "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTExYX2lScDBmVFVKNmhURHRnWHFleHhWWTNyUnp1QUQ3X1g4a2RreUkwRkhBLUpWSTdQQjVyeUcxcktXSURkbW9vbnZKQUxGNW5BaVhXaWlSdGp1ZktQMnkzZlVjVlI5M1REcUNSNWhzUXptS3lwNUlMcmpLX1g2OFVmU1NHd2gzNHl1cEZwQUdVM2FoWS1HV1BQaEtiS2dfVHBUOExVQjB4TXc3NW1FQTEybkFGUDN2WmxYODJ2WGg1bkxJSUxjU3lldTMtenVha2dFUVFMLUMtSjhzcGl2Q0hGdEx2TTAzR1k0bmlaZWNaQzVGZ01UTXpYaWVrWUlXTW1LdjdlYm4wSEZnVDVB?oc=5",
+  "pdf": "",
+  "résumé": "Malgré la tempête annoncée, le marché de Noël de ce week-end est maintenu et s'adapte à Talmont-Saint-Hilaire &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "fc2d81a70a52",
+  "date": "2026-12-16 16:26",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Vidéoprotection en Vendée, « nous ne sommes pas opposés au principe de mutualisation »",
+  "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaHJPdmM4VE9JTVFrZjVxQ0l6el83eXRjN3dkMVppUjV4a0VwdDFHT2lTT0dFU2Yzdk1nLWtpajl1NWVwTk4tYzZmVC1RTXF6Ty1MZ2lYZTRLQzdrQV9WTTE3VUJ6dDBqQ0pZbmFrc0xYekFQeXMwTDBaQktzUEpYTXVTT2tWY0QxMHVxZVhNUlMwYjBVU0VlckFqRFZHVndqUDB1OVozbG5zODB1UW9oSFN4WUNpc3VsSk1hWTdZVTRlZkhkUDNyelY4LWVPdkZ3cHNqdGpZTmd1TjNlWU5mQjU0eE5Idw?oc=5",
+  "pdf": "",
+  "résumé": "Vidéoprotection en Vendée, « nous ne sommes pas opposés au principe de mutualisation » &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "fc2d81a70a52",
+  "date": "2026-12-16 16:26",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Vidéoprotection en Vendée, « nous ne sommes pas opposés au principe de mutualisation »",
+  "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaHJPdmM4VE9JTVFrZjVxQ0l6el83eXRjN3dkMVppUjV4a0VwdDFHT2lTT0dFU2Yzdk1nLWtpajl1NWVwTk4tYzZmVC1RTXF6Ty1MZ2lYZTRLQzdrQV9WTTE3VUJ6dDBqQ0pZbmFrc0xYekFQeXMwTDBaQktzUEpYTXVTT2tWY0QxMHVxZVhNUlMwYjBVU0VlckFqRFZHVndqUDB1OVozbG5zODB1UW9oSFN4WUNpc3VsSk1hWTdZVTRlZkhkUDNyelY4LWVPdkZ3cHNqdGpZTmd1TjNlWU5mQjU0eE5Idw?oc=5",
+  "pdf": "",
+  "résumé": "Vidéoprotection en Vendée, « nous ne sommes pas opposés au principe de mutualisation » &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "6ff83d5980ca",
+  "date": "2026-12-16 16:26",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "Vidéoprotection en Vendée, « nous ne sommes pas opposés au principe de mutualisation »",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/videoprotection-en-vendee-nous-ne-sommes-pas-opposes-au-principe-de-mutualisation_65185597.html",
+  "pdf": "",
+  "résumé": "Alain Lebœuf, président du Département, sonde les élus municipaux en vue de doter les communes de Vendée de caméras de surveillance. Qu’en pense Romain Bossis, maire de La Roche ?"
+ },
+ {
+  "id": "6becea288331",
+  "date": "2026-12-16 16:05",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "\"Pour protéger les visiteurs, les exposants et les bénévoles\", ce marché de Noël annonce son annulation en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSmtJMk9kZkowRFF5c19FT3hmaWlGUm1fRWZRSmd0ZjJmNFpSYkZZQlNyWUVqTXBza0NWY2JZNzBleHloOHhDMy1EZ3Vsdmp3MS1BOEZid3VsVHhLbzZOb1pkRl9wY2tkaHBfUzdIZzg2NXMtemhnY3dmRnRjMHViaVdCN0VsZjlway1pVHpsZ1JidS1Fb1F0LTcxWEdZenFmdFJIeENLRUtQNWVOS2ZtYk1lS3dVVFhCTUZtWVNEZUN1RjZBWk1haHhfbTlPTmQ1MGlVUExBYkVsbkp0TFVaRC1rVWJyb2RQa05PMXVOcU95REllaEoxRUhhN0hGVzV1XzFkZjRB?oc=5",
+  "pdf": "",
+  "résumé": "\"Pour protéger les visiteurs, les exposants et les bénévoles\", ce marché de Noël annonce son annulation en Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "907c00925115",
+  "date": "2026-12-16 16:04",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La Roche-sur-Yon : des logements neufs dès 122.000 € à 150 m de la place Napoléon",
+  "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPajJjaXRJRmJKanRZNEh3QzRlVWJ6UnU5SGp2VXl4d1lfZ0hOMFVFMFQ5N0NaRklCaXl2dXVHMUhrNkM2VUdqSk5wY1FlY1EwVHZmcnp5NHpYOTM5MWJRVGEtOUZHZXZIOHBJUUI0Zjl4OTQ5LW5kMGd0czN4WEtqS1ZfNHdYMGdjenBNbFhpRmM2X25yekdibjFORWhYTi1lbGNWY2JTMlBQZ0V3X0dtMHBzUQ?oc=5",
+  "pdf": "",
+  "résumé": "La Roche-sur-Yon : des logements neufs dès 122.000 € à 150 m de la place Napoléon &nbsp;&nbsp; PAP"
+ },
+ {
+  "id": "42a4936091ac",
+  "date": "2026-12-16 15:50",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Un marché de Noël pour tisser du lien, à l’église Sainte-Thérèse à La Roche-sur-Yon, avec les créations de Diaconie",
+  "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOT3dXSzNGeGVoZ2FBN2JpcGQ1VXhBR1d6YmZNQi1fMFdRWHQ1WGhWd2RwcHY0cllWajN4Q3pOMG9UT21uc01sWVRtdG5Hb0hyOWIxZVpxcUZNM2gtSkNSRE1xZHlIaWd4b2lCb19Ka1I1MGJhaUlLWnlsNmtkaUpOWFRmcnREUnVOZ3piSDRNZXBwSDNGQmN2aEo5QTA1V3NsVU5LbF83NXg2SlMza0lLNzhnZFhodHlBdUxZalN4WWEtRW9kRG12WHlOak1Oc012cFZrUzVUMzV6aXRKWUlWcGVLRnV3NHpkVHJoTDBvQm8zd2s5aTJhLUR4SUdQSXhFZHJheGh2Mk1VSC1oTXQ4?oc=5",
+  "pdf": "",
+  "résumé": "Un marché de Noël pour tisser du lien, à l’église Sainte-Thérèse à La Roche-sur-Yon, avec les créations de Diaconie &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "a919d5aa5cb0",
+  "date": "2026-12-16 15:48",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Quotas de pêche : \"pas mal de bonnes nouvelles, mais un dossier sole qui vient tout plomber pour les ports de Vendée\"",
+  "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUVk2YjBBc0labDZwOFM5ZW93azkzX2FhTHdpakdlNVpXTlppSm5IelpSTFRiUjEtdmpvQzdWdXBmaW5oVEVEZHVlVlpzUTZmeS1Yc3padzBpV2Y3WnV4cmVhVHRrRTNxQ1NRMVZONDEwWC02NHBtYWpvN3BEaXpVUmRfc3FvTTNFLVdXQlBRTGJZMUpuOFlwLW9WckQwaVlIZGxuRHFyNFN2aTNmV29jVDAxeXNVWkY0WHYzaEVoYklsQ2IyVUJiYVB5NXkyU0QtUXVyTWkxeTluMmZkeHotaklJVkE?oc=5",
+  "pdf": "",
+  "résumé": "Quotas de pêche : \"pas mal de bonnes nouvelles, mais un dossier sole qui vient tout plomber pour les ports de Vendée\" &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "4b37263873d0",
   "date": "2026-12-16 15:09",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -100,6 +220,26 @@
   "résumé": "La galette des Rois &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "1c134bc7b6d2",
+  "date": "2026-12-16 14:23",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Yoga au musée",
+  "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPR0JGNmJxbXd3WlNUT0ZNTk4zWVZlVGJBeHB2aWNSVWdJTjJsQkxCbXFabk5Ceno1N1BfdHN5SVQzbWg4LVdyUHhRZ0hjMUN0eEdEZGluV2tVUEJQRjBOYWRaOE1tV2N1NXRUdkUzcXJNNm52QzdkQkk3dENKNW56RzJueDZhZzJqT1BaU3VCVG9MRXBmNHFWOTZBTXI2bENfYlNaNFAyMWR4MFE0d2cydmV5bGlnb0N6UzJJNXZJemZSaWxRdnJ3VTFpQndjTW5qcWIwbmkxOUxFa1BMbmFDNnNWRnRQcVhGbFJGYkc2MTkxeElvX1JXV3NMQVRCMHc?oc=5",
+  "pdf": "",
+  "résumé": "Yoga au musée &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "204f672e6bb6",
+  "date": "2026-12-16 14:23",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Défi construction avec les Connetix Tiles",
+  "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQTnlheDRCZUVRZ0RhTm12aURLQzV4bTFuc0hUUlU3Q1hZNlp3cVNoWGtDdFE0RFdiZW9pUk9nRjdvaVpBYTdMeXg1MEZJZFVuVGVDcTIxb0tWRDMxU0xoVVRwZWJsUXB5dmpoeE0yQnRXVXJMNTN5Tkl4a1phRms3MHowaGU4NnNBLVd0LTFES0Q2WWJaUTRsTGk1cmhEYWk2c19BQ0tBZnJ2bl9CTTZwSk5jQXpwUHB6QjUyVFpvOXlZMWwwc0g1MEJKVXNCazREQTJxanpzRTBVUWo0cWNtUEowS2JWYUE3eXlHTDlmVzNKV2swRnRHLW52VzVZUlRUTmNjTTR4NFNhUkdCck85NlBfM1B1SnNlcjJSeVRZZHE3WHI3UTdzS09xMFMxdjd2WmdrM1pjbmRXR0JlOFE?oc=5",
+  "pdf": "",
+  "résumé": "Défi construction avec les Connetix Tiles &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "04e91e851b61",
   "date": "2026-12-16 14:21",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -138,6 +278,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbWJzZjVJWmV2Mk9lMTl6X04zUWdkZkloUWhyM2dnbDgzWWtLNUhySS04Z1ItS2cwaDNiWE9IeVI3QVJjMkVjVTJ6N3l3ZVRRZXVsZXRIUUliUHA0Wkx2dVktMU1tNDRPYkQwQngyVE1jcF9HZV95SERrUU5RZzNEb2dDalA0aTFnNlZlbDRuMGdUNWtRd2JOMXlJc2dBajBMRHdMTkZqUEpBN1FuM3RWWGg5LUQ0M1hXd2V1NFYxeEVyTjB4b2pVV0I4alZLRlVJY3lvdG1HTzBnbTNveVZvZ1dlLXAzTE9QbTJjajJzNmRIdGc1d2JweWhMR1FCQQ?oc=5",
   "pdf": "",
   "résumé": "Concours de belote des Amis Jardais &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "c86ffb7605db",
+  "date": "2026-12-16 14:21",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Nuits de la lecture : Dictée",
+  "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPYWQ4WFdvN1UzYUM0c0lNbDZMN2c1eFlvZzN5UFdlQ1kzVTcwb2MzMm9Cb2FuVUg0YlZ2YzR4YWV2S1JJSi1uNktOTjNBa2l5VHRCWmtIU19qTmZfRG01WDFrZlB3eWVVYkNUZzVwcXh4RDJjQmpkRkNxdlRVb3FVc0w4NjlQSTJQWlVDLThUVnVNRlVfUnlvbnh2em5aa3R4S2FrTDA2MFJVLXdpT1V1VFhKUzJWLVVfbW05QXVCTFNrN2xwcVlnRldyQzk5Xy1abC1zeWQ3ZmZuemx3LU1nbkk1VXVTZHhWNHdVLTdCTXExN0YtRmJFejZKd25sNklhQVNYLUVxaw?oc=5",
+  "pdf": "",
+  "résumé": "Nuits de la lecture : Dictée &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "c61b80ffc6de",
@@ -2758,6 +2908,16 @@
   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeFgxN2c5Q0RnTXpZamxqaTlfUDlXSTgwcnJBajlxa2tnN2hTTW9CRlpKVU1ZenhUY2ZVeGRvaTg2OWdwdFBCVUx2OEd5NDRaSm5ucWdnbHVWaWRyV3piZ0VNa2l1WG90aXhQMkg2RGkwak1YcnV4UVBWekgycHRicThkdW0?oc=5",
   "pdf": "",
   "résumé": "Emploi Aeronautique La Roche-sur-Yon : 3 offres &nbsp;&nbsp; Ouest-France Emploi"
+ },
+ {
+  "id": "e5b04df3d1a5",
+  "date": "2026-12-15 06:23",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Ce réseau Internet s'éteint ce mardi : quelque 1,7 million d'appareils ne pourront plus fonctionner dès aujourd'hui",
+  "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNS1CLWEwU00xZ2d1QU9aNXBFaDZCRnN6ZWJsVlhjOTlQamxjclNhV3BCQWFWZjY5dEY1V2EwTDFPQU55cVZMWWJJc09Mbml0TmlwVWFwWVdYMTl6anJLVkx6cE84aHRqUFpOYXVqaHR0ZUJvQnhCOFQ0Sm80cGhwS1RkNWxqWWUtVFBHOERmOGtnX1YzbkNCanNHT0pkQjlYQTlISlZjYUpSMmV3ZkVidjFVNFBya2ZRejFqcjhUMWdsSnZMNmNXSW5jbEczR0RIQ2YyX2ZXRFVlZ243NGRQdzIwdnpzVG51U2NPbFNFVlh2QUlOOHpJ?oc=5",
+  "pdf": "",
+  "résumé": "Ce réseau Internet s'éteint ce mardi : quelque 1,7 million d'appareils ne pourront plus fonctionner dès aujourd'hui &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "b114d87419a4",
