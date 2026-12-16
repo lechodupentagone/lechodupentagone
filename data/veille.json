@@ -1,5 +1,45 @@
 [
  {
+  "id": "9c8662b345aa",
+  "date": "2026-12-16 07:40",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Le réseau de bus Impulsyon gratuit dès le 1er janvier pour les 18-25 ans",
+  "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT1lzWm1FUXZSV3pHT04xN3FTN19DQUVFZWNlbDRRQ21ya1hlUF9uWTVqYmoyYU9EOW9xcjlvYzNLRWZJc0JnTnFGOFU1ZXlib2Zkai0xb1c0X1liMDgtWVhKUFFVbVA2c3VGNUpUM3R4VE9lTkJVV20zMmxlazJWeWJRWGI3cm82WjhFMjNiSmlwUVI1WmR6RUZ3TUZFZVh6Ym4xUzRWeUtQd0IxNFZINWdhaHo4X1N4a0dfeFk5Y3ZZUnRvajR1ejl3elZqRDRZRmVIdUVQYldKZw?oc=5",
+  "pdf": "",
+  "résumé": "Le réseau de bus Impulsyon gratuit dès le 1er janvier pour les 18-25 ans &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "8176a8fdae89",
+  "date": "2026-12-16 07:40",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "Le réseau de bus Impulsyon gratuit dès le 1er janvier pour les 18-25 ans",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/le-reseau-de-bus-impulsyon-gratuit-des-le-1er-janvier-pour-les-18-25-ans_65185479.html",
+  "pdf": "",
+  "résumé": "La Roche-sur-Yon Agglomération a annoncé la gratuité des bus Impulsyon pour les 18, moins de 26 ans, à compter du 1er janvier 2027."
+ },
+ {
+  "id": "19a8900f073a",
+  "date": "2026-12-16 07:26",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "Aizenay relance son soutien au label Préférence commerce",
+  "lien": "https://actu.fr/pays-de-la-loire/aizenay_85003/aizenay-relance-son-soutien-au-label-preference-commerce_65185432.html",
+  "pdf": "",
+  "résumé": "La Ville d'Aizenay finance la moitié des frais d'inscription au label Préférence commerce. Cinq enseignes agésinates en ont bénéficié en 2025-2026."
+ },
+ {
+  "id": "faf9150dd0b6",
+  "date": "2026-12-16 07:14",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Une grande première à Challans : la cérémonie des vœux s'ouvre à tous les habitants",
+  "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSXd1ZXFjUUZzUWpwaTVMcHFjNkVsZURHblpNTlJGZl9nZHFqbFUwV0NRNkFDVTFCLTZXSVhIUWY1eV9yNWNjNk8yZW1pcGNuSEg2V0hiUTNSalVyWmhoQVd2SGU1cnQ5M25xQmxTRlR4RnUzYWJkUVFEYVVHM3l3ZlZ6a1RKZjMzSml1bWMtM0h1anJ5c3VVNDZmdjR3aFIyenRraGhPeUNQeWlkRmpZeDRZYUdtNjBIbEFnTkZxaHNiaEpfb3E0ZHJFSG5RYlVVc25OM3hnNldsTUk?oc=5",
+  "pdf": "",
+  "résumé": "Une grande première à Challans : la cérémonie des vœux s'ouvre à tous les habitants &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "723f1fce7d2e",
   "date": "2026-12-16 07:00",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -18,6 +58,16 @@
   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbU53Mi1yaXZOQnhQaGsxTlE3SU9FZTgzWm5vZkVtUVNPSEZ2TkVlVUxtTUpLeFg3YUY2TUp6OEtqV2dIQkdMTkJSNnJUQnoxbWJuci1NUUJEUGZ6YzFFYnlLQnFRWHFtdERVeVVNNlRNSXZMRm5mUUE3ZlVTZG8tWVBMWWxHV2E1Y1pRaTJHZXRaMDZpcDl2NV94UnhkSHJROXJGSVRpTHVTYlp6OU0yT0R6LTdHQ2xCT1puVUZaSTlLc2daNkRGRkRuVmJhanN5cnJPOU9OVURNOEJHLVdQSXJZTDNDZTZSTVBxaVhXbzRRVTlDSzFZUjd1a1EtTGk4?oc=5",
   "pdf": "",
   "résumé": "\"Ma vie a basculé, je n'ai presque plus rien\" : contrôlée positive en Vendée, elle raconte l'impact du cannabis &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "be9a60deddeb",
+  "date": "2026-12-16 06:46",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "États-Unis : un bébé de quatre mois meurt après avoir été attaqué par un raton-laveur de compagnie",
+  "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa29xRWxJTUdxdVd4UUw2cGFrcnFqZ28tMlN6T0VqajR3cjktU3pJR3JOV1g5VlpsaFJiSGpnTDQ4YjdWd0JSMnFaMHpCX1Zqa1FwUVk4YmpCSHRkUTI5MkQ1Y3ZRQU9TV1IteW05cXlqdTN5c0JIT1NVLUFTYWZKVzFzQkIycWhKaUFOc2J6RGpjRFFydlVIS3NFbFhOV3ZhNTd1WnRKVjkxMXZXS2NBM3lmaGF5bjNZRl9lVUF1WUExbGs3WTN2VFJBTjc?oc=5",
+  "pdf": "",
+  "résumé": "États-Unis : un bébé de quatre mois meurt après avoir été attaqué par un raton-laveur de compagnie &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "d236918c5872",
@@ -58,6 +108,16 @@
   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFNfV2dNWVVqaEw4VXBZYjBMMTl5Qk9sdFNuMDE2TUNsNFJvOEZ1c21saVVmZzZDNmhKQnJlOWF0SzBsbzJpck1LV2hSVTVOS0daRVpETjVxZnVGcG1FUFQtbWZOUzd3NGxHVGd2UGQ0Q3BNQ1N4Q0U2cTNTd3JKR2hObnVCckMydFVrQTZVSjZiSG5PWWpUYk5GaFJtOTJZNEptNS1IemRsSk10eHc?oc=5",
   "pdf": "",
   "résumé": "Les Saisons Hanabi hiver 2027 &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "f333553a6041",
+  "date": "2026-12-16 06:25",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "Mouilleron-le-Captif. Conseil municipal : tarifs 2027 pour l’accueil jeunesse",
+  "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX0ZvTUhael9BbHBKeWl2bVVvdVV6MDFvdjl2MmF4NmFZTVJ5RVBRVHhmbVJxdDQtMkxlczRwNV82TnVfNm8xR1VaRVpZdVNSR1JEN25Jek5EYjVxbnBRMlZpaG1ORVJhNEUzVHlWVmN5bl9SX0daUE1PM244eElPcmVHeF9xWkhaNXdncENIOU5UMkRNQllacFJUZXlNX0hmZUhzS2JncTBETkxZSzRGMmJ0c3FkNlFGM293RndhSWdoS0dxSnAwNzAxSmtMd3BCbzV1RDVqVktaa0E?oc=5",
+  "pdf": "",
+  "résumé": "Mouilleron-le-Captif. Conseil municipal : tarifs 2027 pour l’accueil jeunesse &nbsp;&nbsp; maville.com"
  },
  {
   "id": "08db623d9628",
@@ -460,6 +520,16 @@
   "résumé": "Messe le 3e samedi de chaque mois. Quatrième du Temps de l'avent. &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "5928d6cc9852",
+  "date": "2026-12-16 02:09",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Confédération nationale du logement",
+  "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOMjdfUURab1piMnJ4X1RkQktTZkJzQnJTeEZQZHVpemw1NnktaW4tSVdxNUVlS1o5SnZOVDRmeW9heU53U1dUdE96eFVpTDhnRTdZVFpKbXpmcUpydm9JRzd5MDEteVVGQXNSdmpfWllEeE11RFNtbERtX3c3TjJrdGFZUGdHZGgyam52TW5weE83N1JBTHNoNGxLUmplV0RFNjg5Z3NHeDdjVVQyNVZEWDBlSl95Q1J0U0c2RXplZlJFa24zTnRoR2xweXpSSHZadGhFN1FLV0JWRVBCZlpfMVRoRVo3N25NSGRQWFFOTGxVbFM2bWxyYm5XN2gtT0d1QkNtR0h6WUhka0lIdEpkaQ?oc=5",
+  "pdf": "",
+  "résumé": "Confédération nationale du logement &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "0efcc60b2b99",
   "date": "2026-12-16 02:08",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -598,6 +668,16 @@
   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEhJR2J0ckFnZmdUR0QxLTRpVzZPUTQzMnMzVGJGYlFSQVF4UVJ3ekZYSFZqOE0xdUV4ZzR3QjhSVzE3MjdCRGhEdnhsQTl0NmRfeFBkNHVWYkJvOFVHY0N3NHRhUHh0bzdJZGhxSTdVTjRiaDAwZGZ0LWdnWThqZENEdWl6b2czT2lLTTBLdjZ2cVhWaVByNEYyLXlVcllyNl9TN21nb1VnM3RIb3Zaak85TV9qVHBpc29oVi1B?oc=5",
   "pdf": "",
   "résumé": "Quiz. Êtes-vous incollable sur les chansons d’amour ? &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "f6bd21cc49ee",
+  "date": "2026-12-15 20:30",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« On est sur une affaire de braconnage » : pièges dangereux découverts en Vendée, la fédération des chasseurs se constitue partie civile",
+  "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRFVGNmJCTGxITjhuRkpQeHVnT2UzdGQ5akh5RXFCSElCTWw2TUpKY1BrSnVDWndqSkNZd091N2hfQ3AyUXNnMnlhYnZGRXFSWkNLejFqLWpoV3RJQkI3aTItZTZsTmxwSUhBQXI1SXp0RVhycHlNTkVMd0JUOVhLLUc5WXVNcDhucjNibnVsQ3RYdmNMMWloV1YxanVPUUZBRjl5UHhTZGlIRlNWaGh5U1RzTE9rR0dDWHNhY3g3emdYSkRBYVp3U0lYNzBHd1NhaWVNdmlZY3JLSzVNNXdKbU9WUVZURmZKT25aVXNQY2h2bEpHRmxqS0lNSV9qTHptQWJSam1OSzRaTW9hS2ZDTHh3MTVSOWRTVkpEakdmMXQ0bFlw?oc=5",
+  "pdf": "",
+  "résumé": "« On est sur une affaire de braconnage » : pièges dangereux découverts en Vendée, la fédération des chasseurs se constitue partie civile &nbsp;&nbsp; maville.com"
  },
  {
   "id": "d7f2d61b164a",
@@ -998,6 +1078,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWpNc19YdmlLZWpGWl9NamR3b0VpWEIzR081U2VMMHBNc1hnT2lPaWp6RWd6cE9PNVNVbVl3VFhjXzJOMVoyWXhWaU1Ba0szRUsxYkZWS1lNcm4zc0diMDZ1ZjRrVEx5ZzdtUUFfQlFlM1NJWFFmb3lCTGtIcmZBVjh5blZUMEFkckN2T054UVhPNTBJa2dicFJNTmRmcFZTaEMxSDVxQmVzV3FtN2JFaVNLMVEzUmpQUDVJWU8zN2duOGVLUmlWUXNLTGxnN1BpSjN3?oc=5",
   "pdf": "",
   "résumé": "Hazy days &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "14a9dc20ba77",
+  "date": "2026-12-15 14:55",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Animations familles",
+  "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdzRzREhoTTk5X0ltOXFRRTVtb1l4aGh1Zlh3dTdqS0xPZjZraU5felV3Tzd2Ui10SUE2TDd6TlNiQVdfWm81NldneVMyczVnUGc1SzZRX3pQRWVzd08tVS1GcUktTzUwX1lxMFZjM2huVnluRzRKM2l1RTh2ZG1BeFJ0clJQQUJwYWNCYXQ3SGV4aUlwbjhXVUg1YzMzRldBenA5dWZQNVRFdVNUXzljLTFwSWFzUkhtYmR3YzBram12VFFON2tVZ0tBYzZNMlFoMEE3VDVZWjIzMnVtWjF4Q0J0V3R3QlVUSmswcXVhcG8wbThHN1Fya1ZSMW9MYk91TE5mTEFQR0Jrbi1ESHJJX3hoZW5OVTU1c1RxUw?oc=5",
+  "pdf": "",
+  "résumé": "Animations familles &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "9defa9c02dab",
