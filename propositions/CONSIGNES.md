@@ -70,3 +70,5 @@ Fond bleu animé, grand titre du sujet en haut, étiquette rouge (« POINT DE VU
 ## Dates et rubrique « Chronique politique » (déc. 2026)
 - Toujours dater un article avec l’heure de mise en ligne : `date: AAAA-MM-JJ HH:MM:SS +0100`. Sans heure, les articles d’un même jour sont classés par ordre alphabétique et non par ordre de parution.
 - Tout texte d’opinion (`point_de_vue: true`) reçoit aussi la rubrique « Chronique politique » en première position dans `rubriques`.
+
+- Toute vidéo publiée dans site/assets/videos/<slug>.mp4 doit avoir son affiche site/assets/videos/<slug>.jpg (image extraite de la vidéo vers 5 s, 1080×1920) : sans elle, le lecteur de la page article s'affiche mal.
