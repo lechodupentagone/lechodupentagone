@@ -1,5 +1,85 @@
 [
  {
+  "id": "91b47dbfab75",
+  "date": "2026-12-18 10:42",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "\"Je ne suis pas une mauvaise personne\" : ses escroqueries à la voiture d'occasion ont fait 73 victimes dans l'Ouest",
+  "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOU0htcVRSVzBUc2pPWjZPWHJMOS16QW92dUVqb0xYczdlODZmem5hcG9sTzMyV0NmNmZDZ21HX0JCQy1jSmpEMTNxWk9KLWwwVDl4ZHJJc3VrTDBZRDNYdGkyaEcwNkx6blBFeVRaZ0U1TTNKeGltekE2WXhhRllIN25OdmRVSDBYekdwT0NyM3lMQ3Z0THVxVkMyNWRrOHJQeE5DZzRqMW5qLUJnUWVDc2tXNjM2b2RVU3kyZl9tZTZlNWpOZkkwb1FKVTdvazZnZmNEYkNDa1Y0MjlLV2htRWZKZGh1eDE4ZHVpZ0NOUjh4d2VleG51QVlVNnVRYkg3Sk5weDRGUDBtZHpzR3JB?oc=5",
+  "pdf": "",
+  "résumé": "\"Je ne suis pas une mauvaise personne\" : ses escroqueries à la voiture d'occasion ont fait 73 victimes dans l'Ouest &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "0bac6d33e892",
+  "date": "2026-12-18 10:35",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Accident entre une voiture et un livreur à vélo à La Roche-sur-Yon : le cycliste âgé de 62 ans a succombé à ses blessures",
+  "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPLVFHdWtOV0ZkUHoyYW1zNThPNU1jOWkyc1JueXFLSXNNRTNkV2Ffc2VHaWxQSkh4ZEpJMDBDdVoyNnJXVXI2THZULXhNRnVLUHV2N1l4eEY5MEhmZ1RXbnluZ0RteHNVVUFJamhDcWFCRkt2OUxxWkRMV0RHMFBObEdXcDRJQkI0Zzg5WDhZX0I3XzFSNVE2aFFUcG9MWU5GeVIzdkJKQ3BxNHpJZ01NQWpXVEdEM2pNQkRybVdPRmItRVYyZVVnSDhXVHdCZldBWXRaOWlLY0NfenZfR1NzemVIamxxeHhoYU5BWmJEUkZhc1Q0Q2xwdTVyY3lNUEFjM0FCSklQQ2QtU25NTW1nNlN6c3A5UE5Mb2c0TFdyMVFHQ2R0Z1J5dVFyMEFSeU1N?oc=5",
+  "pdf": "",
+  "résumé": "Accident entre une voiture et un livreur à vélo à La Roche-sur-Yon : le cycliste âgé de 62 ans a succombé à ses blessures &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "0bac6d33e892",
+  "date": "2026-12-18 10:35",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Accident entre une voiture et un livreur à vélo à La Roche-sur-Yon : le cycliste âgé de 62 ans a succombé à ses blessures",
+  "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPLVFHdWtOV0ZkUHoyYW1zNThPNU1jOWkyc1JueXFLSXNNRTNkV2Ffc2VHaWxQSkh4ZEpJMDBDdVoyNnJXVXI2THZULXhNRnVLUHV2N1l4eEY5MEhmZ1RXbnluZ0RteHNVVUFJamhDcWFCRkt2OUxxWkRMV0RHMFBObEdXcDRJQkI0Zzg5WDhZX0I3XzFSNVE2aFFUcG9MWU5GeVIzdkJKQ3BxNHpJZ01NQWpXVEdEM2pNQkRybVdPRmItRVYyZVVnSDhXVHdCZldBWXRaOWlLY0NfenZfR1NzemVIamxxeHhoYU5BWmJEUkZhc1Q0Q2xwdTVyY3lNUEFjM0FCSklQQ2QtU25NTW1nNlN6c3A5UE5Mb2c0TFdyMVFHQ2R0Z1J5dVFyMEFSeU1N?oc=5",
+  "pdf": "",
+  "résumé": "Accident entre une voiture et un livreur à vélo à La Roche-sur-Yon : le cycliste âgé de 62 ans a succombé à ses blessures &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "e1f0b87f305d",
+  "date": "2026-12-18 10:30",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Nous recrutons dès 16 ans » : O'Fun Park et O'Gliss Park recrutent 360 saisonniers pour leur saison 2027",
+  "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxORGx6LUFUWnVHS0FqZGFpWXYwRjdic0ZPaVRudEVScmJvbWV1Zy1HUXZnRnJoZDZvaE01WVBrS1dhYUllVlRNcmQ0NkFvb1o3ZXV2V2lUbDdIcW9aYVk1MnRDaUdMZUtQZWFha2RyZTFSUlhkYm8wemdGcU1wODV3dy10bFJoZmx0a3hVTHBGUlVlNjcxa3otY1Q1dXdmMFdBVi05aW1WY3lHcndNQjNmZFZ1azE2U3V0QmZNRnU1NEhzbXdIZnNoSUJwU2N6Vlczei1xcTJ5ZVpfTDFYVU1sbTNydjFCdFV3TXBXYlZUVGEzVFM4em1ERVFnS3VRc1k2UEQ4NA?oc=5",
+  "pdf": "",
+  "résumé": "« Nous recrutons dès 16 ans » : O'Fun Park et O'Gliss Park recrutent 360 saisonniers pour leur saison 2027 &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "e1f0b87f305d",
+  "date": "2026-12-18 10:30",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "« Nous recrutons dès 16 ans » : O'Fun Park et O'Gliss Park recrutent 360 saisonniers pour leur saison 2027",
+  "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxORGx6LUFUWnVHS0FqZGFpWXYwRjdic0ZPaVRudEVScmJvbWV1Zy1HUXZnRnJoZDZvaE01WVBrS1dhYUllVlRNcmQ0NkFvb1o3ZXV2V2lUbDdIcW9aYVk1MnRDaUdMZUtQZWFha2RyZTFSUlhkYm8wemdGcU1wODV3dy10bFJoZmx0a3hVTHBGUlVlNjcxa3otY1Q1dXdmMFdBVi05aW1WY3lHcndNQjNmZFZ1azE2U3V0QmZNRnU1NEhzbXdIZnNoSUJwU2N6Vlczei1xcTJ5ZVpfTDFYVU1sbTNydjFCdFV3TXBXYlZUVGEzVFM4em1ERVFnS3VRc1k2UEQ4NA?oc=5",
+  "pdf": "",
+  "résumé": "« Nous recrutons dès 16 ans » : O'Fun Park et O'Gliss Park recrutent 360 saisonniers pour leur saison 2027 &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "19ad91e13f5a",
+  "date": "2026-12-18 10:30",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "« Nous recrutons dès 16 ans » : O'Fun Park et O'Gliss Park recrutent 360 saisonniers pour leur saison 2027",
+  "lien": "https://actu.fr/pays-de-la-loire/moutiers-les-mauxfaits_85156/nous-recrutons-des-16-ans-ofun-park-et-ogliss-park-recrutent-360-saisonniers-pour-leur-saison-2027_65196788.html",
+  "pdf": "",
+  "résumé": "O'Fun Park et O'Gliss Park recrutent 360 saisonniers au Bernard, près de Moutiers-les-Mauxfaits, pour 2027."
+ },
+ {
+  "id": "702b7cf9c8af",
+  "date": "2026-12-18 10:10",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La barre symbolique des 50 000 habitants a offciellement été franchie dans la deuxième ville de Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNXzZtcU5IdXkxQTd2MTNETXlmR1dSRUFRdU5sTWotSnRiZ2Zad3BnZWZ2SVNObU85N0UtWDUyR3lXTm51YV81WnUyOU9TZG1KS01mLTRySmJCUy1KVUxVbzVzYU5feWRaVFA4aFpPVjkwS1IxdWZFNEpwUnBYMGFxQjhyVURVMGtETmFhTnd4ZFphdHIyekpLTHF6ZEhvRVM4R205Qmw3YWU0d1lVTVZEd3JveDRIUmxQSGFLRTB3NUwwQk1aNVhmTW9nUHhJLWowT3JqVFhnWWhlYS1ibUg0YUZyMUpDWW1wMF9hcmdMNFM3eU5hb1dKN3VPcFFUejI0RjFadlFR?oc=5",
+  "pdf": "",
+  "résumé": "La barre symbolique des 50 000 habitants a offciellement été franchie dans la deuxième ville de Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "702b7cf9c8af",
+  "date": "2026-12-18 10:10",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "La barre symbolique des 50 000 habitants a offciellement été franchie dans la deuxième ville de Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNXzZtcU5IdXkxQTd2MTNETXlmR1dSRUFRdU5sTWotSnRiZ2Zad3BnZWZ2SVNObU85N0UtWDUyR3lXTm51YV81WnUyOU9TZG1KS01mLTRySmJCUy1KVUxVbzVzYU5feWRaVFA4aFpPVjkwS1IxdWZFNEpwUnBYMGFxQjhyVURVMGtETmFhTnd4ZFphdHIyekpLTHF6ZEhvRVM4R205Qmw3YWU0d1lVTVZEd3JveDRIUmxQSGFLRTB3NUwwQk1aNVhmTW9nUHhJLWowT3JqVFhnWWhlYS1ibUg0YUZyMUpDWW1wMF9hcmdMNFM3eU5hb1dKN3VPcFFUejI0RjFadlFR?oc=5",
+  "pdf": "",
+  "résumé": "La barre symbolique des 50 000 habitants a offciellement été franchie dans la deuxième ville de Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "fab6dee78fb4",
   "date": "2026-12-18 09:49",
   "source": "actu.fr — Vendée",
@@ -18,6 +98,16 @@
   "lien": "https://actu.fr/pays-de-la-loire/aubigny-les-clouzeaux_85008/cela-fait-40-ans-quon-enchante-notre-maison-en-vendee-bruno-et-christine-allument-la-magie-de-noel_65196707.html",
   "pdf": "",
   "résumé": "Bruno et Christine ont installé à Aubigny un décor de Noël géant : maison illuminée, étoile bricolée, petit train, pour émerveiller enfants, voisins et automobilistes."
+ },
+ {
+  "id": "6affec0aec23",
+  "date": "2026-12-18 09:48",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Et si votre séance de cinéma vous portait chance ?",
+  "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMFlKTVdkdlE1NjZSeVFVUzNnOHJ6RU9OOEhkZmFpSGNtYUpfQmdoNDBmTjdrMHNoNGZ6RDhoNmdVV193ZVBWeWF0WDFXYTllR1B2YV9sNXlQVGdPLUY1RHowVlpuaUVGUFRqU2hWWUV4a1F1MTVLdUdIMUswWXljczBLTEozT09iRXRDN0lwRGVRczNKUXhWbGhyNUN4NTE4aDJzcEdsN29NdFQ3cU9QY0xMV2V1ZE1PRDFtSGw2NVEwcjRpQ09Md1BtUy1jbHJDdTJkNkh3TQ?oc=5",
+  "pdf": "",
+  "résumé": "Et si votre séance de cinéma vous portait chance ? &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "34e5e6622fd5",
@@ -66,6 +156,36 @@
   "type": "presse",
   "titre": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond »",
   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxORXNTRkw3NENHUktyVVREZDNVUzJ1N3NkbGNaeDJQc2dmd1NmWmlYc0VHX0pYNVhsVEk3bjhMa2NSXzU0Qy1ESWV4dkl3ek5qbjRwY3hKMFZSZ1c1aXVldjlOcVE4SHVsZS1VZHRBbk9EMjMzSG1KY3Q2RXZfXzJRWmVic0I0UjRocjFZUlNCOTZMQjVMUVJjNW1xbzByUUhJSnMtc0FQNXVPR1NVNUVPQnoySWJnQmg2ak1rdUJORmlFaUR6OWZ3LW1KV0JhN0M3TmsweFhKeW9LR0hwalNlMGZETUNmNHAyZ0hKSFZ6aFRNT09xVVpWNU5QcHExZ1A2UXRMa0JOWjJvY1VJZ3ByWmR6S09IQ2k1ZGM3Q0x3?oc=5",
+  "pdf": "",
+  "résumé": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond » &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "66ee4e694b8a",
+  "date": "2026-12-18 08:30",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond »",
+  "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWWlCWGYzZ0hIWkN4ZEV5aTJCVkJHMzItanJvNHlHclVNM3dLeEpiT0FQVzRFYmdlT2U4ZlNmUzZFTkxzWFpjdnJKYTBKQm1jWkgyUWtlUTVZaGhBX1ZwZmxMU1NHX1JJa3g3ajhmOGs0RURNaFMzWEgyVUVYZ0VIdUI4TC1HZXZodVJhYVRLcW5aRXdBNU83WFpwdlNMb3UzUmZldlZSajNyaEFOUWdkNkI1WUpWdGo0QnlQT050azl3Y0FkWmxKcHFvaWtHbXBYcndvcDBDOTNPdmF2OVVCc3BvUnU3MnloQWhBRlYySm9FSHNJenFBb2JHSDl3ZUtPZkV3SmEyeXU1WU1HY0d4RUYwTjlPS09NbnZvQlBR?oc=5",
+  "pdf": "",
+  "résumé": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond » &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "66ee4e694b8a",
+  "date": "2026-12-18 08:30",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond »",
+  "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWWlCWGYzZ0hIWkN4ZEV5aTJCVkJHMzItanJvNHlHclVNM3dLeEpiT0FQVzRFYmdlT2U4ZlNmUzZFTkxzWFpjdnJKYTBKQm1jWkgyUWtlUTVZaGhBX1ZwZmxMU1NHX1JJa3g3ajhmOGs0RURNaFMzWEgyVUVYZ0VIdUI4TC1HZXZodVJhYVRLcW5aRXdBNU83WFpwdlNMb3UzUmZldlZSajNyaEFOUWdkNkI1WUpWdGo0QnlQT050azl3Y0FkWmxKcHFvaWtHbXBYcndvcDBDOTNPdmF2OVVCc3BvUnU3MnloQWhBRlYySm9FSHNJenFBb2JHSDl3ZUtPZkV3SmEyeXU1WU1HY0d4RUYwTjlPS09NbnZvQlBR?oc=5",
+  "pdf": "",
+  "résumé": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond » &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "05e8be8b4967",
+  "date": "2026-12-18 08:30",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond »",
+  "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSWdDSlNCNjN1aFNXWVBETlhVYmh3UzBWUHEydnhuOFVxeU9SUXlrdmhrV3R4aFZ6ZENEOG5rbm9wY0JOUnd6SEtsckFuT0RyNi1zX0VlZ1Z5TWtJSHIwckM5eC1IdVRJOG9aLWRKSXRWM29rSXIySFRWS1VqeXp5eG4yWnFjU3dXN2M5N1BFQ0pydlhkbXd5Rld0T096ODdMYWE0S1dkX1IzQXJVbWhzZElYQXJjQjNwV1dWWGpUNTZ5TE1nNGxkelhaamNHNG1oeUwwcF92b1lmVWpqSm5KTFd6UHItNnREWmg3bTJMMDZMdUlSZVl0NWlPRDlvTEhuckRoaHJnZDdvU2dIcldhSVZoWDZ2SDZkM3c?oc=5",
   "pdf": "",
   "résumé": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond » &nbsp;&nbsp; maville.com"
  },
@@ -370,6 +490,16 @@
   "résumé": "Venansault. Opération bol de riz : 300 € remis à Savena &nbsp;&nbsp; maville.com"
  },
  {
+  "id": "078a84056dc8",
+  "date": "2026-12-18 06:15",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "Venansault. Opération bol de riz : 300 € remis à Savena",
+  "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlJ3czY1TFVONlNhcTc1NG9lU1Y2WlNvaF9vcndnRFhSbkZ1blZyTDdvMzhMalpzSnZ5S2hMUGwyR2dSRU0yMWVQVWdlQUhiZDJxbVRXRnJjOWdfMEo2eWZIbDBUS3daZEtMbjZvNXVPMkc3TllWZFZVY2IxLXFyNUE5QUZNRGlucGhlSWxxVVFVWmNKSFpITTNBMENqWUxUSzV2cWprbGVQQ1pqclQwWExnRTVPNE1QLXc?oc=5",
+  "pdf": "",
+  "résumé": "Venansault. Opération bol de riz : 300 € remis à Savena &nbsp;&nbsp; maville.com"
+ },
+ {
   "id": "183f4d6828e4",
   "date": "2026-12-18 06:00",
   "source": "Google News — La Roche-sur-Yon",
@@ -668,6 +798,16 @@
   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS1MyNXZPOTRTblpJYUczSEljZ05MN1VoLVotZjBmNzROcDR3S18ySXZ4YlZqQXZhTllRaExTdTVvOE1VYXlBRHFWZlpsbGQ0ZVQ4WlFmTVR1Z01RSW9DNklSRjEwWjFJT2U0aHZBTHpGTS1tX09VT3lIdFhQbkk4N2pMWTQ0YUFVQlZGSkVOWmtIeEdYUDVQMjhyd2ZYaVlmcGk3X1BqZVdqTWUwcHFCT1h3V3RnYlBCODhGc0JNSmk3RU1mSXhla2hoTHBZMDg?oc=5",
   "pdf": "",
   "résumé": "Course de Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "8d0058bf6c9f",
+  "date": "2026-12-17 23:33",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Sapins de Noël des brancardiers",
+  "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTk9Qa19XMi1vYnR1QVFXTS12UlU1YzQyUy1JTzloZnczU1JZWkVQamtQd05GSk5OdC13cG1kYWtDMTdLTzR6UzhUSlZZVm9mVHBZRWFXdlBxVkV6S19RSlF1QmM3LVFvd3F2NmduYmwxNmE3RUdmLVYxckxkT0RCWUxsRXRrY1dCZVhIUE1XcFNqTlduWkc1MDdNNXVhT0ZHQWtNUXoxOWlERUx4d3VrdS1LNUp6ZE11Z3A3NElNMXNNaWlRNldFR2g0cC1ZQ28tS05hWWtuVVJIbnRLNmpTRmNieFp2WTYtckplUkw3dWRobFdJNHpMd1h6R0Y1QjhaUHNN?oc=5",
+  "pdf": "",
+  "résumé": "Sapins de Noël des brancardiers &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "a68555b90788",
@@ -1100,6 +1240,16 @@
   "résumé": "« Je vis ce lieu comme un petit village » : Marie-Laure Bossard est animatrice coordinatrice de la résidence inclusive de l’Île d’Olonne &nbsp;&nbsp; Ouest-France"
  },
  {
+  "id": "f8408f243144",
+  "date": "2026-12-17 17:05",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Collecte des déchets",
+  "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNV2I4S01rVlVfWEFWdC15elJHTF80ZWU4SENzVHJCcUVPeUg2Nkl2SVh6ZDlaMG9wWUZyNFNpVGxNcFl5aWdPOERnUGo4c1N5SVFjN3k4WHE5MUhkRG9kc1cxbVU4R2Uxb3NPMGJ1NHAydXVjYzdTbGgzUmFrbXpxajdtc0JIN2E2eS1sODNJWlFTWTYyOThKM3VJel96V2VSUTYwWTNFX0pieTg2SjJYSjQ0Sm1vOUlXNWp0bzk3S2xTaXdKSFB3ZFVKdWw1ZE1EbDNsVTFaN0JYZUlBNnVqWEc1QTZOallzel9NaGRkdjJMRi1wMnVldm9VY3JNN1F3TmN6MS1CTnVyRW42M1NaQkJ5ZXJDc2dub0ZTS2l4a0U4REd4XzBPZ3lUTTFYa2RWOWFEYUgyek5GYUtDNnpDZDd1OWtkTVFBd19wUA?oc=5",
+  "pdf": "",
+  "résumé": "Collecte des déchets &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "fb102aace9dc",
   "date": "2026-12-17 17:03",
   "source": "actu.fr — Vendée",
@@ -1398,6 +1548,16 @@
   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUWYtNzltMklocE9qeGo3Z0R4eTdGbGRvQm9LU2x0YzBNaDVOQ1RIMzR2OVBUYVZzdjZreVJFNGh4ZGdnTlN0Y0pONDI1ektlcTV0c25tS1dTaXJDMGN2Rk9zTG9RMUl3YUlhdVZyeWN1bllYTnRXOVgtVklad2VkVjlmVjFyNkJvcTZ3Zk12V1RJeFVqNjNSWjBPOXRXSzZ0NXJHZEJmVzljTDVoMlFMcUNjVVBhU1V6XzRVWVFHRjRqbk5rY3RTLVdaUURTTVR3TUdWQ05oSUVjWnY3TXpETmluZGpfQk5HMVJlbGloT1dqRjFIZm04SUVqR3ZFR1A0MzhyQVJKbWZMVGZCNzRIYzRKOVdyNTV3el9nSTd0RQ?oc=5",
   "pdf": "",
   "résumé": "ENTRETIEN. « Je me suis interrogé sur le fait de continuer dans le cyclisme » : les confidences de Benoît Genauzeau, parti de TotalEnergies - Caen.maville.com &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "79d10c563cc4",
+  "date": "2026-12-17 15:06",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Café-parents",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTVZCeUpEN3loU0FKMEhxRms2YjFKd3pSb1hVdlNNMS1RV1BGLUxwZmZZVmFuemUyVXlqMVp2U19SZnI2TmhwS2Z2cHpmMW9DZ202UTdIQk90VzBraHUyMFR2Z09vNkpmUGJ4N3hqV2kwaktJbXQtN3JyNm80NEJ5R0txd2JuRVJ0TnlPb1B5QVB3bHBlRndFdzNEN0F6NFd5UWtKc1lpUXhiYjdNaXltai1lZmRVanl3emFiVGtMV2RPY2FIRHR2X2w5TzVWZ1pVeF9hOGQ0LUdNcktHVldudjRVeUdkNk9KZ0ZxU2Z3dlk5Z09COFJYXw?oc=5",
+  "pdf": "",
+  "résumé": "Café-parents &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "3fd096b269fb",
@@ -1778,6 +1938,16 @@
   "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/chantappart-2027-quand-la-chanson-francophone-sinvite-dans-les-salons-de-vendee_65193118.html",
   "pdf": "",
   "résumé": "Du 13 mars au 11 avril 2027, la 33e édition de Chant'Appart investit 69 lieux en Vendée et dans les Pays de la Loire pour des concerts de proximité chez l'habitant."
+ },
+ {
+  "id": "ae036a64687d",
+  "date": "2026-12-17 12:43",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La médit' de la semaine",
+  "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOell5Ym1NcDRIdE1CMlNTR0o4T1pmQjNSR0Y4enlUYkkwWG1ieHV3X1BYSXpUdDQ3LUJKN3RGN2RrSGZYMm1VdndUOUlhclk5T090OEJjdWs1RkxNV0t4Y3cxOXdpWm1EcDJ1a3k2VFdWTm4wSUJnV3Q5SU1vdVg2TWw3N3dsd3hORVV3eHZJNmpUUzJGRWVmWm84Y3FKZnU5QlgtSndFdS1uR1dQZVV1NVFYdk5jTUJUTDdFc3oxeDB3di02OUlTTW9va2pIVkFmbURpY1lZUUo3cU5NM1pkXzRlNVo4ZkNGVjl1WXRSRFc?oc=5",
+  "pdf": "",
+  "résumé": "La médit' de la semaine &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "9b2b308dc44f",
