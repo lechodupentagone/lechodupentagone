@@ -2,22 +2,51 @@
  {
   "titre": "TER : 12 000 trains de plus par an dès septembre 2027, ce que la Région annonce pour la Vendée",
   "categorie": "Vendée",
-  "autres_rubriques": ["Société"],
+  "autres_rubriques": [
+   "Société"
+  ],
   "sources": [
-   {"nom": "Ouest-France (17 décembre 2026)", "lien": "https://www.ouest-france.fr/economie/transports/train/la-region-pays-de-la-loire-annonce-12-000-trajets-de-trains-supplementaires-en-2027-voici-les-lignes-concernees-6faa784e-f9ff-11f1-8d3c-6c4c1e8f88a2"},
-   {"nom": "Alouette", "lien": "https://www.alouette.fr/trains-supplementaires-sncf-lignes-concernees-nantes-cholet-bretagne"},
-   {"nom": "Headtopics (reprise du communiqué régional)", "lien": "https://fr.headtopics.com/news/region-des-pays-de-la-loire-12-000-trains-supplementaires-90799922"},
-   {"nom": "Le Kiosque (7 décembre 2026)", "lien": "https://www.le-kiosque.org/actualites/politique/ligne-ter-10-14-les-collectivites-poursuivent-leur-mobilisation-pour-eviter-la-disparition-de-la-liaison-ferroviaire"}
+   {
+    "nom": "Ouest-France (17 décembre 2026)",
+    "lien": "https://www.ouest-france.fr/economie/transports/train/la-region-pays-de-la-loire-annonce-12-000-trajets-de-trains-supplementaires-en-2027-voici-les-lignes-concernees-6faa784e-f9ff-11f1-8d3c-6c4c1e8f88a2"
+   },
+   {
+    "nom": "Alouette",
+    "lien": "https://www.alouette.fr/trains-supplementaires-sncf-lignes-concernees-nantes-cholet-bretagne"
+   },
+   {
+    "nom": "Headtopics (reprise du communiqué régional)",
+    "lien": "https://fr.headtopics.com/news/region-des-pays-de-la-loire-12-000-trains-supplementaires-90799922"
+   },
+   {
+    "nom": "Le Kiosque (7 décembre 2026)",
+    "lien": "https://www.le-kiosque.org/actualites/politique/ligne-ter-10-14-les-collectivites-poursuivent-leur-mobilisation-pour-eviter-la-disparition-de-la-liaison-ferroviaire"
+   }
   ],
   "article": "**La Région Pays de la Loire a annoncé le 17 décembre environ 12 000 trains régionaux supplémentaires par an à partir de septembre 2027. Les lignes du sud de la Loire, qui desservent La Roche-sur-Yon et le littoral vendéen, doivent voir leur offre augmenter de 30 %.**\n\n## Ce qui est annoncé\n\nLe réseau Aléop TER passera de 583 trains par jour aujourd'hui à 622 en septembre 2027, selon la Région. Les 12 000 trains annuels correspondent à environ 6 000 allers-retours répartis sur trois grands axes : le sud de la Loire, Nantes-Rennes et l'ouest de la région. La Région justifie ce renfort par la hausse de la fréquentation, de plus de 50 % entre 2018 et 2025.\n\nEn juillet et août 2027, 123 trains supplémentaires circuleront chaque semaine, inclus dans ce total.\n\n## Pour la Vendée\n\nLes chiffres publiés citent pour la Vendée :\n\n- **Nantes – Les Sables-d'Olonne** : 2 allers-retours de plus par jour, du lundi au jeudi. Cette ligne dessert la gare de La Roche-sur-Yon.\n- **Nantes – Saint-Gilles-Croix-de-Vie** : 2 allers-retours de plus, du lundi au jeudi.\n- Sud de la Loire dans son ensemble (dont La Roche-sur-Yon, Les Sables-d'Olonne, Saint-Gilles-Croix-de-Vie, Pornic et Cholet) : offre en hausse de 30 %.\n\nLe détail des horaires gare par gare n'a pas encore été publié.\n\n## Et la ligne vers Thouars ?\n\nL'annonce ne règle pas le sort de la ligne La Roche-sur-Yon – Thouars – Saumur (ligne 10-14), dont l'avenir reste incertain faute de financement pour sa rénovation. Les collectivités concernées poursuivent leurs démarches auprès de l'État et des Régions, et évoquent de premiers travaux d'urgence en 2027.\n\n## Ce qui va se passer\n\nLes nouveaux horaires doivent entrer en service en septembre 2027. Ils seront consultables sur le site TER Pays de la Loire (Aléop) à l'approche de cette date.",
   "legende_instagram": "🚆 Plus de trains en Vendée à partir de septembre 2027.\n\nLa Région Pays de la Loire annonce environ 12 000 trains supplémentaires par an. Sur la ligne Nantes – Les Sables-d'Olonne, qui passe par La Roche-sur-Yon : 2 allers-retours de plus par jour, du lundi au jeudi. Même renfort vers Saint-Gilles-Croix-de-Vie. Les lignes du sud de la Loire gagnent 30 % d'offre. La ligne vers Thouars, elle, attend toujours son financement.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #TER #Aléop #Train #Mobilité #Yonnais",
   "texte_facebook": "🚆 TER : 12 000 trains de plus par an dès septembre 2027\n\nLa Région Pays de la Loire a annoncé le 17 décembre un renfort de son réseau Aléop TER : 622 trains par jour en septembre 2027, contre 583 aujourd'hui. Les lignes du sud de la Loire gagnent 30 % d'offre.\n\nPour la Vendée : 2 allers-retours supplémentaires par jour, du lundi au jeudi, sur Nantes – Les Sables-d'Olonne (via La Roche-sur-Yon) et sur Nantes – Saint-Gilles-Croix-de-Vie. Les horaires détaillés ne sont pas encore publiés.\n\nLa ligne La Roche-sur-Yon – Thouars – Saumur reste, elle, suspendue à un financement pour sa rénovation.\n\nSource : Région Pays de la Loire, via Ouest-France et Alouette.",
   "carrousel": [
-   {"titre": "12 000 trains de plus", "texte": "La Région annonce environ 12 000 trains régionaux supplémentaires par an, à partir de septembre 2027."},
-   {"titre": "622 trains par jour", "texte": "Contre 583 aujourd'hui. La fréquentation a augmenté de plus de 50 % entre 2018 et 2025, selon la Région."},
-   {"titre": "Pour la Vendée", "texte": "+2 allers-retours par jour du lundi au jeudi sur Nantes – Les Sables (via La Roche-sur-Yon) et Nantes – Saint-Gilles."},
-   {"titre": "Sud Loire : +30 %", "texte": "Hausse de l'offre sur les lignes du sud de la Loire. Horaires détaillés à venir."},
-   {"titre": "Et Thouars ?", "texte": "La ligne La Roche-sur-Yon – Thouars – Saumur attend toujours un financement pour sa rénovation."}
+   {
+    "titre": "12 000 trains de plus",
+    "texte": "La Région annonce environ 12 000 trains régionaux supplémentaires par an, à partir de septembre 2027."
+   },
+   {
+    "titre": "622 trains par jour",
+    "texte": "Contre 583 aujourd'hui. La fréquentation a augmenté de plus de 50 % entre 2018 et 2025, selon la Région."
+   },
+   {
+    "titre": "Pour la Vendée",
+    "texte": "+2 allers-retours par jour du lundi au jeudi sur Nantes – Les Sables (via La Roche-sur-Yon) et Nantes – Saint-Gilles."
+   },
+   {
+    "titre": "Sud Loire : +30 %",
+    "texte": "Hausse de l'offre sur les lignes du sud de la Loire. Horaires détaillés à venir."
+   },
+   {
+    "titre": "Et Thouars ?",
+    "texte": "La ligne La Roche-sur-Yon – Thouars – Saumur attend toujours un financement pour sa rénovation."
+   }
   ],
   "reel": [
    "Plus de trains en Vendée en 2027.",
@@ -27,24 +56,59 @@
    "Du lundi au jeudi, via La Roche-sur-Yon.",
    "La ligne vers Thouars attend toujours."
   ],
-  "video": {"style": "info", "sujet": ["TER EN VENDÉE", "PLUS DE TRAINS"], "kickers": ["12 000 TRAINS", "SEPTEMBRE 2027", "NANTES", "LES SABLES", "+30 % SUD LOIRE", "THOUARS ?"]}
+  "video": {
+   "style": "info",
+   "sujet": [
+    "TER EN VENDÉE",
+    "PLUS DE TRAINS"
+   ],
+   "kickers": [
+    "12 000 TRAINS",
+    "SEPTEMBRE 2027",
+    "NANTES",
+    "LES SABLES",
+    "+30 % SUD LOIRE",
+    "THOUARS ?"
+   ]
+  }
  },
  {
   "titre": "Jamy Gourmaud, de « C'est pas sorcier », en dédicace à La Roche-sur-Yon le mercredi 23 décembre",
   "categorie": "Culture",
   "sources": [
-   {"nom": "Ouest-France (17 décembre 2026)", "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/lex-animateur-de-cest-pas-sorcier-jamy-gourmaud-en-dedicace-a-la-roche-sur-yon-le-mercredi-23-decembre-2026-cd596c9a-f935-11f1-bc35-f5b0b2963f67"},
-   {"nom": "My Angers", "lien": "https://my-angers.info/12/17/vendee-jamy-gourmaud-celebre-animateur-de-cest-pas-sorcier-attendu-a-la-roche-sur-yon/205004"},
-   {"nom": "Librairie Agora", "lien": "https://www.librairie-agora.com/"}
+   {
+    "nom": "Ouest-France (17 décembre 2026)",
+    "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/lex-animateur-de-cest-pas-sorcier-jamy-gourmaud-en-dedicace-a-la-roche-sur-yon-le-mercredi-23-decembre-2026-cd596c9a-f935-11f1-bc35-f5b0b2963f67"
+   },
+   {
+    "nom": "My Angers",
+    "lien": "https://my-angers.info/12/17/vendee-jamy-gourmaud-celebre-animateur-de-cest-pas-sorcier-attendu-a-la-roche-sur-yon/205004"
+   },
+   {
+    "nom": "Librairie Agora",
+    "lien": "https://www.librairie-agora.com/"
+   }
   ],
   "article": "**L'animateur et vulgarisateur scientifique Jamy Gourmaud, connu pour l'émission « C'est pas sorcier », dédicacera son livre à la librairie Agora de La Roche-sur-Yon le mercredi 23 décembre, de 14 h à 18 h 30. L'entrée est libre.**\n\n## Le livre\n\nJamy Gourmaud vient présenter « Toute une année avec Jamy », publié aux éditions Nathan et vendu 24,50 euros. Il sera possible d'acheter l'ouvrage sur place, ou d'apporter son propre exemplaire pour le faire dédicacer.\n\n## Une figure de la vulgarisation\n\nJamy Gourmaud a coprésenté pendant des années « C'est pas sorcier » sur France 3, une émission qui expliquait les sciences au grand public à bord de son célèbre camion. Il a depuis poursuivi ce travail à la télévision et en librairie, avec des ouvrages destinés aux enfants comme aux adultes.\n\nLa séance tombe en plein milieu des vacances scolaires de Noël, deux jours avant le réveillon : une occasion pour les familles de faire dédicacer un cadeau.\n\n## En pratique\n\n- **Quand** : mercredi 23 décembre 2026, de 14 h à 18 h 30.\n- **Où** : librairie Agora, rue Clemenceau, La Roche-sur-Yon.\n- **Tarif** : entrée gratuite, sans inscription.\n- **Le livre** : « Toute une année avec Jamy » (Nathan), 24,50 euros, en vente sur place. Vous pouvez aussi venir avec votre exemplaire.\n- **Conseil** : l'affluence étant difficile à prévoir pour ce type de séance, mieux vaut ne pas arriver en fin d'après-midi.",
   "legende_instagram": "📚 Jamy de « C'est pas sorcier » à La Roche-sur-Yon !\n\nJamy Gourmaud dédicace son livre « Toute une année avec Jamy » (Nathan) mercredi 23 décembre, de 14 h à 18 h 30, à la librairie Agora, rue Clemenceau. Entrée libre, sans inscription. Le livre est en vente sur place à 24,50 €, et vous pouvez aussi venir avec votre exemplaire. Idéal pour un cadeau de dernière minute.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #Jamy #CestPasSorcier #Dédicace #SortirEnVendée #Yonnais",
   "texte_facebook": "📚 Jamy Gourmaud en dédicace à La Roche-sur-Yon le 23 décembre\n\nL'ancien animateur de « C'est pas sorcier » sera à la librairie Agora, rue Clemenceau, le mercredi 23 décembre de 14 h à 18 h 30. Il y dédicacera « Toute une année avec Jamy », publié chez Nathan (24,50 €).\n\nL'entrée est gratuite et sans inscription. Le livre peut être acheté sur place, mais vous pouvez aussi apporter votre propre exemplaire. Une sortie pour les familles en pleines vacances de Noël.\n\nSource : Ouest-France, My Angers.",
   "carrousel": [
-   {"titre": "Jamy à La Roche", "texte": "L'animateur de « C'est pas sorcier » dédicace son livre à la librairie Agora."},
-   {"titre": "Mercredi 23 décembre", "texte": "De 14 h à 18 h 30, rue Clemenceau, à La Roche-sur-Yon."},
-   {"titre": "Le livre", "texte": "« Toute une année avec Jamy », éditions Nathan, 24,50 €. En vente sur place."},
-   {"titre": "Gratuit", "texte": "Entrée libre, sans inscription. Vous pouvez aussi apporter votre exemplaire."}
+   {
+    "titre": "Jamy à La Roche",
+    "texte": "L'animateur de « C'est pas sorcier » dédicace son livre à la librairie Agora."
+   },
+   {
+    "titre": "Mercredi 23 décembre",
+    "texte": "De 14 h à 18 h 30, rue Clemenceau, à La Roche-sur-Yon."
+   },
+   {
+    "titre": "Le livre",
+    "texte": "« Toute une année avec Jamy », éditions Nathan, 24,50 €. En vente sur place."
+   },
+   {
+    "titre": "Gratuit",
+    "texte": "Entrée libre, sans inscription. Vous pouvez aussi apporter votre exemplaire."
+   }
   ],
   "reel": [
    "Jamy arrive à La Roche-sur-Yon.",
@@ -54,34 +118,98 @@
    "Entrée libre, sans inscription.",
    "Un cadeau dédicacé avant Noël."
   ],
-  "video": {"style": "info", "sujet": ["JAMY EN", "DÉDICACE"], "kickers": ["LA ROCHE-SUR-YON", "23 DÉCEMBRE", "14 H - 18 H 30", "LIBRAIRIE AGORA", "ENTRÉE LIBRE", "AVANT NOËL"]}
+  "video": {
+   "style": "info",
+   "sujet": [
+    "JAMY EN",
+    "DÉDICACE"
+   ],
+   "kickers": [
+    "LA ROCHE-SUR-YON",
+    "23 DÉCEMBRE",
+    "14 H - 18 H 30",
+    "LIBRAIRIE AGORA",
+    "ENTRÉE LIBRE",
+    "AVANT NOËL"
+   ]
+  }
  },
  {
-  "titre": "Noms des rues : La Roche-sur-Yon crée une commission, le maire propose un lieu au nom de Ginette Kolinka",
+  "titre": "Noms des rues : après la demande des Rosies, le maire propose un lieu au nom de Ginette Kolinka",
   "categorie": "Municipal",
   "sources": [
-   {"nom": "Ouest-France (17 décembre 2026)", "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/le-maire-de-la-roche-sur-yon-propose-de-nommer-un-espace-public-en-hommage-a-ginette-kolinka-suite-a-lhommage-national-d48324c6-fa42-11f1-bc35-f5b0b2963f67"},
-   {"nom": "Ouest-France, « Nommer c'est choisir… »", "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/nommer-cest-choisir-ce-que-lon-souhaite-transmettre-comment-les-noms-des-espaces-publics-sont-choisis-a-la-roche-sur-yon-1169c06e-f3ba-11f1-9da8-b471bf7a4477"},
-   {"nom": "Journal du Pays Yonnais / actu.fr, via Headtopics", "lien": "https://fr.headtopics.com/news/apres-une-polemique-sur-le-nom-d-un-parc-cette-ville-de-90831969"},
-   {"nom": "Brut (décès de Ginette Kolinka)", "lien": "https://www.brut.media/fr/articles/ginette-kolinka-survivante-d-auschwitz-birkenau-est-morte-a-101-ans"}
+   {
+    "nom": "Ouest-France (17 décembre 2026)",
+    "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/le-maire-de-la-roche-sur-yon-propose-de-nommer-un-espace-public-en-hommage-a-ginette-kolinka-suite-a-lhommage-national-d48324c6-fa42-11f1-bc35-f5b0b2963f67"
+   },
+   {
+    "nom": "Ouest-France, les Rosies et le jardin Joséphine-de-Beauharnais",
+    "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/a-la-roche-sur-yon-profondement-choquees-les-rosies-veulent-debaptiser-le-jardin-josephine-de-beauharnais-a5fb274a-e4f1-11f1-afa7-9a0bb82a33d1"
+   },
+   {
+    "nom": "Ouest-France, réaction des oppositions",
+    "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/a-la-roche-sur-yon-les-rosies-veulent-changer-le-nom-du-jardin-josephine-de-beauharnais-les-oppositions-soffusquent-0430b474-e8ad-11f1-86c1-70195b4d2e52"
+   },
+   {
+    "nom": "Boulevard Voltaire (28 novembre 2026)",
+    "lien": "https://www.bvoltaire.fr/a-la-roche-sur-yon-des-feministes-veulent-effacer-napoleon-et-josephine/"
+   },
+   {
+    "nom": "Ouest-France, « Nommer c'est choisir… »",
+    "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/nommer-cest-choisir-ce-que-lon-souhaite-transmettre-comment-les-noms-des-espaces-publics-sont-choisis-a-la-roche-sur-yon-1169c06e-f3ba-11f1-9da8-b471bf7a4477"
+   },
+   {
+    "nom": "Journal du Pays Yonnais / actu.fr, via Headtopics",
+    "lien": "https://fr.headtopics.com/news/apres-une-polemique-sur-le-nom-d-un-parc-cette-ville-de-90831969"
+   },
+   {
+    "nom": "Brut (décès de Ginette Kolinka)",
+    "lien": "https://www.brut.media/fr/articles/ginette-kolinka-survivante-d-auschwitz-birkenau-est-morte-a-101-ans"
+   }
   ],
-  "article": "**La Ville de La Roche-sur-Yon se dote d'une commission chargée de choisir les noms des rues et des places. Dans le même temps, le maire, Romain Bossis, a proposé de donner le nom de Ginette Kolinka à un espace public, après l'hommage national rendu à la rescapée d'Auschwitz-Birkenau.**\n\n## Une commission pour nommer\n\nUne commission spéciale sera désormais chargée d'étudier les propositions de noms pour les voies et les places de la ville. Sa création fait suite à un débat sur le nom d'un parc et, plus largement, sur la place laissée à Napoléon et à Joséphine dans les noms de lieux yonnais, une question soulevée par un collectif féministe.\n\nSelon le Journal du Pays Yonnais, majorité et opposition s'accordent sur un point : ne pas débaptiser les lieux qui portent déjà un nom. La commission travaillera donc surtout sur les nouvelles dénominations.\n\n## Un hommage à Ginette Kolinka\n\nGinette Kolinka est morte début décembre à l'âge de 101 ans. Déportée en 1944, rescapée d'Auschwitz-Birkenau, elle a témoigné pendant des décennies, notamment devant des élèves. Un hommage national lui a été rendu le 17 décembre.\n\nLe maire de La Roche-sur-Yon a proposé dans la foulée qu'un espace public de la ville porte son nom. Le lieu choisi n'a pas encore été annoncé.\n\n## Ce qui va se passer\n\nLa dénomination d'une voie ou d'une place relève d'une délibération du conseil municipal. La proposition concernant Ginette Kolinka devra donc être présentée en conseil, et pourra être examinée par la nouvelle commission. L'Écho du Pentagone suivra le choix du lieu et le calendrier.",
-  "legende_instagram": "🏷️ Qui choisit le nom des rues à La Roche-sur-Yon ?\n\nLa Ville crée une commission dédiée aux noms des rues et des places, après un débat sur la place de Napoléon et de Joséphine dans les noms de lieux. Majorité et opposition s'accordent pour ne pas débaptiser l'existant. Le maire propose aussi qu'un espace public porte le nom de Ginette Kolinka, rescapée d'Auschwitz morte à 101 ans. Le lieu reste à choisir.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #Yonnais #GinetteKolinka #Mémoire #ConseilMunicipal",
-  "texte_facebook": "🏷️ Noms des rues : une commission à La Roche-sur-Yon, et un lieu pour Ginette Kolinka\n\nLa Ville se dote d'une commission chargée de choisir les noms des voies et des places. Elle naît d'un débat sur un nom de parc et sur la place de Napoléon et de Joséphine dans les noms de lieux, soulevé par un collectif féministe. Majorité et opposition sont d'accord pour ne pas débaptiser les lieux existants.\n\nLe maire, Romain Bossis, a par ailleurs proposé qu'un espace public porte le nom de Ginette Kolinka, rescapée d'Auschwitz-Birkenau, morte à 101 ans et honorée par un hommage national le 17 décembre. Le lieu n'est pas encore désigné ; la décision passera par le conseil municipal.\n\nSource : Ouest-France, Journal du Pays Yonnais.",
+  "article": "**À La Roche-sur-Yon, le choix des noms de rues et de places revient au premier plan. Fin novembre, le collectif féministe les Rosies a demandé de débaptiser le jardin Joséphine-de-Beauharnais. Cette semaine, le maire, Romain Bossis, a proposé de donner le nom de Ginette Kolinka à un espace public. La commission chargée des dénominations aura à examiner ces questions.**\n\n## La demande des Rosies\n\nLe 25 novembre, le collectif les Rosies s'est mobilisé pour demander que le jardin Joséphine-de-Beauharnais change de nom. Il réclame aussi le retrait de la représentation de Napoléon gravée sur la porte de la salle des mariages de l'hôtel de ville.\n\nLa demande a fait réagir les groupes d'opposition au conseil municipal. Freddy Roy y voit une forme de « cancel culture ». Maximilien Schnel, élu du groupe de droite et du centre, met en garde contre une « purification commémorative ».\n\n## Pas de débaptisation\n\nD'après le Journal du Pays Yonnais, majorité et opposition s'accordent sur un point : ne pas débaptiser les lieux qui portent déjà un nom. La commission chargée des noms des rues et des places travaillera donc sur les nouvelles dénominations. La question est sensible dans une ville fondée par Napoléon en 1804.\n\n## Un lieu pour Ginette Kolinka\n\nGinette Kolinka est morte début décembre à l'âge de 101 ans. Déportée en 1944, rescapée d'Auschwitz-Birkenau, elle a témoigné pendant des décennies, notamment devant des élèves. Un hommage national lui a été rendu le 17 décembre.\n\nLe maire de La Roche-sur-Yon a proposé dans la foulée qu'un espace public de la ville porte son nom. Le lieu choisi n'a pas encore été annoncé.\n\n## Ce qui va se passer\n\nLe nom d'une voie ou d'une place est fixé par une délibération du conseil municipal. La proposition concernant Ginette Kolinka devra donc y être présentée, après examen par la commission. L'Écho du Pentagone suivra le choix du lieu et le calendrier.",
+  "legende_instagram": "🏷️ Qui choisit le nom des rues à La Roche-sur-Yon ?\n\nFin novembre, le collectif féministe les Rosies a demandé de débaptiser le jardin Joséphine-de-Beauharnais. Les oppositions ont protesté, et majorité comme opposition disent ne pas vouloir renommer les lieux existants. Cette semaine, le maire a proposé qu'un espace public porte le nom de Ginette Kolinka, rescapée d'Auschwitz morte à 101 ans. La commission des noms de rues aura à se prononcer.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #Yonnais #GinetteKolinka #Napoléon #ConseilMunicipal",
+  "texte_facebook": "🏷️ Noms des rues : des Rosies à Ginette Kolinka\n\nLe 25 novembre, le collectif féministe les Rosies a demandé de débaptiser le jardin Joséphine-de-Beauharnais et de retirer la représentation de Napoléon gravée sur la porte de la salle des mariages. Les groupes d'opposition ont critiqué la démarche. Selon le Journal du Pays Yonnais, majorité et opposition s'accordent pour ne pas renommer les lieux existants.\n\nLe maire, Romain Bossis, a par ailleurs proposé qu'un espace public porte le nom de Ginette Kolinka, rescapée d'Auschwitz-Birkenau, morte à 101 ans et honorée par un hommage national le 17 décembre. Le lieu n'est pas encore désigné. La commission des noms de rues examinera la proposition avant le vote du conseil municipal.\n\nSource : Ouest-France, Journal du Pays Yonnais.",
   "carrousel": [
-   {"titre": "Une commission des noms", "texte": "La Ville crée une commission chargée de choisir les noms des rues et des places."},
-   {"titre": "D'où ça vient", "texte": "Un débat sur un nom de parc et sur la place de Napoléon et Joséphine, soulevé par un collectif féministe."},
-   {"titre": "Pas de débaptisation", "texte": "Majorité et opposition s'accordent pour ne pas renommer les lieux existants."},
-   {"titre": "Ginette Kolinka", "texte": "Le maire propose qu'un espace public porte le nom de la rescapée d'Auschwitz, morte à 101 ans. Lieu à choisir."}
+   {
+    "titre": "La demande des Rosies",
+    "texte": "Le 25 novembre, le collectif féministe a demandé de débaptiser le jardin Joséphine-de-Beauharnais."
+   },
+   {
+    "titre": "Les oppositions réagissent",
+    "texte": "Freddy Roy parle de « cancel culture », Maximilien Schnel de « purification commémorative »."
+   },
+   {
+    "titre": "Pas de débaptisation",
+    "texte": "Majorité et opposition s'accordent pour ne pas renommer les lieux existants."
+   },
+   {
+    "titre": "Ginette Kolinka",
+    "texte": "Le maire propose qu'un espace public porte le nom de la rescapée d'Auschwitz, morte à 101 ans. Lieu à choisir."
+   }
   ],
   "reel": [
    "Qui choisit le nom des rues ?",
-   "La Roche-sur-Yon crée une commission.",
-   "Pas question de débaptiser l'existant.",
+   "Les Rosies visent le jardin Joséphine.",
+   "Pas question de débaptiser, disent les élus.",
    "Le maire propose un lieu Ginette Kolinka.",
    "Rescapée d'Auschwitz, morte à 101 ans.",
-   "Le lieu reste à choisir en conseil."
+   "La commission et le conseil trancheront."
   ],
-  "video": {"style": "info", "sujet": ["NOMS DES", "RUES"], "kickers": ["COMMISSION", "LA ROCHE-SUR-YON", "PAS DE DÉBAPTISATION", "GINETTE KOLINKA", "HOMMAGE", "CONSEIL MUNICIPAL"]}
+  "video": {
+   "style": "info",
+   "sujet": [
+    "NOMS DES",
+    "RUES"
+   ],
+   "kickers": [
+    "LES ROSIES",
+    "JARDIN JOSÉPHINE",
+    "PAS DE DÉBAPTISATION",
+    "GINETTE KOLINKA",
+    "COMMISSION",
+    "CONSEIL MUNICIPAL"
+   ]
+  }
  }
 ]
