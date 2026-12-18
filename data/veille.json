@@ -1,5 +1,35 @@
 [
  {
+  "id": "64fe13793164",
+  "date": "2026-12-18 08:30",
+  "source": "Google News — communes de l'agglo",
+  "type": "presse",
+  "titre": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond »",
+  "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQ0V3cVNkMmhzNVYtNFNqWlZwQ2MtMVBXcnZuTXVZRHlvX3NWYzBvenNyZ2s4QjZCQ0pnMFd6V2FIZ1ItR0ZNWjlFTkJlbXNOMVU0M2xlYms0OERubHpGSWh1bml3S2VLaW5FYnk2ZVBobFQ4bU95YzRmMm92MTFwYVZoSVdkYnhWVG9hWXVJMDFVamZQMDNRcmFWUktqQ0htdS11dmRIa0p3a0U1bmNVSXluQzFnUkRMN0V5RC12cHBUeUhtbDFRQmtGSTdvdTZqc0dXYVplbGUxU1FCdXpRbTg1dUwteTdxZnM1d3dhX3NpMEphS1ljVDQ1QjF2Z3VueE00VmE2TGhnX0VuQ1Z0OU5zX3BPV3lTZ3c?oc=5",
+  "pdf": "",
+  "résumé": "« Une ville calme, près de La Roche ». À Mouilleron-le-Captif, plus forte croissance démographique de l’Agglo, on grandit « en rond » &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "a2cebc1f0acb",
+  "date": "2026-12-18 08:18",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Romain Bossis propose de nommer un espace public au nom de Ginette Kolinka, suite à l’hommage national",
+  "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOUlsZHEwZzhKMnliZ0MwTnNOZWt4cnI1aEYteENQQWVLNmtkSHBWb2FTcHRsTk5IamVNVXBTbWVGeU95YTJ6a3NnMkRmRnVKZW1XWExnYUFoVnZnUjh4ajBjbXlVRW9keS04eEFFaDluRldwekJZY2lORXoxODlSLWNPYlFyTEhMVGhiZVpmbTk0Tk8yekF0SFJmWGx3QUpaUDNqZXdiTEdZLUpzbzlnZUM0RUs2MFJxUGxSV29WdWI5Qm80SUUxMTJUbVVzaFVJZXFQTUM3eV9LNEgzMXpGaDhRNWxzN2VCVU9KbVhCbWd5YVRuUDZMOVV4NlRaSU0?oc=5",
+  "pdf": "",
+  "résumé": "Romain Bossis propose de nommer un espace public au nom de Ginette Kolinka, suite à l’hommage national &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "743d47d71f33",
+  "date": "2026-12-18 08:18",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "Romain Bossis propose de nommer un espace public au nom de Ginette Kolinka, suite à l’hommage national",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/romain-bossis-propose-de-nommer-un-espace-public-au-nom-de-ginette-kolinka-suite-a-lhommage-national_65196589.html",
+  "pdf": "",
+  "résumé": "Le maire de La Roche-sur-Yon propose que la Ville nomme un espace public au nom de cette déportée juive survivante d’Auschwitz, en reconnaissance de son engagement pour la mémoire."
+ },
+ {
   "id": "65ca43c375f3",
   "date": "2026-12-18 07:59",
   "source": "Google News — La Roche-sur-Yon",
@@ -410,6 +440,16 @@
   "résumé": "Volley-ball &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "35cd875e240f",
+  "date": "2026-12-18 05:02",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Des guirlandes sur les voitures, camions et motos : a-t-on le droit de rouler en mode sapin de Noël ?",
+  "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0NNWkpqbzgtc1lpNF9QbEVOR3FaMDVscTkxU2JDMXZodGJjamNLUVFqUDk5TnNlSDdYR09sV0I1a2ZSUm1qWmg5NHUydG16R2pvQTlVSVRjeFdUQWEtWE5fNmZ2dndycGlnMTg1MUJQZktUaXlUa1F0NW83M1VIOWpBcVh1UjRoWHMtZG9KZGp6dlgySzZaOHc1VHFueXpEeTM3MkswXzZTYzd1blpDRXViT3A5cFdQQUVQXzZmQ3NvNXozMTI0T0NYTHkxZjg?oc=5",
+  "pdf": "",
+  "résumé": "Des guirlandes sur les voitures, camions et motos : a-t-on le droit de rouler en mode sapin de Noël ? &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "c37bff1bc91e",
   "date": "2026-12-18 05:00",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -698,6 +738,16 @@
   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNODh0dmdNb0JyR09KN3R5ZEdGZ184ck80MTVQNm1SZU9QS2FScV9rLTdpRVRUU1JRbU56Qkl0UDQ3dGVSbjVxWWV6dmh3RHdEdVZEMFJpSnZsanhibFkzZnplcmptYTk3R09PckRHdEg1dUJXWF9uSnVlWUFYWmFFUzBKZG1qWE1uMzljZzE1akVzaGxCZ2Mzdko3ZDBjV0dkeG1oNWlFLVBpd3pPSkgtdTJlbjN3MXhMa1pjdWtJYmxkRW1HTTRDeGNkS18yUk1nUlQwTmhzNkVIOVBiOHlZdW53c0FaWHNiWEdtMTdEd3JvZjRNUENPVW1HbG5lZDk5U01xekdDUExIVFY3TUJBX0JQcERuQjA?oc=5",
   "pdf": "",
   "résumé": "Le maire de La Roche-sur-Yon propose de nommer un espace public en hommage à Ginette Kolinka, suite à l’hommage national &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "3cf234948ab5",
+  "date": "2026-12-17 19:28",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Une super lune froide s'invite pour le réveillon de Noël : voici ce qu'elle nous réserve",
+  "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU2ZQaEg4cFcxYzNSMU1ib3U3NmQwR3ZqVHpSZ2MxU2psVHlnM3N4VkRPOVhkNWFOQ285UHRKRlVHUm1TZVFmWmw4aXhWZWZ3UzI0VlhqM2lXYlBIakFVbE1Id29oSEh6OWYzakNpMjBPT2V0LThVZWJVbmJvT3ZHcy1QQWJJRzRVdUxSbHQ3dU9BaGRTVXpLNFlfZEJaQXBGUUJIUW9jYTlCOGNQYndJMy1zUkdYMFFFR3Fza1owcnNfdHpvb0JJQVNCUG10dU80UTZz?oc=5",
+  "pdf": "",
+  "résumé": "Une super lune froide s'invite pour le réveillon de Noël : voici ce qu'elle nous réserve &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "7f7ff071a78e",
@@ -1890,6 +1940,16 @@
   "résumé": "\"Un pied de nez à l'IA\" : un cinéma de Vendée fait un buzz mondial avec son affiche artisanale du film Dune &nbsp;&nbsp; Actu.fr"
  },
  {
+  "id": "96d69be51267",
+  "date": "2026-12-17 10:49",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "\"On ne lâche rien\" : recadré par l'Arcom, Julien Courbet assure être toujours \"du côté des victimes\"",
+  "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMVlYZWJGS3JldVhUY19ucTBqWDJSa3FwNkk0UEZrRGtKRXBERFZodTJiY3lLSFdFd1RncGo1VlhCdVpMeTZCQWVyWjQtTkNEZm4yRHNqVExqbE1mOW9jZG1qalMwalQ3WlJWM1Qzek9QNEYwLUtpbTdMR01ZVEpOaTF4SjFWbjFXdTJ3Zm95VFRIWTlBTXBuTjBjTktQUXVuNEZOd1hPRDFIeTlsLTJhN0RyOVNWa2NRVGtJN1BwWVRPQ0VDQ29zaG0wNXMwb2RWTmE3T0l3?oc=5",
+  "pdf": "",
+  "résumé": "\"On ne lâche rien\" : recadré par l'Arcom, Julien Courbet assure être toujours \"du côté des victimes\" &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "682974032041",
   "date": "2026-12-17 10:35",
   "source": "Google News — La Roche-sur-Yon",
@@ -2118,6 +2178,16 @@
   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcjR2OXBGVk9CNjVnQVUyS01pdTM0dXkwcVFScUZvM1ViZGhXOUc4TUVsMUhXS1lDTlUwNlNYYzQ2Vm1sUHZFS0JjNXFNR093ODVRR2RuMzI4ZUp0R0lkcEFmZkN5VDlTMXlPcVZMbmlaQ1hDNkJTdzZZbGdvZXJSLVl6RzBBYnFmWDFzN0RINUpfczh0a0dqOTlGUW1QYXZUZXVVSTdvdW9fR050amFqVWkwZDFET2cxdkdPQ185aGczb2VlemptemxCUjg3cDRFLU5oUDc0TFY5cmJMMmZ3QVFrZlFReFhFeC02bU5jQkQtT29Dc3I5a2lGRHpkS2xLMHB0LV9KU3JQczlQdTN4cHdtVkwyUQ?oc=5",
   "pdf": "",
   "résumé": "Des R4 et des R5 électriques : 12 nouveaux véhicules à louer à la journée dans ces communes de la Sarthe &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "58e16d8d0389",
+  "date": "2026-12-17 07:41",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "IBAN, mails ou encore dépenses : une cyberattaque a frappé une filiale du Crédit Agricole, 400 000 personnes volées",
+  "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdmhkS2pjaVFRSWhmREJ0ZWFiblJaZnAwck9FT1R1a3FfR01LWkFfMnRscFFLbjExU3EwX0ZLdDItVzU2cmZGQk03REdsb2Z5VHB1U09XVE96UU5aZE00XzRKYXdCei1jT1RfVThDbW1aRDY4VjhMNnRUQzhfd1RXeXQtQUlEWS00TTRPTDZPcjlsMVdsOVVDS0wyQ29ESVFERXkxaFFHVnZzenRjRHZDZHhKeEUyMnF4UVlQSnhsS2RCdTY4eTBhQnJReUotY0V0WTN4S3pSNEw1eTE4RnNoVS1PZ2ZKdDAxS1pxWkVNRl81NlFI?oc=5",
+  "pdf": "",
+  "résumé": "IBAN, mails ou encore dépenses : une cyberattaque a frappé une filiale du Crédit Agricole, 400 000 personnes volées &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "0a07de0346e4",
@@ -4138,6 +4208,16 @@
   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclFSQlUxNzdObll6X0d0Mzk2V2dqREVBNXl6VVRhSUlNRlJjNm5ucVVob2tDRWY5OW41VWJwYjdieWNHLTNaM20zNjVPeE5mWEcwTUFBSzh3ek9RVU0tU2dpR0o0NWFVZVBlNmszRmpEUlFRbTd1LXlaQlN6OVQzelgwMjMzODNiYUVXYnZadFNrOWVWbklvWjVRNk9RR3kwRk1tLXhHNW5XRUg5WnFpRWxtb2R1blk?oc=5",
   "pdf": "",
   "résumé": "MOUILLERON LE CAPTIF - AIZENAY FRANCE &nbsp;&nbsp; Score'n'co"
+ },
+ {
+  "id": "37ea0267266b",
+  "date": "2026-12-16 07:50",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "\"L'Amour est dans le pré\" est (déjà) bientôt de retour sur M6 : on sait quand est diffusé le début de la saison 22",
+  "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS3NMSnV6cUF1WE83QUVMdngyTUhxVVBiTEpsMmV1akE4T095cEd1ZkEwVy1QM2tESU1xN1p3OVJibXA0V29JdFlKRmRxcUNvbE1QMlNJcGM3bHBkOVRHZjdvMzFVcTNoM0gyMzV0ZzdEcU90ZVhpTnpVaGc4S2RDRFhTdVB0WWpqWDdLNDRxWXhmMVB6ZEJZYUQxZVZ0WEx3YzBKOUVRVlZUTUxkekFqTHpzYUZWWlRHUFE0eGRTMThvMGFmMUxfaUFoRXVXWkF3eDdDWEprT3JvbUdMWDloYTJEbkthaHVBWlE?oc=5",
+  "pdf": "",
+  "résumé": "\"L'Amour est dans le pré\" est (déjà) bientôt de retour sur M6 : on sait quand est diffusé le début de la saison 22 &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "9c8662b345aa",
