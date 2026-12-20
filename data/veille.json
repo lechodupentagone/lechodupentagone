@@ -1,5 +1,35 @@
 [
  {
+  "id": "b31a2729c705",
+  "date": "2026-12-20 10:23",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Match USNC du week-end",
+  "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOa0wyMEgtTUREZ1lGWnpUeG5iQzY0cXBRM3p6T0p3X01HV0xicVJIWTNFbjRoX1lJbFJrWXR2VUZWcmxrbzU1WkNQZ0pCTFFNUVNFUnoxaG91OUJMZEJSMkVEM0cxN1pnTUprWTJTUzh0cHBQb25qTUNRcUhIVXBUa1BFWS1mSVdiUC1TWEN1MTlKeG41d0Z6LVVuaHFvNFpxVjVuMWRlQ0lhSTVvSDg0ZXZubGhhdkdBMGIwR1RzeGJzdUIzcFlLeVp0R2FpdmxBVHRtUjlrN0xKYjFZeHNQS0x2X1Bwa2RVZU1KNnljc1Q3WHM?oc=5",
+  "pdf": "",
+  "résumé": "Match USNC du week-end &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "10ffd84d9aa3",
+  "date": "2026-12-20 10:06",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Thé dansant",
+  "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWx2cWtCTHdldXNxVWUwNms0Y2RxOWhGU250eVdqYTZqSDdaTGRoTjQyNE0yMHZWTHRWWHJWWGd3RXA5VUNUWmlrZkd3eVVyWGoxR1F4djVseHNrUmlGTkVPLUZjRWU3dkVoMDdaT3BYUUhQUmR3dExVUGY4VW9uZDVlQ0Y2S0EwNmJUN2VZZ3IxMElVSFMwVXlJYll0ZnZyRjlfWThZbGlBTWRGMXhtT05UcE10Ry1wVVNKMno0aXE3cjFQdVdBVVRJdWhYZU1pdmJlSXdwV01sajRNYXlTOEh3?oc=5",
+  "pdf": "",
+  "résumé": "Thé dansant &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "cd71a18f861c",
+  "date": "2026-12-20 09:53",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Pays de la Loire : la pluie pourrait bien s'inviter pour Noël",
+  "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZG9fcUZRRHFBVEJYdTQ2a1BaeTAzVWhoQ1Nxc0hrOGl5blJxa3hUcHRpdTlnQ2UyWXJxMUREZlV0UTY4Q1BiYlhBY3VaWXpVY0daSi12QldGY1ZzMUJzWnFGdFBjV3BjSFl4azVmSVoyQzdDXy1BYnh3bmp0eHNKYU8yY2VsYUxWWkJIZHpZMjhGaWoyMllUWWVUSDRfWmQ5MmdDUkVDZUdFdzEtQ3c?oc=5",
+  "pdf": "",
+  "résumé": "Pays de la Loire : la pluie pourrait bien s'inviter pour Noël &nbsp;&nbsp; Météocity"
+ },
+ {
   "id": "6d826c67a36b",
   "date": "2026-12-20 08:38",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -618,6 +648,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNajRhbXhZRU5tT2YyVUJ5aERHbzI1LV9RWkFsX3NXLXdJZm02RXNPLURXOUtUSDU1cTVOSzhQU1ZWWm1xTVVvWklNUkVmNmJzTWRRVHVhLUhnUnhTVlhmdTF0cWxCcHpjTlF0OWhsbXl2Y3UzQ0RiZEprY2ZMYTdRRnNvT0VMbXZnRW5QUVhtNWtDZzA0amxNeDRjVk9CQjFKTmxET1o4ZnRVODNESDNveDlObnp2OGlDaXU3UFRHSWpVWVFPcGZvV1N4c3pTNk4zZ1R0R0pfVlZoeWViTzc3ZWRQbw?oc=5",
   "pdf": "",
   "résumé": "73 000 manifestants, 662 interpellations : le bilan de l'acte X des manifestations contre la vie chère &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "283a91b6b3f7",
+  "date": "2026-12-19 18:28",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "LA ROCHE SUR YON VHB 2 - POUZAUGES VHB en direct",
+  "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTlhaelgtdjdFX2RrNm5MckVSNjFaS3FNS3dTcldGaDFGdm03QU5rSHFSZlRFMG1nY3hPOXlBbVV4ZDMwaGpBTVpWeWo4TlBpRUN0RWdyVmpZSHRXOFhsSkUzWm83a1NnRVNsTVZwVTZrckd5UjVqREhWOWhqeDI3R3haRkZxNWQzMHZkcklKNnZTRjVQUHR0LUxKNmxtTC1QczBLWUFQVVhUZkk4OFQzdTZZRUxDMjBaVURBby1wdVlhUQ?oc=5",
+  "pdf": "",
+  "résumé": "LA ROCHE SUR YON VHB 2 - POUZAUGES VHB en direct &nbsp;&nbsp; Ouest-France"
  },
  {
   "id": "c3787492f250",
@@ -2978,6 +3018,16 @@
   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdTdjakVhdlRGVW1VM2k2YWhGWWRkcnFrYlJGbmctWi1QZDhTdEpCOWtPUUtqZTBETGhoQUtxVERjTUVpNjIwUmNkN0JTZHpqZDdUdGpxUzI5OGNtQlZ1cmlPVEthdTRpVThxT0hJWnhXYjljR3U2TjQxbzhSb2RKTUZiUHRXQXZiZzM5WmVrTDZGTm5RemstUDFzYkZsY2J3enZPZWtKMzF2WkdiXzNqSm5Tb3k3X2tvVW1aNlpkSFBSdXRHMnfSAcsBQVVfeXFMTmFKME44d2lHbDluQ2xPTS1la0Y0dFFaaWdpUWRvTjlXejZ3UHdEdTZBS0k4TG42ajdGamdEb1NFQjFfY1dfVzY1Vk1qLTRKWHM1OEtPTkRUZUhLNE1MdUNheDZHdEVMZWk2ZThneFllcUNaczFkR1A4TWVwUUR6b2FGc2tseXJ3V1Y5eXB6RG1tcGJlejBiVF93S1dNMWpjMUY1VjNZZnpmSmpZQV9mTE5VQ2hHVmFDMDVXdlIxWDh3aDUwTy1vX2ZiLUk?oc=5",
   "pdf": "",
   "résumé": "Le maire de La Roche-sur-Yon propose de donner le nom de Ginette Kolinka à un espace public &nbsp;&nbsp; Angers Info"
+ },
+ {
+  "id": "8c850736caaf",
+  "date": "2026-12-18 09:34",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "L’installation de deux stations de vélos électriques à l’étude au Légué et dans le centre de Plérin",
+  "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdEc3d2NzODVHWnFhRDJkc3BybVdDbXpMM1VLNVF5N2p5SXVRWWNOMUxBcjRQbExuT25KREl6ZUJYZEpkaUdVM3ppR050YXZ4SlNKTVBwTW1zaDA1bGstWkpuOWdLaDlwY3lxSHAzRjJObG1FeWpvTGF1RE41NTZTeXRhX29oalRJX0RhSHpiZ0RSR0pLcG1GX2pJUk0zdWI0cHVDSzA3WjI2Z1FmQnUwYXo2aGl4djdoRzJlalhUa1pYYmFLYWU4NVZnQXRnRGY4R1hzczAxN2ZJcWdNV0h0TEo0cjhuYjdEdmlKdkJpaDBGeU81cVd6cFZRLXMtX3dRdVR4dGZaZVFaYmx0U0lDRWs2VWMzdw?oc=5",
+  "pdf": "",
+  "résumé": "L’installation de deux stations de vélos électriques à l’étude au Légué et dans le centre de Plérin &nbsp;&nbsp; Ouest-France"
  },
  {
   "id": "a947ed0b56c6",
