@@ -1,5 +1,85 @@
 [
  {
+  "id": "3cb418b943dd",
+  "date": "2026-12-21 10:06",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Changer l'eau des fleurs",
+  "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaUtGWkc5cUppMVEtV2I1Tkw1NTVGV0ZWY3kzWXpmUjJiSG1tMmhiV3BVamY0dk1CbWg5OWo0T2JEUDc2R1lvRFM5MVI3ZE8zT0RWeEJtSXhyWXpwdHF0b05Zb0Z0bjhDWDVlZV94X3hnQXplQ0ZCMlRFb0tVWDM3ZlJwREJDTko0dGZjamQxYWllRU1fcTRUanRiUlJJOHJZYmh6c1VkWl9rM291OV9nbXRPWGdBb2VIR1lyb19heWxpSDV1SUZLOFF0N3VZUXFEOU85bE1yWVhVYXFnenNaTVNTOG9UNDJuYlB0SXRrcVFMQQ?oc=5",
+  "pdf": "",
+  "résumé": "Changer l'eau des fleurs &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "37b98aed5374",
+  "date": "2026-12-21 09:48",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Trio Osmonde",
+  "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUHduTWI4aVlVRGZiRWxuQzRWZFNjd21sUDRKcjR5ZURFS0EwQXJxYV82TjNlcUVtc1ZnS1dlODZURU91cWwyWlNuYjlfVEtnN2hZTkJWVTA4XzZMdWJEZ1M1U3RLNm5xcmlVVW52WFp6YzZ0cmE3aE5vNWE1cFpVaF9qSEtFRVRnOTR1NURYZk5Mek8tRnpfcFowbWZhWmtMLWoyTnd2NHhjMU5zZVplZmdfb3RwaXZVdk9WYkdzdDRZV09kNVB0b2IxVkVhSFZGTDRHX1NQTE9pSW84czZmVGRTeXY3dkhiZ3UwY2diYTB2QjA?oc=5",
+  "pdf": "",
+  "résumé": "Trio Osmonde &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "fa3160c784b5",
+  "date": "2026-12-21 09:24",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Alcooliques anonymes",
+  "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONUdyNi0wNnlldFZ0enpFb3pHN2pEcmlpLXhEeHQyTC10elBHaEhqMGdxeERGVWJ5VXllVVg0SmlVOVNiZzFlUDJ5S2NxRVRRMTJIZVRYam9JWlhMb3hQdHhiT0Rrc2JXeFRaOWtJbFVobU5RV0xnVmpSdVhRSUxnY0NDTWxUcTFIQ29MelVHRFlUbGhRbWxfNE5pVU9zUG9hQk40UFJ5cVY2M09sZVllZ2VNbXlVT0FveXQtamZXb3pxbXBDblBFOVhTaVkzY0NkU3JOWHRPdnRUQ2F3ckJpS0ljMFN6OTNLRlRaQmNZRDdBWlc2cHlCb3hYNDlDR1VaWkwxRg?oc=5",
+  "pdf": "",
+  "résumé": "Alcooliques anonymes &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "5fc35f4bf4cc",
+  "date": "2026-12-21 09:24",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Bain des Manchots",
+  "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMlN1bmJaSXpEbzJSdndxR2FqQmVUS1BKRk96TDNQTXBLaDZZRFdVbjNGYlNfMlF0ZkxkaE5nMkoybnYzQ2NON3lsVEVpbHVla1IwV3BoQzZtcGE0X0RsenROS0FSMWVmR2RLWUZJZXQ5dmVqcTVXQzRZdW1YamZIbllOMlBudHFqaVM0WGxBRVhKeGo0V0dHdTlSaHBaQVVqTjh5cjh2QTdhTUlJeUwzSG5kU0lDdU5xVmxjNTVpd2xLdUJTUUJxUUtadmMzMVFELTZYWlBUUWs4NDUx?oc=5",
+  "pdf": "",
+  "résumé": "Bain des Manchots &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "09fd2b398ca0",
+  "date": "2026-12-21 09:14",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Les services publics adaptent leurs horaires pendant la trêve des confiseurs à La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTmxjdFJzblQzWXFXSXl3QU5zRXdtdE00bG04NmFYUFIwbU44RElEdEZvMWtheUN3RGZyNFdUQ2lsdUtmcHpsb2tzdENBZDVzLUxkUVkwTTlpNFdjTUdMTWNtODhESnFTamR0OW9LUzl4QTllUGp4c1pBYjhyZ29ZaDg4WUN5aVlTZ3BneEdaeFlfM2xhWGVBR1o3TlIxc2xZWFNGcTN5UFRrQnVBZ3FIT1V2Q09TbU44RUx4a1RzTndYbW1VeTViZzhxNm9nSUcwdW5VTllPMTVfQTFvekhSWkpjSldIRGJJX3NHMXhHSDNwcWthd0thYw?oc=5",
+  "pdf": "",
+  "résumé": "Les services publics adaptent leurs horaires pendant la trêve des confiseurs à La Roche-sur-Yon &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "6a60b042a093",
+  "date": "2026-12-21 09:14",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "Les services publics adaptent leurs horaires pendant la trêve des confiseurs à La Roche-sur-Yon",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/les-services-publics-adaptent-leurs-horaires-pendant-la-treve-des-confiseurs-a-la-roche-sur-yon_65205364.html",
+  "pdf": "",
+  "résumé": "Pendant les fêtes de fin d'année, la Ville et l'Agglomération de La Roche-sur-Yon adaptent les horaires d'accueil de leurs services au public. Voici ce qui change."
+ },
+ {
+  "id": "9ccd32a2d432",
+  "date": "2026-12-21 09:10",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Les Férélais de la fin du XIXe siècle à la Première Guerre",
+  "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxOUFF1enRoZHlBS1N0N2Ewa1pjb1NWVEk5c0dybDJENk0ydXh3S0s3NEpFV21jNVFHajVocld4NXI2WWRFTm80bm9BRlNndnZFbmxhSFlpLVFqOVc1ZF9PLXBiZ1BhaVo4TlUybUJPdEpELS1uN2JrWThROUs1Qy1OTEdxeU9wajJUQTlqSGw3NGdZRmxIeWNIREZEQXRFdklSWXFBdWdXWjZZNUpqcE9Ed2FPc2s2NU4yRkN1MWt3RHg4NW1icmNlN0tmMTVZODNJZnJEbnhpNHRnQ0ZXNWpVNGFncWZqX3NrLW1XUmNfemV1cXQ3MzNxSVd5SldvTzYzeGVzaWRsMXViSUF4VVpJcFFFTTdPZ240bWpyV093?oc=5",
+  "pdf": "",
+  "résumé": "Les Férélais de la fin du XIXe siècle à la Première Guerre &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "20ae5bdc1611",
+  "date": "2026-12-21 09:10",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Fresque collective",
+  "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWlOX0VZdlE0OXBvN2N5X2FNcnRoZGNzMXZFODY0THc0RTRQc0NIUTdoOWN3UzRaY0UyVnRtM1JyWkNtV0JzX2kwdkstSzNBSWxYM2RUZVhZeHRlaVozWFgwTnlyXy16SHFLbGdBRFZqVFdTYWFBMG5Fck03RTFDNjJpSlVsS0lTTWVKdzdzbDBSMlpUX21vVWRkVEFCdWtDMFNwTWJHcVN2NDZaTVFrM1NLTnI5Nmx4bmpwaHRGdTJGSTE4UFhKVHZUNnZiWUdZcmtVczhrcDJweTdIRnBnejRrQ05vckpCVVFKUENaNDZZeWdOX3d3TngzUEo?oc=5",
+  "pdf": "",
+  "résumé": "Fresque collective &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "b4f27a04f169",
   "date": "2026-12-21 09:09",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -8,6 +88,26 @@
   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNblBhMEptQmhyUzJqRDZTSGN2SWFhS3laYkdRcWFSZHJGdndxbTFpcnZuM0xTYnRXRmJGWENUcVNPWVRxbW1KMXhCWG1ISUJBQVpxblZJTm15X2FPZlNZUlJEZnNJVTVEcUJGcURHZW1wSW9HMUUxSW9PMktDSHhyMXlRbnNQMVZOd0hGY3czWU1oYXpreTRpOWFXMmkzUGFtcktvRC1Oa1RRd19GYlcxeHRDQXVqazI2cGdxYTR2NUR4bXU1Z3c?oc=5",
   "pdf": "",
   "résumé": "Atout cœur, par la Compagnie du Pont d'ardoise &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "b975d6944bf5",
+  "date": "2026-12-21 09:09",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Réalité virtuelle",
+  "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdm1vQ3k2UlpGM1NPTGszOVhYQVUyYWRQSllMUHpvLUVPaDBsOFRDdV9nazNQY0cybU9tMlBONUdzU1h5SDVLLV9fd3JfMFl5aXAyZkx3NWw4V0wyR1ZoVmhhWWdiTHMya21ld0d3YmQxZXNJRGNHY3dXa3RxVlVRaGxHM0tKdFEwSWJsZ3VLU1ZVN1hCd0pvR0Uyc1NSLUI2MWp3MFY2QkdvV2hOZVNoamhETVNQYmFpVVNYUExkQ2VWR09xRnJYWjNqb1B3aDA4akxYSjQ3NEVNck8zWVMwZmREOGMxOEFVUW5XMTVYZXB3LUMxYjc2RF9rYw?oc=5",
+  "pdf": "",
+  "résumé": "Réalité virtuelle &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "246ae8831b23",
+  "date": "2026-12-21 09:09",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Amazing science-fiction",
+  "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVG11SEp4MkQ1MHZLVFgtTGFjYm9RSUNzRnFfTjM2RWpuMzZKWllaY3BjNHFFY3BkYlM2a2x1cDE0MFIxUWkxM2p3SnMxbGQ5bDJmWVpaMjlKRWphdzFvcVppLUI5REh5ZHdxM1liWndGSGxhNURsR0V1Q1lyczhJckh4alBvdWlIRzEzbk9haGpveW8xdkYzYVFBeDBET3VjZURaQk5oMnlLanduSDhDS1BfM2pXYUNNZEhBZTloOG5XeERhZFl6d01YYnVzbW1zRDN4ZHFsR19lTDNNUjY2Y1dqaVZmVUROQ0R5cUNLdFFDc3A0TVhtN2lPam1QQ28?oc=5",
+  "pdf": "",
+  "résumé": "Amazing science-fiction &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "19431e857d1e",
@@ -78,6 +178,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaklETTcxY19SY3BWV3BSUk5IV1BXZ0JTZDYyanlxNkJPbXYwNWRha3pkczF2U0tybVhDWVQxTWV3SnhJUEFsU0RXT0JaMlhORm95V1VacVBKbVRReHVQVFZXX2lXTHBPWWlrVzF2V2JiVklacXNIYnlyRWJic0lzZjJhTXpnVVJvYjlyRnFqV2pRQmNIeFhFMmd5UmZrOENtYnE4eUlJYmpXNUUwNVpWTmNkSmNHdloxSzJqU3ZJSWhIRTV6UDRhYVVnMUp3bmljQWxuWUdwVGlFcTNzSFRQS2hOcGhoTE50YXdQRmZyenJyVV82NnBmRnBPUUdMR2M?oc=5",
   "pdf": "",
   "résumé": "Malgré les campagnes de stérilisation, les chats errants sont un problème récurrent à La Roche-sur-Yon &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "fbe1d13719dd",
+  "date": "2026-12-21 07:43",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Ce crêpier du Vignoble nantais vient d'obtenir le titre de maître artisan",
+  "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeUVCak9YYlVKUUJES2tHM0prUE5Wajd1eHhaLXNhSGdzcUVMSTVUYXRXT2tBZWdaTjRwWXlBVG5DYnpLZnNncnBMQWNPc01vdkFpdzhQV2RLY2g4UFhIX0kwMmhUdFd0WVlwaDNUeGpvU2lNX0ZTbHFiSkJTMnJwYjRGYnNYSWxTaGVhR0ZxWjNXbzNKdll5OW40QXdfUkJ6dDRYZnRFLUk0dlJtcjh6UjY2dEFIMEJLaDV2cDN0TjJDRFU0Z3dLV0pWVzcybzJvWEhmU1lUazFVSWtX?oc=5",
+  "pdf": "",
+  "résumé": "Ce crêpier du Vignoble nantais vient d'obtenir le titre de maître artisan &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "ef99d7ad5e31",
@@ -668,6 +778,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckJIb3pTVGNySVB2djRNQW1KSjRRbmo3Nzg3MjVfWGlnY3pUT1Z2WXkyNGg3djVBVjJnLVRyZ2EzYWRvMjJJZDBQRGRnZVMzZ2d4anl3NXdqdEN3YjAtbXdYaXV6ZkEyOHNGbWxkbUs5dkx6NkxkSktEUkVyTnNodnlwLUpkVDlVSkZLVjN2X0dCRkdnUTBlaFdxSVlGR0pCN1F0LUd5R2dCX1MwZmF4OHhvdkdmb1JPNFdyNFF3TzhENjBVMk1BZExCa0JkTnc2Rld6QjJfbWhhQVdnb1Z1YmlvOFNuZnFQQ2RITG94LXgwaDdX?oc=5",
   "pdf": "",
   "résumé": "Épisode 4/5 · À la Roche-sur-Yon, les coupes de la région mettent la culture sous pression &nbsp;&nbsp; Radio France"
+ },
+ {
+  "id": "b1771c5a04e2",
+  "date": "2026-12-20 22:21",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "LA ROCHE SUR YON VHB 1 vs SL AUBIGNY MOUTIERS VHB",
+  "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSVdMdTFBaUpET2F3clVJcXJtbnJhV0tKYlhuVUs5cmJQUEtuVGpFSTJDaG4xb3VFTk5nRVM3bGdvZDEtSUtfUWk3T3JYS01CSUpuSGJMRU9fWFJBUmdfb1dsdk9QOGtNS3Rib2pvSVdreXlzck4xaHNLbHRTRWZEdFVTS0xNaUhwemxDQ01xbmtTSWZVQkYydnQ3T09uWjY4eUhlc2IzY1d1aVE0OHB1ZjZiMndEZlNCZ0E?oc=5",
+  "pdf": "",
+  "résumé": "LA ROCHE SUR YON VHB 1 vs SL AUBIGNY MOUTIERS VHB &nbsp;&nbsp; Fédération Française de Handball"
  },
  {
   "id": "5f6880a4ab14",
