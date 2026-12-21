@@ -1,5 +1,35 @@
 [
  {
+  "id": "5e509ea71ee6",
+  "date": "2026-12-21 14:37",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Le Tronchet. Un élan de solidarité festif pour les 40 ans du Téléthon",
+  "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcUM3dGlVTWllQmxxWElCLURNWm9IeHAzXzRmc1hfZmY2V3lRTUQwWU5ibkVJdTFfcHNOb0t2cUpmTEo1d1FPUzdCOHRGMFNTby1Zbmk5VVBKT0Q0V0VaWUlxSDdKNlRvTS1CY3ctWkxLOGlySFNBbVpDcU0wckxRNlExNnBVV2VjYXVndjVzNjJ3Mk5ybENWbUZzczlJenJZZTBvckdhRU9uNzN5QUZ6d2pXYk9QZUtvM0x0QXEzRjhYUGR2bWJZeV9tcWNxZDg5QnNSTm9VR1c1UC1KdEJjSjY4MmVFdkdQUFJ0Umstd08yMGFaaGktOHZOeThVRmVwZ2s4a0poQ2lrWDg?oc=5",
+  "pdf": "",
+  "résumé": "Le Tronchet. Un élan de solidarité festif pour les 40 ans du Téléthon &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "6a061cf6a9e3",
+  "date": "2026-12-21 14:28",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Le vilain petit canard",
+  "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbXhzX0xwUTl4VDY4d183M29oaVRqVk1Ea09JWUZWM2JpUU5XeTBMeVNzaS14MGtJOFhtMUFLUVMzMkFMdTJiekY4cW1Cd2ZZQVVXSy04QlBMV3BMNWxickt5aWMxNGpwVVdWOXdRRXRrdkRkTF9jTFRIUmNmNEN3V2FHTmJMMEx2NFdxV2Npb3dkU0FBazZQazEydVFKcFZMQy1XclhEOVJWbWxHalVSVW0ybWxQYUNsbnIyNUx5aFJKcHJvTl9JcC10VDVsV0swUmVJOGswaXhzUQ?oc=5",
+  "pdf": "",
+  "résumé": "Le vilain petit canard &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "b2abe5a181cf",
+  "date": "2026-12-21 14:14",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Un après-midi en anglais",
+  "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNazNQakFISFBVRHFWazFHT0V1SXNCR2lKamVPYlF2N1k0TmdCV3JUcHh4eHdCOVhsVDRlVjdmZWtKWEdDRmFOYklaNk1zRlFMbUJBVURZUnpLWmU3MzdEVDNMY21nRVQ3VlZJcUdsLUJhX2xNa2h0UWJZVE1tOTBXUEJBWDB6Yzg1OHRLM3ZHampNOW9QZHB2N2tEZUhXbTRtbDk5ZVVDd3N4dDVNMmlWTkthVklVcWVKWDVFdXZvZzUyMk5HSG1NT2VNNDFENUJFNldLNWVuUnloQ2UwSG9RdjFEdkRhWm1NV3ZwQW94VQ?oc=5",
+  "pdf": "",
+  "résumé": "Un après-midi en anglais &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "9bc913fd719f",
   "date": "2026-12-21 14:12",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -8,6 +38,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR2l2LTR2UDRnMm5VRzh5ODJtUzJrcEFfMWVhcldtSmZ4ckJOdjFWcGFwM3RCR2h4blRJczU2Sm8wejF4djdQbDhtc3VKSFo1bm02cUFZM3VzeVl6d3Flb29Td0lUSklvNXE5R2Q2S2lZUk8yVFNlUVRfVW5QUGx0cjN1QnN2VThEYTd2TEhpX2gxNmVqc1RGa2RRN2M3cUd0aldnQXBSS1pLWHp6R3huXzd0NnIteUY0VVlBaURDZlZ4MGRrbjdldUNQbFVXUllCemZJNXZ3?oc=5",
   "pdf": "",
   "résumé": "Linette, la poulette. &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "010fac821e38",
+  "date": "2026-12-21 14:12",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Bar, restaurant, réception, logement : un impressionnant bien immobilier mis en vente en Vendée à... 80 000 € !",
+  "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdklxX3BKbDZ3M09UdDVMb1l6WW9YQzJLNzRWdWpqWDR4UVdLM0xyRGFJakJhUmFXQmRLS1VwZFdlczRVNUt5Z0IxdWdZbzNlbzlueHk3QmYzcnQ4Q1hrYjFqakFhZTdZVmdWckFrVTJCeFdlSzhIQWxmOG50YUstR0tvR2xhMzVqaXBObDhSeElVTXBmSGx1ekFKTFlEbVBRQUphc29wLTctT2ZlSlJDNW54QUtXYjN0NEZUYkNDSFpzczREZWdNSE9DWVB2Uzd6bjdsU3hBMEVCMVByUlJoTEt3OVNTOXFGMjJMcFdBWGJJVmdSbkptNVR2cndScTJMendnOWZGQ1F6ZmtXSUE?oc=5",
+  "pdf": "",
+  "résumé": "Bar, restaurant, réception, logement : un impressionnant bien immobilier mis en vente en Vendée à... 80 000 € ! &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "9f0752c29fb8",
