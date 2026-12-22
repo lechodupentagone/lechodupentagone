@@ -1,5 +1,35 @@
 [
  {
+  "id": "f5e2a220f609",
+  "date": "2026-12-22 06:00",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Au marché des Halles de La Roche-sur-Yon, l'esprit des fêtes s'agite dès 5 h du matin",
+  "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeWVScW54dVJZS0JvcEsyQ3JQZjI4T2UzdnYxQWQ2RlRNUUFJT3JvaGxzNVlIa0VsREFUMTA4c3p1ckV6d28xT0hEbDgwSGY5UlVWN21vclFLbS1WZlVzNXpqVTR2Q09tcHRwV1ExNS1acTFkTk5wMjZlNkg5Mjkza2JmWlNYdlctQjVydGdfUVZPUkpTcmJLSFdVTmxTeS1ycUx4R1hnRUJEZU95REZzaG9yV045MkdpRHQ2R2V5TDgwYl82SDlJd1ZscUNvUmxqd3pLSWQtbFQzWE1BSlJPTEhnRlVEYnc?oc=5",
+  "pdf": "",
+  "résumé": "Au marché des Halles de La Roche-sur-Yon, l'esprit des fêtes s'agite dès 5 h du matin &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "f5e2a220f609",
+  "date": "2026-12-22 06:00",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Au marché des Halles de La Roche-sur-Yon, l'esprit des fêtes s'agite dès 5 h du matin",
+  "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeWVScW54dVJZS0JvcEsyQ3JQZjI4T2UzdnYxQWQ2RlRNUUFJT3JvaGxzNVlIa0VsREFUMTA4c3p1ckV6d28xT0hEbDgwSGY5UlVWN21vclFLbS1WZlVzNXpqVTR2Q09tcHRwV1ExNS1acTFkTk5wMjZlNkg5Mjkza2JmWlNYdlctQjVydGdfUVZPUkpTcmJLSFdVTmxTeS1ycUx4R1hnRUJEZU95REZzaG9yV045MkdpRHQ2R2V5TDgwYl82SDlJd1ZscUNvUmxqd3pLSWQtbFQzWE1BSlJPTEhnRlVEYnc?oc=5",
+  "pdf": "",
+  "résumé": "Au marché des Halles de La Roche-sur-Yon, l'esprit des fêtes s'agite dès 5 h du matin &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "38611e1ffb96",
+  "date": "2026-12-22 06:00",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "Au marché des Halles de La Roche-sur-Yon, l'esprit des fêtes s'agite dès 5 h du matin",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/au-marche-des-halles-de-la-roche-sur-yon-lesprit-des-fetes-sagite-des-5-h-du-matin_65206053.html",
+  "pdf": "",
+  "résumé": "Quand La Roche-sur-Yon dort encore, les commerçants des Halles s'affairent. À quinze jours des fêtes, les étals se garnissent et les clients commencent à se lâcher."
+ },
+ {
   "id": "9dc622ef72d8",
   "date": "2026-12-22 05:30",
   "source": "Google News — La Roche-sur-Yon",
@@ -38,6 +68,16 @@
   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQTFva3VhSDJOckVHd3RFZ05QV2dMaXl1RTFlRnRmajZPc0tlR3Z3aC1vdDhqYkh1VjFwWjZFNFBROXZBNUZuOER3LUROR3Y3QUlBZy1feVc4a2Fpa2t6SExMSGx3c09QSHdSM3lDTk9GdXE0RThuWFMzOG50VnBPVHF5cWRwOGgyeGt5UDhGbksxN3B2ZXlwRHFZZS1nUVJfQ2MtSUhXRXBvNGZ6Y0dfYmpucDV6WkU3UE81SEFzZy00VzNlVkppaG5CczAtU25FR1poYUthZWs3ZDZEM29KQkRoMlhPcnFwd1YyRkkxWENORGJfUDJDNGFuYVR3ZTNZ?oc=5",
   "pdf": "",
   "résumé": "Lactalis prend la première place dans la filière laitière d’Agri-éthique &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "8d4289c800be",
+  "date": "2026-12-22 05:23",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Atelier : Montage image",
+  "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ3VqYktiUGVHdGotRklIb1FNa0FQeEdDbTJyTHZtTWFlZ2k0T2pQN0Zqd3czajVIZkM5QWM5cGxnS2NkbVR4X2RrcE5kRWVKR0JESnVwRWp2UzNkZFNkcGdPOFRrS21DLWNlV0FoTmVETDB4Smc2cnhFS0xGU0xTZFFZX1k5b1hhWXBFck9xcHZwRVM5UmVobDgyekdZT0tiem9V?oc=5",
+  "pdf": "",
+  "résumé": "Atelier : Montage image &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "b3382ba201e8",
