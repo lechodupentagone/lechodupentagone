@@ -1,5 +1,75 @@
 [
  {
+  "id": "3c99fd5af569",
+  "date": "2026-12-22 11:26",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La Roche-sur-Yon : Un mapping participatif illumine le quartier de la Vigne-aux-Roses",
+  "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdlI0c0V4UlBFcWRQODZORjhzaXJSVnZQVmdXdzc5Vml5MXlfZ21oZENCX0RYc2l4U1NCRXl6LUNXdnB4SzlRWWdDXzVOWEJ6NHpEWmJNb1FzNEYzU1lxQmxmbEtJN3laVE8yZmh2Slh6ZVMxOWNvWGpiUTQ2dDdmc2JEYVpEeDdfRTh0ZUdNQjVSZEpRazZyNlN5ZllFSkFRSDBPYU1UclZyMncyVFE?oc=5",
+  "pdf": "",
+  "résumé": "La Roche-sur-Yon : Un mapping participatif illumine le quartier de la Vigne-aux-Roses &nbsp;&nbsp; TV Vendée"
+ },
+ {
+  "id": "fa2dd9430ec8",
+  "date": "2026-12-22 11:26",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La Roche-sur-Yon : Un colloque interrégional consacré aux infirmiers en pratique avancée",
+  "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSG8wYUc3RTl1R0Y1Yzl1T0o0clktNHVLdnRkZ3NpbXdwWjVjWDRPeDlaZzZoWENTb2IzeUFzSU9ybVBUdkdZY0dZM0g2dzljTlFqYW9ZcGFRM3dpb3o2TW9FTTFqX3BVVlZTQk0zZnhDSXV4eU81QWxXaUlWQ2pTWmZkQzZMZTRILThRaFpQVVJUdGtFZFZOWlFTVXYxOWRqZzlkTUVyWl9zR0NDeDZRdnV3?oc=5",
+  "pdf": "",
+  "résumé": "La Roche-sur-Yon : Un colloque interrégional consacré aux infirmiers en pratique avancée &nbsp;&nbsp; TV Vendée"
+ },
+ {
+  "id": "3f584bddbc6b",
+  "date": "2026-12-22 11:20",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "« La situation est grave » : comment les chasseurs vont faire face à l'invasion des sangliers en Loire-Atlantique",
+  "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRmdYd2ZZX1JQSkxBaWVUanhKSmdtQm8tTkhCOHNrNjdKbjlzQnVDLVhhUW9wYkhySGY2Si1mbk50MkVhMnJ0b2Zjd2xqb3JlamRCZnFPY21kaGdySWhnelpuYlJWVU9OcXN0MEJWVTJkdVFHSHh0MkpoVU5pWHo5ZEY4NVhZYUc3UWlXVkpNZTJLZXFaWEtlTnBXd280QmVwNFBtNWI4STlsUlRsLTBfRDd3azRXLVZSUGZyTDltR1gzWmpNaGxNM2VEdUh2Xzc0aHVzM19tcVFoUWsxOTlTV2Q1OENaOFppQ1VKUzN3?oc=5",
+  "pdf": "",
+  "résumé": "« La situation est grave » : comment les chasseurs vont faire face à l'invasion des sangliers en Loire-Atlantique &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "a31da301dd0d",
+  "date": "2026-12-22 11:15",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Ocea remporte le marché régional à 45,5 M€ pour bâtir deux navires rapides dédiés à la desserte de l'île d'Yeu",
+  "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUE5EX0J0OFl0dGFmbVVzUEllbTdKTGpQcERRV3J2VEktelpRUHQyV0g1SVZNTGtVc3FNaVFkZ2ZHMnp4ZkpLX3JIbU5NVlZVZ2VhMVg5QXN1d0ZNQnF0QUVsT1dsOGJjcDBVeGZudmxHNjQ4eFE4emZMY21FclJRYk5WcnhxcGFEd09HbExELXd4Rk5IQ0oyTHNLLUVINmxzbzl2OUo3ajFBWWtKX1A4R2hyRlFuNTBnblFsYk9haXZ6b0NxMGFHNElhU0xZcUdRX19GZG5uSWR1YlBRa2FfRXQtbVB0MmFicWFycmxSTndBQmgtbUtNQlg4YVJuRG9ubWtVY0xCenJja1dy?oc=5",
+  "pdf": "",
+  "résumé": "Ocea remporte le marché régional à 45,5 M€ pour bâtir deux navires rapides dédiés à la desserte de l'île d'Yeu &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "50f3b82b06fc",
+  "date": "2026-12-22 10:58",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "\"On a développé considérablement la vidéoprotection\" : des caméras en plus dans cette commune du littoral en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQUQ2V2Fxelo0Y0tkUmhhSF92QkRESVJnaHZPZ2h6T2NZcHV4X3J1OGVCb2NJU2lTcmx1ZEthV1hVRldZSXRqTW1hNTdzNnlDeEM0UkdQY1Vlc1FMTDBhdVlJWmtQSzBUOXA5WXdYYnBvWnl4Z3ZjSVpkUUdycExjV09QSEJRcWRoaG1zcE9zM0xKMHFaYXJqVzFwT3JDM05JSWVNeXRHcWg0M2lYNi0yRTBwZGpxZGNTMXRaNGdzUUpvYjYySDRpTm5OdjBEU01JSUdNMG13ZWtBUmYxVkdFY3BoVk9tRVRTWFBqZzZwOXFOY2VET2FzV2JNa1I5aGFDRzRpSXFNU08wRGtjZ1ZabHl3?oc=5",
+  "pdf": "",
+  "résumé": "\"On a développé considérablement la vidéoprotection\" : des caméras en plus dans cette commune du littoral en Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "8f637f6dd4dd",
+  "date": "2026-12-22 10:55",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Château-Gontier-sur-Mayenne. Volley : la R1 masculine de l'ACGVB, 3e de Régionale 1 à la mi-saison",
+  "lien": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOckY5THNQdW9NaktQUldCb1hiTThUT0RhV0dhM01sTW1oUms5S1VqQlNGTjJHVEIyY2F6djFaMWZkWThnWjJwU3pzRkoxVWZCY18wN1NsNW5lblJUWG1hX2Y1dW0yaXhPTEpuakxLcm9rMW1kdUFvMzlUMEdTUjVvdFhlUUU5YWFEQ3VLTnl5dElJc1Y3WDBUWTBoTVlybW42YTZscG5ZMjFzVVAyRWNTRGhwV1RFMGI5RkRaelNQV19GRmNGZktMWGZmVG5lYXotd2Ywb2Z5amR1ckdCQmVBMm1EekJBLUNTc0ZSN3FwWjVqd1hyTkh6aW5qa2hkU2t0czZjUWxVbEpIaDhiZWVtdkszZElMREItTnJvNDAzVFh4MV9ZUEVBR1I5MGpCbFh6UG5tRTBlaUVWZVRjNldUckZjSkowc09HTmxvam1qQmtFNGpUY2FzdFdLdnNiSm5QTlJxZDVUWVVTNmgzMDVvU2NjS08zYnlLOEZDbVgycG5uVWxJVF9sdGhlVmtUakJDazF1VG5EY1AxUmk4aUpYZjVOUEFWS3M?oc=5",
+  "pdf": "",
+  "résumé": "Château-Gontier-sur-Mayenne. Volley : la R1 masculine de l'ACGVB, 3e de Régionale 1 à la mi-saison &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "7f9021972473",
+  "date": "2026-12-22 10:54",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Noël à La Roche-sur-Yon, les temps forts de la saison",
+  "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQl9YOExnYWd4MlJZcTFJYk1wNTR2eFNYYmczeUVpNlFOQ3B3bWl1ZEpGamxicjBSRDRhTnVrdjJ2QkphX1pmTU1iUmdobDRXOXVZQVhxWEFQZVlvZHdwUHlxWFNmSm1NNTVBVWsyNjgyVXhnYk9vM0pfWkJReDIyY1NadlNCck9mb2RObDlPV3pGREhsbVZyYzVTWHJTUzQ?oc=5",
+  "pdf": "",
+  "résumé": "Noël à La Roche-sur-Yon, les temps forts de la saison &nbsp;&nbsp; Ma Ville Solidaire"
+ },
+ {
   "id": "bfe266a5355e",
   "date": "2026-12-22 10:42",
   "source": "Google News — La Roche-sur-Yon",
@@ -1070,6 +1140,16 @@
   "résumé": "« Le Bourgeois Gentilhomme » de Molière, par la TRPL &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "1932a530a67f",
+  "date": "2026-12-21 16:49",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Karaoké en breton (association Brezhoneg e Lanvezhon)",
+  "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQYVBEaVpaXzM4YTVfQy1oandNb3UySlZaUHkxNERlSzZVRnA4MEQ4QzRCeThqd1Y4Z1BqcFY4ZEpjU0F2d2NhTmVEdl9QRXVBaHpMOGRzOVJKTF9XMmdRSFJvS0ZlazlnczhPZ3BjRVBEUXFsdjV5WkNqUEZIbllGczE5ZWpDTTV0T2lrMVd1M1E4TlNaMnQ0M1FjQURFdnlnQlJVWVY5eUNwMWtTZnNoZkFERmhSNDNjTWZKYjJXbWJGejJyQXdBalRYU1JQSjdUWW5HM1NVUmRwTGpkVWJJcXlQcWphcmVHWENhRi1kUng4dW9URjlFV2xLZXpPNXA4OGVLenhiaGp5N2RUN3Y4Nk84MzlSY0Vqa3hZ?oc=5",
+  "pdf": "",
+  "résumé": "Karaoké en breton (association Brezhoneg e Lanvezhon) &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "1df892f3403e",
   "date": "2026-12-21 16:36",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -1438,6 +1518,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbUxSZU15WWh1eUEyMGZuOUhvbUpxZG5FSnpkNkJhc1pERkNjejZTWHR6bDdPeVVINEtvZ1J6M3QwZGpiZFhCeEdreFk5SXNWTHRqU0VrVmNVRzFlalViamNJUHdFa0w5RlZrN2JaMUNBaHN3bU9ObmphY3BGS091YXJiZmtmZXpoS3dpSjdRVGF2Zm56Sy1VZU9rVTRBdUxlMFRBZjIwcUtpZW9OUUJUNlNXaUc0cmF5RklaUTV6cVk4bVdQandVT253QmdJOW1BN3BscEJ3?oc=5",
   "pdf": "",
   "résumé": "Adam, Courtat, Camus : le trio gagnant de l’AN Romorantin aux championnats de l’Ouest &nbsp;&nbsp; lanouvellerepublique.fr"
+ },
+ {
+  "id": "d01e10c3aba7",
+  "date": "2026-12-21 13:08",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Le cœur et l'aubier",
+  "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZmU5NDVpdFo2UGhyc3VwSEVkeTRVQncxUjZ2T0ppckFWM1JUWGhkRzF2T3lZajlQMUVudFZMOWl0MUl2aWQ1QjdNQmNjWEZMRWhJNldiNnF1SHlOMC1SNzVmTWJwbzFuVUZmN2tweHFCT0Z0enllRUVLUGJMRHlmanNNb21NSXNzUURlVDNNempGVTFsWUF1dm1yWkNVUUVlZkZVcEVMWWsySVFkd1lUU0JBanc5cS1hWGVGeVZFeUNPenE2anR6YzdORFdRYm1NR25oSG5TNWg?oc=5",
+  "pdf": "",
+  "résumé": "Le cœur et l'aubier &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "8fd261f49935",
