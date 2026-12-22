@@ -1,5 +1,125 @@
 [
  {
+  "id": "95fba146c726",
+  "date": "2026-12-22 19:54",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "EXPOSITION ECLATS DU SUD",
+  "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOajhhaHdxSl81QUNPeEx5aGdlNHpKTFJ0bUxYdmFZRUZ6OHZ5ZllHSHVhcGFjbVQ2d2otUGE1bG8wVGZrbGFxeFNKaFMyLVVndzQzUldhSElISTdMaUNXM0VsZHpGZkJRa2huME8wc3hKd3kwYTdwS3F4S3JsbzJoU2pNd1MtN1BEc2ZpSzZwQXo2MThMRmhrWE5nNjRUWXVWT050TkkyNU1iV2gzTk1rd0t1QTAxMXBqSlcyUDBJenYyb2V5?oc=5",
+  "pdf": "",
+  "résumé": "EXPOSITION ECLATS DU SUD &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "eb2cbdff20ba",
+  "date": "2026-12-22 19:54",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Exposition Mixtape vol. 2",
+  "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa180Vktrc2ctX1YzeXhld09YSlIydVRzbVRoNEloX2c4ZUxRSzFJSDczVXNUdWhVY0JfSWV2dmlaUkpFbFhBY2FWQTlVQ0tnOHhJZ2pISTNXU3RIZ19QWUZ2REtOaWxaSFhCd2JlaWtMcXNCR24wbWFmQTkydXdOZWNvdzl5NElxQzNzUG0xUjhwazltME5sdFppWmdXMHhoWHBaeTBQd19zb0VQTlkzbXk1ZzlNZlFCNFY4alNMcE1YSXJPRmpCVXJR?oc=5",
+  "pdf": "",
+  "résumé": "Exposition Mixtape vol. 2 &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "7a59425975a6",
+  "date": "2026-12-22 19:44",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Exposition - Les 100 ans de la bibliothèque des Archives départementales : 100 ans de mémoire !",
+  "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPblYyYkU2NEZ6VmtfRDlpQUR2YXBZaVl2eUd4NHJYc0VzSkdUVjgyQTY4RVpLNEQ5LWN3OWtOSzZSTm9razVVVXhQRFhfODQ5a1RpZjNicGhDblpwR3ZpNWhZbHRGak5Ja1hZTlhXa3BsbHAtb2ZnN0RkV1pCS181WFdwM2dQTmV6LWVMUzZ4al8zZjJHcEhIXzkxZjBoWHFjRi1mb2FkTFRCamI4bHo1VnljbXdhb2t1UWJNbHlJMVl6aG9rTGlielNtelVoTkVkUUhqLW5qbVhCVXhQSWtXVnY5ejdhT0xaLXdmV0hTWGJpb2pYNjN3M0dnTjZLSjg4SE4wTzZXaWF0SGZrM01KYU96VlpLUTNJ?oc=5",
+  "pdf": "",
+  "résumé": "Exposition - Les 100 ans de la bibliothèque des Archives départementales : 100 ans de mémoire ! &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "ba8f326aabe2",
+  "date": "2026-12-22 19:44",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La Ronde des Crèches autour de Miradoux",
+  "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGdaUEJZTksyTlRjLTlXZTZXd2EydDB6bW5zQlE4RnhxQVBRemF5S0VZVml2TUNYTndFVXVLc3IyNTRWLU92WFBsUkJlMm5lcV9DNFhEdlR2YjlzOFZWdVZ4b2R4Slc0TUJiRms1WlZGWVhVQmRjWUc0aG9MeFNHR3BERmxraWNNSEw5LU41bkZ2MklDdUhRdG5sa25YSGVVb1cxN3Q4SU5GWnF5U3JJVHpoRDhpcVNQOFo4QUF0QQ?oc=5",
+  "pdf": "",
+  "résumé": "La Ronde des Crèches autour de Miradoux &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "e2dda0648d28",
+  "date": "2026-12-22 19:41",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Les feux d’artifice et le transport de carburant interdits pour les particuliers en Vendée pendant les fêtes de fin d’année",
+  "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOYTdtZUZnM1gwT3Bwd2RhUkJlT1lwclRQRlVSWjRQaUs5Z0t4UC1iNDBva3pybDlGU2NZSmNoSUhJRW5JME1wOFhFVzBBUUJ3bTZtajhsX0RBZDBLMkYwRDdOVGt2TGs5MURoMXFHVjY5ZUtfejF3bV9kTlR0SmtQMW9xVzRSemN2S0tpWHQzRmg4SzVjUjBqMXhGaHlhQ2c4dVlFcHZYUVBvMVBJaUhvRUpVVl9neEM4MkVjWGFmZEZSSGxrSUpsbkxzUXlRaGxjTGJWMm9nb0NCRDZJUDhfVmktakd0dm50TC1MNGo3cHBFeDFQcU9mRnBOV3NxRmZhampkRWszNXM0M1hYRE9UNEpRMm9kVG44dzdUNzhYbGVGTFZ5VmF6N1oyLUxLSnUzaFA4dg?oc=5",
+  "pdf": "",
+  "résumé": "Les feux d’artifice et le transport de carburant interdits pour les particuliers en Vendée pendant les fêtes de fin d’année &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "0d3d7c916905",
+  "date": "2026-12-22 19:20",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Nous sommes une ville qui aime faire la fête » : après l’annulation à La Roche-sur-Yon, Les Herbiers accueilleront le Canon français",
+  "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQaXd2VG9BNDZHTmJ3MHFkZzBzVjVnZ0g4R3loemlJckkyYko4b1RXN05TMnQ3amJiWVVFeXNyNGUwUm5qanRJUnZCdEtRZFRmd2dSbzlGRnZ0MTZRUldQTTUyWm53Y0xTc3hwZzI0MGNZRC1VdHpraUZRSE9vNi1YS2FzV055bDFsYmZCNkcwRkducDE1Q2lydmk3X0U3SVJVc1ZHS2NSZDdGSEhYVC1veXZSb3ZOanFsbUJhLUZBakNjOVJ2VWIzVWJYUkR1czVyNlU2SUlEQWY2Ul9tU29GSW5hSUoyZmlQbTRTSmFVa05BV1lLUDI0RE9zclZuVVRhWDVYcE9Wb0xNMklNcmJWU1dBTFVPbC1kTTZpRFpHam41Z0MzWEgyZmtaOTd5eWhGc2lsRm8yeUF5NS1Ya2Z0OHJFRUZEcWZxRjJz?oc=5",
+  "pdf": "",
+  "résumé": "« Nous sommes une ville qui aime faire la fête » : après l’annulation à La Roche-sur-Yon, Les Herbiers accueilleront le Canon français &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "0d3d7c916905",
+  "date": "2026-12-22 19:20",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Nous sommes une ville qui aime faire la fête » : après l’annulation à La Roche-sur-Yon, Les Herbiers accueilleront le Canon français",
+  "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQaXd2VG9BNDZHTmJ3MHFkZzBzVjVnZ0g4R3loemlJckkyYko4b1RXN05TMnQ3amJiWVVFeXNyNGUwUm5qanRJUnZCdEtRZFRmd2dSbzlGRnZ0MTZRUldQTTUyWm53Y0xTc3hwZzI0MGNZRC1VdHpraUZRSE9vNi1YS2FzV055bDFsYmZCNkcwRkducDE1Q2lydmk3X0U3SVJVc1ZHS2NSZDdGSEhYVC1veXZSb3ZOanFsbUJhLUZBakNjOVJ2VWIzVWJYUkR1czVyNlU2SUlEQWY2Ul9tU29GSW5hSUoyZmlQbTRTSmFVa05BV1lLUDI0RE9zclZuVVRhWDVYcE9Wb0xNMklNcmJWU1dBTFVPbC1kTTZpRFpHam41Z0MzWEgyZmtaOTd5eWhGc2lsRm8yeUF5NS1Ya2Z0OHJFRUZEcWZxRjJz?oc=5",
+  "pdf": "",
+  "résumé": "« Nous sommes une ville qui aime faire la fête » : après l’annulation à La Roche-sur-Yon, Les Herbiers accueilleront le Canon français &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "46a5517433d4",
+  "date": "2026-12-22 19:02",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Une victime désincarcérée, circulation bloquée : gros accident sur cette route très fréquentée de Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbmtZd3pVX3I1MnlUV1p6cjhDZllmWkI2bFE3Q3hNRzEzdW1GR1k3dDhScy15RmpzaHNTTXhzVUp6UEFGUXJyZ0hqTXgybVBoVXFzbHpnZjIyQ3NOMlNYTWQzaFBjZ2F4dE1NbTg0eEVDclduaFEwVnVTMG1fc0gxUEdZd0E1Z01tdlJqMTJLYmZ5aWR0cDkwZU1YQ2tXVUxsLTJXUnprWXlsRnJFY3Bzcmc1MHdBQWdyd1dlVXdUMF9sQzhYbWYtQ1VOWXI2dDYtbk5zNHdfT0h6WTV5eEgxUzg4UURaTUNkZXdBbUNCcTY3Wl9fUm13MnhiZnlKZzAzdzRobQ?oc=5",
+  "pdf": "",
+  "résumé": "Une victime désincarcérée, circulation bloquée : gros accident sur cette route très fréquentée de Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "46a5517433d4",
+  "date": "2026-12-22 19:02",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Une victime désincarcérée, circulation bloquée : gros accident sur cette route très fréquentée de Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbmtZd3pVX3I1MnlUV1p6cjhDZllmWkI2bFE3Q3hNRzEzdW1GR1k3dDhScy15RmpzaHNTTXhzVUp6UEFGUXJyZ0hqTXgybVBoVXFzbHpnZjIyQ3NOMlNYTWQzaFBjZ2F4dE1NbTg0eEVDclduaFEwVnVTMG1fc0gxUEdZd0E1Z01tdlJqMTJLYmZ5aWR0cDkwZU1YQ2tXVUxsLTJXUnprWXlsRnJFY3Bzcmc1MHdBQWdyd1dlVXdUMF9sQzhYbWYtQ1VOWXI2dDYtbk5zNHdfT0h6WTV5eEgxUzg4UURaTUNkZXdBbUNCcTY3Wl9fUm13MnhiZnlKZzAzdzRobQ?oc=5",
+  "pdf": "",
+  "résumé": "Une victime désincarcérée, circulation bloquée : gros accident sur cette route très fréquentée de Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "4b38a79bf3ba",
+  "date": "2026-12-22 19:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "En quoi le futur quartier Terre de rivage, à proximité du lycée, se veut-il novateur pour Saint-Gilles-Croix-de-Vie ?",
+  "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNeXhpaC05ZmJmUkJKQXdFNlNUQ0ZoZ1FpcXdSYmNPSVVGNXJLODc2MGFNYWdDNkR1Tm9FV2FOWWdFNWR1WExiQ3lqazRfVUI5cXA2UlJnemtsZzROQ00yRWQ5LW1fRkpyU3NoRHQ5d3lIT2hjd0EwN0c3TFlZWm14RDlOcjVfUUs2MHJjMlNWRWFCbUdvaGJqX2FkSDh5XzlxUmxnQklURGltWTUybGFaaGNGZy1jRXFLelVBTnlhY1R0clY5WGhCaS1TMF9uUXNKUjlVZ0RrMExxTFFjZWZrSFRHU3NIVEx2Mzc5dEtlVGV5eXZTeWlwdGRNSVkwV01UcU1tM3JtT3lqU2VYTDBGeUQ5cVBhbEFUbWJJa1A5OWxjREFyY1BZX1k4cGduNWNtTEdhc0RUbUE3NVJ6c3hHXzdQUGFnQ28wWlYw?oc=5",
+  "pdf": "",
+  "résumé": "En quoi le futur quartier Terre de rivage, à proximité du lycée, se veut-il novateur pour Saint-Gilles-Croix-de-Vie ? &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "815ab16777a6",
+  "date": "2026-12-22 18:58",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« 400 à 500 % supplémentaires » : à La Roche-sur-Yon, l’opposition dénonce le coût de l’embauche de six personnes dans le cabinet du maire",
+  "lien": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxONVU2VFJHWkNuUEVnd2ZwZzZ6SmFDeWFMaGphWmxEbHoxZ2IwS3cyMl91WGZZeU5Vb2tnX294QVRBS2xFYVFTazU1QXVNREJvMV9BMDdRQUdIYkN2UUVCT0x2b1lOeFdOU2pvdzhpZFBSeVJKSnk5RTlVaEtoSHRzaVdmcEMtdWE1VjZOQkdXV0RxcEFnbFZDeXRidDNTZUZHTTJpVUx0OVdnLXAzSGx0TFhMekJwSkFGVjdLRjhwV2w1UVV4SjFSbGx6RnpvQ2pqNnpsWnpQS3RzZG5ldTBjR09mZk04TS01LVFnc1ZaWEFyNUg2M0FUaU9HS3pPbVp2a1NEOUNzTnlIUENwM2JaRWs1SXJCYms3VlVtOF9GZVUwc2w5UlBLSlMyM204bzk0bHNpaC1IdHJfR0R1U1VXMHJOMXVTTmR5dDdqNHBJSS1KMjVzRlBzSkNBaEJWUQ?oc=5",
+  "pdf": "",
+  "résumé": "« 400 à 500 % supplémentaires » : à La Roche-sur-Yon, l’opposition dénonce le coût de l’embauche de six personnes dans le cabinet du maire &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "815ab16777a6",
+  "date": "2026-12-22 18:58",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« 400 à 500 % supplémentaires » : à La Roche-sur-Yon, l’opposition dénonce le coût de l’embauche de six personnes dans le cabinet du maire",
+  "lien": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxONVU2VFJHWkNuUEVnd2ZwZzZ6SmFDeWFMaGphWmxEbHoxZ2IwS3cyMl91WGZZeU5Vb2tnX294QVRBS2xFYVFTazU1QXVNREJvMV9BMDdRQUdIYkN2UUVCT0x2b1lOeFdOU2pvdzhpZFBSeVJKSnk5RTlVaEtoSHRzaVdmcEMtdWE1VjZOQkdXV0RxcEFnbFZDeXRidDNTZUZHTTJpVUx0OVdnLXAzSGx0TFhMekJwSkFGVjdLRjhwV2w1UVV4SjFSbGx6RnpvQ2pqNnpsWnpQS3RzZG5ldTBjR09mZk04TS01LVFnc1ZaWEFyNUg2M0FUaU9HS3pPbVp2a1NEOUNzTnlIUENwM2JaRWs1SXJCYms3VlVtOF9GZVUwc2w5UlBLSlMyM204bzk0bHNpaC1IdHJfR0R1U1VXMHJOMXVTTmR5dDdqNHBJSS1KMjVzRlBzSkNBaEJWUQ?oc=5",
+  "pdf": "",
+  "résumé": "« 400 à 500 % supplémentaires » : à La Roche-sur-Yon, l’opposition dénonce le coût de l’embauche de six personnes dans le cabinet du maire &nbsp;&nbsp; Ouest-France"
+ },
+ {
   "id": "cf890ad961e6",
   "date": "2026-12-22 18:55",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -198,6 +318,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOTUdoN241QTdtU29PQW1yMmJJdEtENWdSQ21VcHd5azdBQVhVU1QwdnlnVDU2d2lMbUNOYW5veVRFcEx2Yk5feVF4QzczUG5pMWhkQ1Q3cW5mNG5OYThpT0ozREtvU3oyNXdOR2tEb3d3M1ZkTFAyYWZ4TkJ2SXBLeG1hbkhPY3FjZGJiR3pGSjllTGJ5bU1hR25oTHNBQ0RiOVBybl9yT3lvc3JZbExyMmF6OWxEb3RtblN6WWhvRDBIRlhtRnQ2VUdnUjFqQ1dnNDFuRF9oZ1JpUFVLR1NrdnRfeFRaQnl5LVJmcnh4NzNIVExmUzZzczVKd2NaZUpHb0ZYYmk0aWtfeE01bldabGRuRWF2Q19DZXRhNkRYcXJXdl85aWN3WVZwckZDbnNnMWR2cXJTWWk5QQ?oc=5",
   "pdf": "",
   "résumé": "RÉCIT. Du National 2 à la place de leader de Ligue 3 : les moments forts de la fabuleuse année 2026 du Vendée FC La Roche &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "3b3649963313",
+  "date": "2026-12-22 16:49",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Après l’annulation de sa venue à La Roche-sur-Yon, Le Canon français annonce une nouvelle date en Vendée en 2027",
+  "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSC1hajRjRHpmTG03dUh3RHdHbVFyTDZNYV9YZ3U3SEUwQTBOb19fRGMzMnJoVDBGUzZ4QnBZRW1OSnhNMTl4VUJraE1kMWtjZl9kTl9CeWppZTVlNGRTUk1VYW42aXJOWGZGeE93ZHFkWDhTVFU0aEpmdmNfQ3hZSTBPeDB3QXlQZVZubmN1Ul9QcFpvM2R3OC1WRFdHczE0LVUwX3lSWEFGTEluZjJsYXdCaFNEMGJuS0QyVnJDTVA2dE5HdHAyazBSMkdCa3VPd1FVbWNyZGtvcVFUUENUc1BrWl8yMi1tTzlVN3IzT0lfSlpJc1VhRkl4b0R6T2JUNnpoT285NlU4UVJzX001Ng?oc=5",
+  "pdf": "",
+  "résumé": "Après l’annulation de sa venue à La Roche-sur-Yon, Le Canon français annonce une nouvelle date en Vendée en 2027 &nbsp;&nbsp; maville.com"
  },
  {
   "id": "deb212c60159",
@@ -688,6 +818,16 @@
   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeGdnSTJOOXpnaDN0WXpZR1RybjM2ZXNfaW5nSlJGM19pblBJcmotUHB4d09lUzVWNjNlanRXTHlxY000TzhVQ1BscU9NUzdMcDlrcVRkOXpCWmdxWVREZE50T0F6TlVvc0Fkb0lNZEc1VXdRMktFdG54WFFjM0I5Q2hnOWZBa25NbTRpNTV5YnlEdm9ZWHFPUURCYnFKdW5KNUNVTXVXUmUtRGxLNjBISUJzczc5OUhjRU5PV21MVHRHeUpjcnNUQ3doY18xMlhGcm9nT05UaVJfaEFnM1NZaU5aM21PUHQtdnRFVzR5a0NYNlFqRTI3N1BrVDJZV0lCTTVkRHdyM0w4UWxuMlhV?oc=5",
   "pdf": "",
   "résumé": "\"Toujours aux côtés des marins\" : une plaque hommage dévoilée pour José Jouneau, figure de la pêche mort en Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "a800f72188a6",
+  "date": "2026-12-22 10:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Réveillon solidaire : Rêvons ensemble !",
+  "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSmRxcWNmS0kwNTM3aXVOdk1fdzU5dWJwcUNUdVI5WVhIS1pVYzFQRXMtblFsX0xCd3FCX25XSnZRdHEyc05QQnpUSjJsdERsZXVDTFFTc2NoWUpsRjJNNFY5ejd2WTNxeXluUUpzR24ySUZ5cERXTjNRVmk2LXByYllJc3daZ2tmaVRCVFJZcDM1Y1hOcjVBQjQwVnljYjRnUXVYVnFueTF3eXdEaXdpZ0hjRldXQ0dE?oc=5",
+  "pdf": "",
+  "résumé": "Réveillon solidaire : Rêvons ensemble ! &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "ba1669f18083",
