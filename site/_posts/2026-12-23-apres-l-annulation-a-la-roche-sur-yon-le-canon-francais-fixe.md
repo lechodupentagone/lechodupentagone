@@ -39,5 +39,3 @@ Le banquet aura lieu le 13 mars 2027. À ce jour, aucune autre date n'est annonc
 - [actu.fr, via Titres presse (22 décembre 2026)](https://www.titrespresse.com/33822012603/roche-yon-canon)
 - [Ouest-France (22 décembre 2026)](https://www.ouest-france.fr/pays-de-la-loire/les-herbiers-85500/apres-lannulation-de-sa-venue-a-la-roche-sur-yon-le-canon-francais-annonce-une-nouvelle-date-en-vendee-en-2027-4f1ef356-fe1a-11f1-83ca-55352d6cd7ec)
 - [Le JDD (13 décembre 2026)](https://www.lejdd.fr/Societe/canon-francais-apres-lannulation-du-banquet-a-la-roche-sur-yon-le-departement-de-la-vendee-pret-a-laccueillir-191272)
-
-Source : [Le Canon français, page du banquet des Herbiers · actu.fr, via Titres presse (22 décembre 2026) · Ouest-France (22 décembre 2026) · Le JDD (13 décembre 2026)](https://lecanonfrancais.fr/banquets/les-herbiers/)
