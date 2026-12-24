@@ -1,5 +1,45 @@
 [
  {
+  "id": "2ffbf1968ae4",
+  "date": "2026-12-24 06:00",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "En 2026, l'histoire de cet ancien ouvrier vendéen vous a émus",
+  "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2JSY3pvTmRiR0U0Umx4dzA3OEM3bXBLREF3dHl3c2pLX1A5OF9kM2cxVURSdHdnNHdKVjlZaVh2QTFGQVgtWTBLUHJKcS1RcmlhYnp6Z1o4dnBRNkRFMUNwanRqZ0dhMjU5Qy1sdlN6R01tVGNwQUdIUERkZlQyRlYwZkpRdTdoWjNQR0dtZDdRVTZmVTk0NkthMG1IUQ?oc=5",
+  "pdf": "",
+  "résumé": "En 2026, l'histoire de cet ancien ouvrier vendéen vous a émus &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "e889185a101e",
+  "date": "2026-12-24 06:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Quand on se lance dans une aventure en Vendée, on sent qu’il va y avoir un élan »: Alban Viaud transmet sa vision de manager dans un livre",
+  "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQLTN4SUNGR2hINUJfTmlzQkdSdWFBSFdSaGk0dk1UMGwyalVDNC1lM1NXSUxqazJzcXRzZm45bU50Wm9Dd29yRTgzRU9XNU9qSzRXekNsRFRzS25mUlZMQlJOeDFORW5XUV9CNGg3aTVPU3VqUzRXcDZ2ZWp1NWlpUFZXeWdLZDBfMkJfQjlQQ2hrZTA4RjZsemJ2enhvOU81VnE4cUlnSHdkaG5vTnFGamd1ZHp2Sl9uMVJvd1cyc1gtU2c2VVJVT0tzRmdiSDhBRG8wMkVzMmJONE9QdXlqZlFnWWRmUmpVWHVOTHpZcVpSdmpiRVFiX2tPekxVTzk3dDdoSzgtbWFySk16cklLZ0s1WGRFSmViUm93bERtaGZ1VElaSnJORDRZTUJKd00xeWQxSWFCaHY1YWtwVmZqZEs4X04?oc=5",
+  "pdf": "",
+  "résumé": "« Quand on se lance dans une aventure en Vendée, on sent qu’il va y avoir un élan »: Alban Viaud transmet sa vision de manager dans un livre &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "2ffbf1968ae4",
+  "date": "2026-12-24 06:00",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "En 2026, l'histoire de cet ancien ouvrier vendéen vous a émus",
+  "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2JSY3pvTmRiR0U0Umx4dzA3OEM3bXBLREF3dHl3c2pLX1A5OF9kM2cxVURSdHdnNHdKVjlZaVh2QTFGQVgtWTBLUHJKcS1RcmlhYnp6Z1o4dnBRNkRFMUNwanRqZ0dhMjU5Qy1sdlN6R01tVGNwQUdIUERkZlQyRlYwZkpRdTdoWjNQR0dtZDdRVTZmVTk0NkthMG1IUQ?oc=5",
+  "pdf": "",
+  "résumé": "En 2026, l'histoire de cet ancien ouvrier vendéen vous a émus &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "6b92c9bb8862",
+  "date": "2026-12-24 06:00",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "En 2026, l'histoire de cet ancien ouvrier vendéen vous a émus",
+  "lien": "https://actu.fr/societe/en-2026-lhistoire-de-cet-ancien-ouvrier-vendeen-vous-a-emus_65212482.html",
+  "pdf": "",
+  "résumé": "Cet article vous a marqué en 2026. Chaque jour jusqu'au 31 décembre, retrouvez les 10 articles qui ont suscité votre plus grand intérêt sur le site du Journal du Pays Yonnais."
+ },
+ {
   "id": "9029ad4ea9e2",
   "date": "2026-12-24 05:26",
   "source": "Google News — La Roche-sur-Yon",
@@ -90,6 +130,16 @@
   "résumé": "Que Choisir ensemble Vendée, association de défense des consommateurs &nbsp;&nbsp; Infolocale"
  },
  {
+  "id": "91d01dd4d758",
+  "date": "2026-12-24 04:04",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Que Choisir Ensemble de la Manche (ex-UFC)",
+  "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdGYwYS1Wa3dfY2xSYUhyQWNlYmpfckhLaUNnSHJ2Qk81SG1NQnpvUnhNMWRPZnFYOFFsSWpGN3lRcGVOOE5zSE1lQkhWZWNBc296M0I4aUZYUVBpQjNXMGdfU0JTU3N5V2ZJSlJWbjhQQWFPbTNIclgzRDhQY2xreDV4SVVrVjMxcm9KYTVxdmM1bUV2UzJQQzI1eUo4YmJuTENFX29aVnNVQkNBRzVCeGh4ZjVHUkR3NjJSS1hNdDBuelRRem5SbkRtQkt6eVVmbEtSb0pkRkRjMGpfcWxnVVFnbUVGSlhrYUpRV09Va3R6QVdOVDViTVhUWGNyVUJtTG5uMndnMHJQR2Q5N3RtTk5MWQ?oc=5",
+  "pdf": "",
+  "résumé": "Que Choisir Ensemble de la Manche (ex-UFC) &nbsp;&nbsp; Infolocale"
+ },
+ {
   "id": "2f00ea86890a",
   "date": "2026-12-24 03:49",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -108,6 +158,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZThoeTRTazBUWUthR1l0clNpQW5SNEI2TUNQdVRQVHg3UDJrZzE4T0VCVDlYZzByUEp1WDVVTVRPR3ZpT1BpYnlaUEFjQk9Qa0NLQ05kQzViTU5ESGdlNHZKaFdWVVUyQ0xVVFhSOS0yRk1tTF82NTZyZ2ppQ0VaNndOVThUNDlBbGxtTEh1YXo4Tmw0VlB6OFZXLXNGV2RNalhxNU9pRERFLTF4ME1xc1ppXzVZTUN6M0NFTF91X18tLWptOVZIc3VjZHJKR0J0c0E?oc=5",
   "pdf": "",
   "résumé": "Météo. La météo du jeudi 24 décembre 2026 aux Herbiers et ses environs &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "7e226b082abf",
+  "date": "2026-12-24 03:25",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Que Choisir Ensemble de la Manche (ex-UFC)",
+  "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQU0ZaQ3Y1bnhzcFVzRmJ1MEpvVkJNbGo3U1BrVXZwNDl3QUxfZU1QcUdFUHhGWjVFS2t4czVkM0tzcHd6dmRzelhYT2ZJNnNJTHJ5Rm9VbWZKMWc5NE1BejdLU2tZbkpIVHhzMEpCVEliNjFwWXdTQnVIMmNDbF92dmdkcFBWWkJqQjZ1em9Dd1hRNkgtMmxoX3B2eml3WmVjYWVuV2RZWng0MThsWWRuSWhSc09Cc2lCd29sbVlLVFJnMXYydWg1aDBueUUxQWhFQWUtZ1Z6LTd6bE1PQm5RemNwTzY5S1NMZGxSaDQ1X0V2S25jSzgydC1NRTJaeFBoZmJsOTZnZnZxVXl1bzI0a1BjMA?oc=5",
+  "pdf": "",
+  "résumé": "Que Choisir Ensemble de la Manche (ex-UFC) &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "080abc74f081",
@@ -278,6 +338,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNWFNrdkxTMjhVdVZRX1FnVTVZc1hLYWNnOEhrb1NUMVY3Q2VZaTVsZ0cyLWJ1a1RYM0V3NGJ6UWgyWmNhc3VIbXZ4X3VfMzlCTTlfYTVUdF9hcWdjcERjdExxVFRRcFB2X0VyWl9qYnhMQ2tSa0JnNEdjMndWdnF3NG1XT2VaX0d6MTU2Q09uQXNxNTdSb3E4dTBQd21QS2lENFJtQ0NCU092RUZ0ZUdvVS1mRFp5dHJUVXAxRUUyb0RyNGtNbGw0anlhM2xXM2Q2UVFnRGR1NnJwajV6RFRBbnM4OEhFdldyNkgyQVBJUks2OHJHam1oLVFnUkVMM2dvRkFOZVd3SkNyMTN5SkEwM290WkFRdzQwc19qbkJ0U3pRNnhHZXNuMWJ3?oc=5",
   "pdf": "",
   "résumé": "Dans l’Agglo yonnaise, un contrat de mixité sociale, pour favoriser la création de logements sociaux &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "a4aec08212c0",
+  "date": "2026-12-23 18:09",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Udaf 56 surendettement",
+  "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPRElCaWV0RncyYl9tV1NxbFk4LXp3QnpGU2ZVNTlLbnNpX0w0ZGl6a2dkUDlZZVMwVUdPNDVOZnZyN2R5VkZZNzFydjJqWTRNYWtCY2JFb1I2Ulp4Y2J3Ui1QNW95NUtLMWotUE5MUFU5UGhvWDlmVmZvRzljYUY2NGdVcmd1aHpNRExJelEwTTdSWGh2bWI3cXpKQkdHNzNGSkx1X0JIRVNXVWo0OGk4R0Zna2FubFI2VkZiWURfRG5ZUDNrbjQ0blgxQnB5UXRpcThQbUVNYVVOS3dGczdVd2FtS1N5RDhmaHkwT2NoZ1cxUFNhdXdrWG9YNXJUREw5YjBIcUJtd0pVNHdoNzlzN191cnd6X2N4UnRuaTdGc09ub2pPaVFNajM0aHo2d1Vic2lKdENBRUtRdUdGLXJ0R2E3azlXYnVROVhKQw?oc=5",
+  "pdf": "",
+  "résumé": "Udaf 56 surendettement &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "dd657d6d6b2b",
@@ -548,6 +618,16 @@
   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSnVpSWRUQlRIWFVuTlFwMWpPWkRBNDgyQ3kwR25ZZUJEbWlwZVRFX2kzcF83U2R2bmZTY2RjbWJSWjd5ZlRBU0ljbGZmV3VMdFlSbnpOZmlMMUQwTVVNUEVPdzZuTk9qQ3l5aWxPb1AwZEJ4UWQ2S2NYMkhMNTVpejlvelJ3ZXZVMm5VSC02U0VVWXBVY2htaTVnaWs2dmsycG8tWUw4M1J0MnFTdTRFbjduMUdsNzJ6MjBZWjFXeEtJUnNo?oc=5",
   "pdf": "",
   "résumé": "Concert - Concert de Noël &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "1157775d0053",
+  "date": "2026-12-23 15:01",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Loto organisé par le club des retraités",
+  "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSFI1VGdTb2xqVXhKQzF0Y2UtMXRDMUJxWTNQY21MRVRlaERqVXNGNjN4QzdWZXdLR0hzMThvakN0QWJCNzdFUFhrTlUxSDUzRER5Q0twanVyRkV5bEp0MlhJeXZxVVQ4Yng1UHZvMWNtVXB6Rl9IcnNwRXZDelo5b2tMTFJERU1iTWFtTUV1NWZHLTctaWpOZGpVY1RKemc5blhVZ200bF9oY05DQ1dJUEtETzl1cmNyTkNlQUl1QW40R2FBbk9KNFU1SkhqWE11RWplRXJOZE5rSTQ2dVVzY0hLbUY2MmxuN3ZJRUlDS1kwWndzVmpfd0JYNzZQeU5hYXRZR19WaVlhMlVEMmc?oc=5",
+  "pdf": "",
+  "résumé": "Loto organisé par le club des retraités &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "8fbf3f82616e",
@@ -1028,6 +1108,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUG9uc2xHdkVPVEtfNFR1WDFiRnJ2RXExU0xvSlkwLUt5MGxnOEVUWFFsanZaYjU1QkY3QU8ySGo5Uk9kRGlrcmpLOW5ITTBZUU1RQkZ0ajdsamp1d290N0RDYmh4RzZBSktwcW5CR3Zpd0hpa2wxR1J1Vkd3U0xKcmVTYjk0S3ZHOXk4blRmVHc2amhDS2JneTVCOHk1ZmIyUFpZVXNFTF9PekgzV0ZRRURCT21pVHpZMTA2S085UXBsaU9IaUVpenhJUlp2ckg0Z0FFbHR5STlHMC1HeC1TajlpTF9CTnl4N2EyNlNrVDhwQ3FNbjVWN3ItWHBIUWt5VkxQa3c1c0N6eHZ6ZUtEM3NTV0NBYnlVNUpiOVFSR1JRVlU?oc=5",
   "pdf": "",
   "résumé": "Générations mouvement club Saint-Laurent &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "f956b08c4b30",
+  "date": "2026-12-23 09:10",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "L'Association C.A.Mus : randonnée pédestre",
+  "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeWI1SzdsQmZGSGxfRkNRM1gwVHZlanR4S3Z0WWx5QnZnWWVIVHl2bWJmYVFvOUFmQUprVlZCZy1OYXNBdGs2X1JFQV9CdHIxTDdfbE0wRVJPbEVlX2ZiUEJpWG5WNjRrVDEwWm1RN2pjS2l1aG1KSEhfdHNMV3VNREcwUzhDX29jbUt0eG85UU5CeDl4ZnBHOFlpX1JSLWsyVG1jNVV2WVRsSlgybTd4eF9DQTRvRzR4aXpXc0tyWWoxQmdZWDVDRVMzMnhsTlFYUU42X0twX2UzVFhPRkM5WFhRNUptcEdrR2piZ1R0UElqS0ZNMmFIemJ6ZU9wNG5KakxN?oc=5",
+  "pdf": "",
+  "résumé": "L'Association C.A.Mus : randonnée pédestre &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "9a0301220fff",
@@ -2328,6 +2418,16 @@
   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSC1hajRjRHpmTG03dUh3RHdHbVFyTDZNYV9YZ3U3SEUwQTBOb19fRGMzMnJoVDBGUzZ4QnBZRW1OSnhNMTl4VUJraE1kMWtjZl9kTl9CeWppZTVlNGRTUk1VYW42aXJOWGZGeE93ZHFkWDhTVFU0aEpmdmNfQ3hZSTBPeDB3QXlQZVZubmN1Ul9QcFpvM2R3OC1WRFdHczE0LVUwX3lSWEFGTEluZjJsYXdCaFNEMGJuS0QyVnJDTVA2dE5HdHAyazBSMkdCa3VPd1FVbWNyZGtvcVFUUENUc1BrWl8yMi1tTzlVN3IzT0lfSlpJc1VhRkl4b0R6T2JUNnpoT285NlU4UVJzX001Ng?oc=5",
   "pdf": "",
   "résumé": "Après l’annulation de sa venue à La Roche-sur-Yon, Le Canon français annonce une nouvelle date en Vendée en 2027 &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "be9b3b09f88e",
+  "date": "2026-12-22 16:42",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Confort d'été et d'hiver : à la découverte des matériaux biosourcés",
+  "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQb1Z1RDR5ak1iRWVvSXo1ckdlb0RyN2w5b01vb3l5SEFuVGhWcy1NcHVhclM4U0lnVE5yRndKVTFZd0ZMWWpiYWdIT0w2R096MVRId0xqUktJUFVIVkJFNHZYT0FvT1ByUmlZemZwaEhSYWc0dGdJRHpNSVo4QjcyZVAzcFpGMzdwWGh2UWQ3STBUTFAzMWp2b0NWcVlzR0tMcXdKbmtBY3UxUGpvd2szc0FMQzdwOWpQdTV6NVpUMVhDeE5MN2ZWLWZFQjV3andVZ0xFNllfazlxQlFJYmd2YW5xTzkzUS1ORVNaVW51LXZyQTN5UzJuS21GSldjVU9RVmEwQ2dZMV93ajRaSElHZWJ4ZTZ5QnZ1OWxIZy1CdEo5aGdUZ01qa0tvUXVKQ3ZqQkxyTTU5M2dmUUo1Zjd1bTZfT0plQQ?oc=5",
+  "pdf": "",
+  "résumé": "Confort d'été et d'hiver : à la découverte des matériaux biosourcés &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "152cdc61824e",
