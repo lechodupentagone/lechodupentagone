@@ -2,51 +2,128 @@
  {
   "titre": "Chronique politique | Portage de repas : 5 % de plus en 2027 pour les bénéficiaires du CCAS. Sur quels coûts ?",
   "categorie": "Chronique politique",
-  "autres_rubriques": ["Municipal"],
-  "sources": [
-   {"nom": "CCAS de La Roche-sur-Yon, compte rendu du conseil d'administration du 16 décembre 2026 (PDF)", "lien": "https://larochesuryon.fr/app/uploads/2026/12/cr_ccas_16dec26.pdf"},
-   {"nom": "CCAS de La Roche-sur-Yon, compte rendu du conseil d'administration du 10 décembre 2025 (PDF)", "lien": "https://larochesuryon.fr/app/uploads/2025/12/cr_ccas_10dec25.pdf"},
-   {"nom": "Ville de La Roche-sur-Yon, dépliant du portage de repas à domicile (PDF)", "lien": "https://larochesuryon.fr/app/uploads/2024/10/depliant_portage_repas_a_domicile_2024.pdf"},
-   {"nom": "Euronews, l'inflation ralentit à 2,9 % en novembre (27 novembre 2026)", "lien": "https://fr.euronews.com/2026/11/27/france-linflation-ralentit-a-29-en-novembre-grace-a-la-forte-baisse-des-prix-de-lenergie"}
+  "autres_rubriques": [
+   "Municipal"
   ],
-  "article": "**Le 16 décembre, le conseil d'administration du centre communal d'action sociale (CCAS) de La Roche-sur-Yon a voté une hausse de 5 % des tarifs du portage de repas à domicile pour 2027. Après une année de gel, la hausse dépasse l'inflation récente. Elle touche des retraités et des personnes handicapées qui dépendent de ce service au quotidien : la majorité devrait publier le coût réel d'un repas livré avant de le faire payer plus cher.**\n\n## Ce qui a été voté\n\nLa délibération applique une augmentation de 5 % à la grille de 2026, potage compris. Elle a été adoptée à l'unanimité du conseil d'administration, opposition comprise. Un an plus tôt, le 10 décembre 2025, le même conseil avait choisi de ne pas augmenter les tarifs pour 2026.\n\nLe service s'adresse sans limite de durée aux retraités de 60 ans et plus et aux personnes handicapées inaptes au travail, et pour 30 jours renouvelables dans d'autres cas. La grille compte sept tranches selon les revenus, livraison comprise. Les repas sont préparés par le Centre municipal de restauration.\n\n## Une hausse au-dessus de l'inflation\n\nSelon l'estimation provisoire de l'Insee, les prix à la consommation ont augmenté de 2,9 % sur un an en novembre 2026. La hausse votée par le CCAS est donc près de deux fois plus forte. Le compte rendu ne donne aucune justification chiffrée : ni le coût de revient d'un repas, ni l'évolution du prix des denrées, ni celle des frais de livraison.\n\nLe même jour, le conseil a pourtant ajusté le budget 2026 du service : 18 000 euros d'achats de repas supplémentaires et 6 400 euros de location de véhicules. Fin 2025, une facturation complémentaire de 72 244 euros avait déjà été réglée au Centre municipal de restauration. Le coût du service augmente, mais on ne sait pas de combien par repas.\n\n## Les questions restées sans réponse\n\n- Combien coûte réellement un repas livré, et quelle part en paie le bénéficiaire selon sa tranche ?\n- Combien de personnes et de repas sont concernés chaque année ?\n- Pourquoi 5 %, quand l'inflation est sous les 3 % ?\n- La hausse est-elle la même pour toutes les tranches, y compris les plus modestes ?\n\n## Ce qui est attendu\n\nLe portage de repas est souvent ce qui permet à une personne âgée de rester chez elle. Une hausse peut se justifier si les coûts augmentent, à condition de le montrer. La majorité devra être jugée sur sa capacité à publier, en même temps que les nouveaux tarifs, le coût d'un repas et le nombre de bénéficiaires.\n\n*En pratique : renseignements au CCAS, 10 rue Delille, ou au 02 51 47 45 95, du lundi au vendredi de 9 h à 12 h et de 14 h à 17 h.*",
-  "legende_instagram": "🍽️ Portage de repas : 5 % de plus en 2027.\n\nLe CCAS de La Roche-sur-Yon a voté le 16 décembre une hausse de 5 % des tarifs du portage de repas à domicile. Les tarifs avaient été gelés pour 2026. L'inflation est de 2,9 % sur un an. Aucun coût par repas n'est publié pour justifier l'écart. Combien coûte un repas livré ? Combien de bénéficiaires ? Notre point de vue.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #ChroniquePolitique #PointDeVue #CCAS #Seniors #Yonnais",
-  "texte_facebook": "🍽️ Chronique politique | Portage de repas : 5 % de plus en 2027. Sur quels coûts ?\n\nLe 16 décembre, le conseil d'administration du CCAS de La Roche-sur-Yon a voté, à l'unanimité, une hausse de 5 % des tarifs du portage de repas à domicile pour 2027, potage compris. Pour 2026, les tarifs avaient été maintenus.\n\nCe service concerne surtout des retraités de 60 ans et plus et des personnes handicapées. La hausse est près de deux fois supérieure à l'inflation (2,9 % sur un an en novembre selon l'Insee), et le compte rendu ne donne ni le coût d'un repas ni le nombre de bénéficiaires. Avant de faire payer plus, la majorité doit publier ces chiffres.\n\nSource : CCAS de La Roche-sur-Yon (comptes rendus des 10 décembre 2025 et 16 décembre 2026), Insee via Euronews.",
+  "sources": [
+   {
+    "nom": "CCAS de La Roche-sur-Yon, compte rendu du conseil d'administration du 16 décembre 2026 (PDF)",
+    "lien": "https://larochesuryon.fr/app/uploads/2026/12/cr_ccas_16dec26.pdf"
+   },
+   {
+    "nom": "CCAS de La Roche-sur-Yon, compte rendu du conseil d'administration du 10 décembre 2025 (PDF)",
+    "lien": "https://larochesuryon.fr/app/uploads/2025/12/cr_ccas_10dec25.pdf"
+   },
+   {
+    "nom": "Ville de La Roche-sur-Yon, dépliant du portage de repas à domicile (PDF)",
+    "lien": "https://larochesuryon.fr/app/uploads/2024/10/depliant_portage_repas_a_domicile_2024.pdf"
+   },
+   {
+    "nom": "Euronews, l'inflation ralentit à 2,9 % en novembre (27 novembre 2026)",
+    "lien": "https://fr.euronews.com/2026/11/27/france-linflation-ralentit-a-29-en-novembre-grace-a-la-forte-baisse-des-prix-de-lenergie"
+   },
+   {
+    "nom": "actu.fr / Journal du Pays Yonnais, la Ville va augmenter les impôts (9 décembre 2026)",
+    "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/nous-navons-pas-dautres-choix-la-ville-va-augmenter-les-impots-a-la-roche-sur-yon_65158158.html"
+   },
+   {
+    "nom": "actu.fr / Journal du Pays Yonnais, la redevance incitative va augmenter en 2027 (17 décembre 2026)",
+    "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/dechets-le-tarif-de-la-redevance-incitative-de-cette-agglomeration-de-vendee-va-augmenter-en-2027_65191606.html"
+   }
+  ],
+  "article": "**Le 16 décembre, le conseil d'administration du centre communal d'action sociale (CCAS) de La Roche-sur-Yon a voté une hausse de 5 % des tarifs du portage de repas à domicile pour 2027. Après une année de gel, la hausse dépasse l'inflation récente. Elle s'ajoute, pour 2027, à la hausse de la taxe foncière annoncée par la Ville et à celle de la redevance des déchets votée par l'Agglo. Elle touche des retraités et des personnes handicapées qui dépendent de ce service au quotidien : la majorité devrait publier le coût réel d'un repas livré avant de le faire payer plus cher.**\n\n## Ce qui a été voté\n\nLa délibération applique une augmentation de 5 % à la grille de 2026, potage compris. Elle a été adoptée à l'unanimité du conseil d'administration, opposition comprise. Un an plus tôt, le 10 décembre 2025, le même conseil avait choisi de ne pas augmenter les tarifs pour 2026.\n\nLe service s'adresse surtout aux retraités de 60 ans et plus et aux personnes handicapées. La grille compte sept tranches selon les revenus, livraison comprise.\n\n## Une hausse au-dessus de l'inflation\n\nSelon l'estimation provisoire de l'Insee, les prix à la consommation ont augmenté de 2,9 % sur un an en novembre 2026. La hausse votée par le CCAS est donc près de deux fois plus forte. Le compte rendu ne donne aucune justification chiffrée : ni le coût de revient d'un repas, ni l'évolution du prix des denrées, ni celle des frais de livraison.\n\nLe même jour, le conseil a pourtant ajusté le budget 2026 du service : 18 000 euros d'achats de repas supplémentaires et 6 400 euros de location de véhicules. Fin 2025, une facturation complémentaire de 72 244 euros avait déjà été réglée au Centre municipal de restauration.\n\n## Une hausse de plus en 2027\n\nCette décision ne tombe pas seule. Le 8 décembre, la majorité municipale a annoncé une hausse de près de trois points du taux de la taxe foncière sur le bâti pour 2027. Le 17 décembre, l'Agglo a fixé une hausse de 1,8 % de la redevance incitative des déchets. Les trois décisions relèvent de trois budgets différents, Ville, Agglo et CCAS, et ne touchent pas les mêmes personnes. Mais un retraité propriétaire de son logement et bénéficiaire du portage de repas peut cumuler les trois hausses l'an prochain. Aucune présentation d'ensemble ne permet de mesurer ce que ces décisions représentent ensemble pour un foyer yonnais.\n\n## Les questions restées sans réponse\n\n- Combien coûte réellement un repas livré, et quelle part en paie le bénéficiaire selon sa tranche ?\n- Combien de personnes et de repas sont concernés chaque année ?\n- Pourquoi 5 %, quand l'inflation est sous les 3 % ?\n- La hausse est-elle la même pour toutes les tranches, y compris les plus modestes ?\n- La Ville, l'Agglo et le CCAS ont-ils mesuré l'effet cumulé de leurs hausses 2027 sur un foyer type ?\n\n## Ce qui est attendu\n\nUne hausse peut se justifier si les coûts augmentent, à condition de le montrer. La majorité devra être jugée sur sa capacité à publier, en même temps que les nouveaux tarifs, le coût d'un repas et le nombre de bénéficiaires, et sur sa capacité à présenter l'addition complète de 2027 aux Yonnais.\n\n*En pratique : renseignements au CCAS, 10 rue Delille, ou au 02 51 47 45 95, du lundi au vendredi de 9 h à 12 h et de 14 h à 17 h.*",
+  "legende_instagram": "🍽️ Portage de repas : 5 % de plus en 2027.\n\nLe CCAS de La Roche-sur-Yon a voté le 16 décembre une hausse de 5 % des tarifs du portage de repas à domicile. Les tarifs avaient été gelés pour 2026. L'inflation est de 2,9 % sur un an. Aucun coût par repas n'est publié pour justifier l'écart. Et la hausse s'ajoute à celles de la taxe foncière et de la redevance déchets. Combien coûte un repas livré ? Combien de bénéficiaires ? Notre point de vue.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #ChroniquePolitique #PointDeVue #CCAS #Seniors #Yonnais",
+  "texte_facebook": "🍽️ Chronique politique | Portage de repas : 5 % de plus en 2027. Sur quels coûts ?\n\nLe 16 décembre, le conseil d'administration du CCAS de La Roche-sur-Yon a voté, à l'unanimité, une hausse de 5 % des tarifs du portage de repas à domicile pour 2027, potage compris. Pour 2026, les tarifs avaient été maintenus.\n\nCe service concerne surtout des retraités de 60 ans et plus et des personnes handicapées. La hausse est près de deux fois supérieure à l'inflation (2,9 % sur un an en novembre selon l'Insee), et le compte rendu ne donne ni le coût d'un repas ni le nombre de bénéficiaires. Elle s'ajoute à la hausse de la taxe foncière annoncée par la Ville et à celle de la redevance des déchets (+1,8 %) votée par l'Agglo. Avant de faire payer plus, la majorité doit publier ces chiffres et l'addition complète de 2027.\n\nSource : CCAS de La Roche-sur-Yon (comptes rendus des 10 décembre 2025 et 16 décembre 2026), Insee via Euronews, Journal du Pays Yonnais.",
   "carrousel": [
-   {"titre": "Ce qui est voté", "texte": "Le 16 décembre, le CCAS a adopté à l'unanimité une hausse de 5 % des tarifs du portage de repas pour 2027, potage compris."},
-   {"titre": "Après un an de gel", "texte": "Le 10 décembre 2025, le même conseil avait décidé de ne pas augmenter les tarifs pour 2026."},
-   {"titre": "Plus que l'inflation", "texte": "Les prix ont augmenté de 2,9 % sur un an en novembre 2026, selon l'estimation provisoire de l'Insee."},
-   {"titre": "Les chiffres manquants", "texte": "Coût réel d'un repas livré, nombre de bénéficiaires, effet sur chaque tranche : rien n'est publié."},
-   {"titre": "Ce qu'on attend", "texte": "Des tarifs qui augmentent doivent s'appuyer sur des coûts publiés. La majorité doit les rendre publics."}
+   {
+    "titre": "Ce qui est voté",
+    "texte": "Le 16 décembre, le CCAS a voté une hausse de 5 % des tarifs du portage de repas pour 2027. Ils étaient gelés en 2026."
+   },
+   {
+    "titre": "Une hausse de plus",
+    "texte": "En 2027 : taxe foncière en hausse de près de 3 points (Ville), redevance déchets +1,8 % (Agglo), portage de repas +5 % (CCAS)."
+   },
+   {
+    "titre": "Plus que l'inflation",
+    "texte": "Les prix ont augmenté de 2,9 % sur un an en novembre 2026, selon l'estimation provisoire de l'Insee."
+   },
+   {
+    "titre": "Les chiffres manquants",
+    "texte": "Coût réel d'un repas livré, nombre de bénéficiaires, effet sur chaque tranche : rien n'est publié."
+   },
+   {
+    "titre": "Ce qu'on attend",
+    "texte": "Des tarifs qui augmentent doivent s'appuyer sur des coûts publiés. La majorité doit les rendre publics."
+   }
   ],
   "reel": [
    "Portage de repas : 5 % de plus en 2027",
    "Le CCAS a voté la hausse le 16 décembre",
-   "Les tarifs avaient été gelés en 2026",
    "L'inflation est de 2,9 % sur un an",
+   "Après la taxe foncière et la redevance déchets",
    "Aucun coût par repas n'est publié",
-   "Combien coûte un repas livré ? Il faut le publier"
+   "Quelle addition pour les Yonnais en 2027 ?"
   ],
-  "video": {"style": "info", "sujet": ["PORTAGE", "DE REPAS"], "kickers": ["CCAS", "+5 %", "2027", "INFLATION", "COÛT ?", "TRANSPARENCE"]}
+  "video": {
+   "style": "info",
+   "sujet": [
+    "PORTAGE",
+    "DE REPAS"
+   ],
+   "kickers": [
+    "CCAS",
+    "+5 %",
+    "INFLATION",
+    "ENCORE",
+    "COÛT ?",
+    "ADDITION"
+   ]
+  }
  },
  {
   "titre": "Ancien palais de justice : des visites gratuites mercredi 30 décembre et le 6 janvier à La Roche-sur-Yon",
   "categorie": "Culture",
-  "autres_rubriques": ["Municipal"],
+  "autres_rubriques": [
+   "Municipal"
+  ],
   "sources": [
-   {"nom": "Ville de La Roche-sur-Yon, à la découverte de l'ancien palais de justice", "lien": "https://larochesuryon.fr/actualites/a-la-decouverte-de-lancien-palais-de-justice/"},
-   {"nom": "Informateur judiciaire, dans les coulisses de l'ancien palais de justice de La Roche-sur-Yon (20 décembre 2026)", "lien": "https://www.informateurjudiciaire.fr/actualites/dans-les-coulisses-de-lancien-palais-de-justice-de-la-roche-sur-yon/"},
-   {"nom": "Ouest-France, la Ville ouvre les portes de l'ancien palais de justice (27 décembre 2026)", "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/cest-une-decouverte-la-ville-de-la-roche-sur-yon-ouvre-les-portes-habituellement-fermees-de-lancien-palais-de-justice-8a66e6aa-ff7b-11f1-83ca-55352d6cd7ec"}
+   {
+    "nom": "Ville de La Roche-sur-Yon, à la découverte de l'ancien palais de justice",
+    "lien": "https://larochesuryon.fr/actualites/a-la-decouverte-de-lancien-palais-de-justice/"
+   },
+   {
+    "nom": "Informateur judiciaire, dans les coulisses de l'ancien palais de justice de La Roche-sur-Yon (20 décembre 2026)",
+    "lien": "https://www.informateurjudiciaire.fr/actualites/dans-les-coulisses-de-lancien-palais-de-justice-de-la-roche-sur-yon/"
+   },
+   {
+    "nom": "Ouest-France, la Ville ouvre les portes de l'ancien palais de justice (27 décembre 2026)",
+    "lien": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/cest-une-decouverte-la-ville-de-la-roche-sur-yon-ouvre-les-portes-habituellement-fermees-de-lancien-palais-de-justice-8a66e6aa-ff7b-11f1-83ca-55352d6cd7ec"
+   }
   ],
   "article": "**La Ville de La Roche-sur-Yon propose des visites commentées de l'ancien palais de justice, d'habitude fermé au public. Les prochaines ont lieu ce mercredi 30 décembre et le mercredi 6 janvier, à 16 h et à 18 h. Elles sont gratuites, mais il faut réserver.**\n\n## Ce que vous visitez\n\nLa visite s'intitule « Palais de justice, Conservatoire, Hôtel de Ville et d'Agglomération : un îlot au cœur de la ville ». Elle dure 45 minutes et part du hall de l'Hôtel de Ville et d'Agglomération. Elle raconte l'histoire d'un ensemble qui a accueilli successivement un tribunal, une prison et un conservatoire, avant d'être relié à l'actuel hôtel de ville.\n\n## Saviez-vous que…\n\nLa construction du palais de justice est liée à Napoléon. Après sa visite de la ville, le 8 août 1808, l'empereur affecte 300 000 francs au chantier. Entre 1804 et 1810, six projets se succèdent. Les deux propositions de l'architecte François-Marie Cormier sont écartées. C'est finalement le projet de Claude-Raphaël Duvivier, ingénieur en chef de la ville, qui est approuvé à l'été 1810.\n\nLa cour d'assises y siège dès 1811, dans un bâtiment terminé trois ans plus tard. La maison d'arrêt voisine ouvre en 1812. La prison fonctionne jusqu'en 1908 et le palais de justice jusqu'en 1974.\n\n## Et après ?\n\nL'avenir du bâtiment n'est pas encore fixé. La précédente majorité y envisageait un musée consacré à Napoléon. En avril 2026, la nouvelle municipalité a annoncé qu'elle voulait repenser ce projet, sur son contenu comme sur son emplacement. Aucun calendrier n'a été publié depuis.\n\n## Les prochaines dates\n\nAprès les vacances de Noël, les visites continuent le premier mercredi de chaque mois et les mercredis des vacances scolaires : 3 et 24 février, 3 mars, puis 7, 21 et 28 avril 2027.\n\n## En pratique\n\n- **Quand** : mercredi 30 décembre et mercredi 6 janvier, à 16 h ou à 18 h.\n- **Où** : rendez-vous dans le hall de l'Hôtel de Ville et d'Agglomération.\n- **Durée** : 45 minutes.\n- **Prix** : gratuit.\n- **Réservation** : obligatoire, sur billetterie.larochesuryon.fr.",
   "legende_instagram": "🏛️ L'ancien palais de justice ouvre ses portes.\n\nLa Ville propose des visites commentées de ce bâtiment d'habitude fermé au public. Prochaines dates : mercredi 30 décembre et mercredi 6 janvier, à 16 h et 18 h. Saviez-vous que Napoléon avait affecté 300 000 francs à sa construction après sa visite de 1808 ? La cour d'assises y a siégé de 1811 à 1974. Gratuit, 45 minutes, réservation obligatoire.\n\nLien en bio.\n\n#LaRocheSurYon #Vendée #Patrimoine #Napoléon #SortirALaRoche #Yonnais",
   "texte_facebook": "🏛️ Ancien palais de justice : des visites gratuites ce mercredi 30 décembre et le 6 janvier.\n\nLa Ville de La Roche-sur-Yon fait découvrir l'ancien palais de justice, habituellement fermé au public. La visite commentée dure 45 minutes et part du hall de l'Hôtel de Ville et d'Agglomération, à 16 h ou à 18 h. Elle est gratuite, sur réservation obligatoire (billetterie.larochesuryon.fr).\n\nVous y découvrirez un îlot qui a abrité la cour d'assises de 1811 à 1974 et une prison de 1812 à 1908. Son chantier avait été financé par Napoléon après sa visite de 1808. Autres dates : 3 et 24 février, 3 mars, 7, 21 et 28 avril.\n\nSource : Ville de La Roche-sur-Yon, Informateur judiciaire.",
   "carrousel": [
-   {"titre": "Un lieu d'habitude fermé", "texte": "La Ville propose des visites commentées de l'ancien palais de justice. Gratuit, sur réservation."},
-   {"titre": "30 décembre et 6 janvier", "texte": "Deux départs à 16 h et à 18 h, depuis le hall de l'Hôtel de Ville et d'Agglomération. Durée : 45 minutes."},
-   {"titre": "Saviez-vous que…", "texte": "Après sa visite du 8 août 1808, Napoléon affecte 300 000 francs au chantier. Les plans sont approuvés en 1810."},
-   {"titre": "Tribunal et prison", "texte": "La cour d'assises y siège de 1811 à 1974. La maison d'arrêt voisine fonctionne de 1812 à 1908."},
-   {"titre": "Réserver", "texte": "Sur billetterie.larochesuryon.fr. Autres dates : 3 et 24 février, 3 mars, 7, 21 et 28 avril."}
+   {
+    "titre": "Un lieu d'habitude fermé",
+    "texte": "La Ville propose des visites commentées de l'ancien palais de justice. Gratuit, sur réservation."
+   },
+   {
+    "titre": "30 décembre et 6 janvier",
+    "texte": "Deux départs à 16 h et à 18 h, depuis le hall de l'Hôtel de Ville et d'Agglomération. Durée : 45 minutes."
+   },
+   {
+    "titre": "Saviez-vous que…",
+    "texte": "Après sa visite du 8 août 1808, Napoléon affecte 300 000 francs au chantier. Les plans sont approuvés en 1810."
+   },
+   {
+    "titre": "Tribunal et prison",
+    "texte": "La cour d'assises y siège de 1811 à 1974. La maison d'arrêt voisine fonctionne de 1812 à 1908."
+   },
+   {
+    "titre": "Réserver",
+    "texte": "Sur billetterie.larochesuryon.fr. Autres dates : 3 et 24 février, 3 mars, 7, 21 et 28 avril."
+   }
   ],
   "reel": [
    "L'ancien palais de justice ouvre ses portes",
@@ -56,24 +133,59 @@
    "Tribunal jusqu'en 1974, prison jusqu'en 1908",
    "C'est gratuit, mais il faut réserver"
   ],
-  "video": {"style": "info", "etiquette": "PRATIQUE", "sujet": ["PALAIS DE", "JUSTICE"], "kickers": ["VISITES", "30 DÉC. · 6 JANV.", "16 H · 18 H", "1808", "1811-1974", "GRATUIT"]}
+  "video": {
+   "style": "info",
+   "etiquette": "PRATIQUE",
+   "sujet": [
+    "PALAIS DE",
+    "JUSTICE"
+   ],
+   "kickers": [
+    "VISITES",
+    "30 DÉC. · 6 JANV.",
+    "16 H · 18 H",
+    "1808",
+    "1811-1974",
+    "GRATUIT"
+   ]
+  }
  },
  {
   "titre": "Bain de la Normi : un premier bain du Nouvel an le dimanche 3 janvier à Brétignolles-sur-Mer",
   "categorie": "Vendée",
-  "autres_rubriques": ["Sport"],
+  "autres_rubriques": [
+   "Sport"
+  ],
   "sources": [
-   {"nom": "Ouest-France, Brétignolles-sur-Mer, premier bain de la Normi le 3 janvier à la Normandelière", "lien": "https://www.ouest-france.fr/pays-de-la-loire/bretignolles-sur-mer-85470/bretignolles-sur-mer-premier-bain-de-la-normi-le-3-janvier-a-la-normandeliere-9324c9c6-9049-46f7-b433-3b2e2c66691a"},
-   {"nom": "Actu.fr (via Headtopics), « Bain de la Normi » le 3 janvier : pour la première fois, un bain du Nouvel an (27 décembre 2026)", "lien": "https://fr.headtopics.com/news/bain-de-la-normi-le-3-janvier-pour-la-premiere-fois-91075224"}
+   {
+    "nom": "Ouest-France, Brétignolles-sur-Mer, premier bain de la Normi le 3 janvier à la Normandelière",
+    "lien": "https://www.ouest-france.fr/pays-de-la-loire/bretignolles-sur-mer-85470/bretignolles-sur-mer-premier-bain-de-la-normi-le-3-janvier-a-la-normandeliere-9324c9c6-9049-46f7-b433-3b2e2c66691a"
+   },
+   {
+    "nom": "Actu.fr (via Headtopics), « Bain de la Normi » le 3 janvier : pour la première fois, un bain du Nouvel an (27 décembre 2026)",
+    "lien": "https://fr.headtopics.com/news/bain-de-la-normi-le-3-janvier-pour-la-premiere-fois-91075224"
+   }
   ],
   "article": "**Un nouveau rendez-vous pour commencer l'année sur la côte vendéenne : l'association Brétignolles Sauvetage Côtier organise le premier « Bain de la Normi », dimanche 3 janvier 2027, sur la plage de la Normandelière à Brétignolles-sur-Mer. L'inscription est obligatoire.**\n\n## Le principe\n\nLa matinée commence par un échauffement en musique sur la plage. Les participants entrent ensuite dans l'eau par groupes de 20 personnes au plus, sur des créneaux d'une demi-heure à partir de 10 h. La durée du bain dépend de la température de l'eau : la règle annoncée est d'une minute par degré. Les sauveteurs de l'association surveillent la baignade. Des boissons chaudes et une collation sont prévues à la sortie de l'eau.\n\n## Pourquoi ce bain\n\nC'est une première pour l'association. Son président, Timéo Baffreau Le Roux, explique vouloir lancer une tradition de début d'année et faire connaître les activités du club au grand public.\n\n## Quelques précautions\n\nEn janvier, la mer reste froide sur la côte vendéenne. Un bain hivernal n'est pas anodin pour le cœur : les personnes qui ont des problèmes de santé ont intérêt à demander l'avis de leur médecin avant de participer. Mieux vaut entrer dans l'eau progressivement, ne pas rester au-delà du temps fixé par les organisateurs et prévoir des vêtements chauds et secs pour la sortie.\n\n## En pratique\n\n- **Quand** : dimanche 3 janvier 2027, à partir de 10 h, par créneaux de 30 minutes.\n- **Où** : plage de la Normandelière, à Brétignolles-sur-Mer.\n- **Inscription** : obligatoire, auprès de l'association Brétignolles Sauvetage Côtier.\n- **À prévoir** : maillot, serviette, vêtements chauds et chaussures faciles à enfiler.",
   "legende_instagram": "🌊 Un bain pour commencer 2027 ?\n\nPremière édition du « Bain de la Normi » le dimanche 3 janvier, plage de la Normandelière à Brétignolles-sur-Mer. L'association Brétignolles Sauvetage Côtier organise un échauffement en musique, puis des bains par groupes de 20, à partir de 10 h. Une minute dans l'eau par degré, sous la surveillance des sauveteurs. Boissons chaudes à la sortie. Inscription obligatoire.\n\nLien en bio.\n\n#Vendée #Bretignolles #BainDuNouvelAn #SauvetageCotier #LaRocheSurYon #Yonnais",
   "texte_facebook": "🌊 Bain de la Normi : un premier bain du Nouvel an le dimanche 3 janvier à Brétignolles-sur-Mer.\n\nL'association Brétignolles Sauvetage Côtier lance un nouveau rendez-vous sur la plage de la Normandelière. Après un échauffement en musique, les baigneurs entrent dans l'eau par groupes de 20 au maximum, sur des créneaux d'une demi-heure à partir de 10 h. Le temps dans l'eau est fixé à une minute par degré de température, sous la surveillance des sauveteurs. Boissons chaudes et collation à l'arrivée.\n\nL'inscription est obligatoire. En cas de problème de santé, demandez l'avis de votre médecin avant de vous lancer dans une eau froide.\n\nSource : Ouest-France, actu.fr.",
   "carrousel": [
-   {"titre": "Une première", "texte": "Brétignolles Sauvetage Côtier organise le premier Bain de la Normi, dimanche 3 janvier, plage de la Normandelière."},
-   {"titre": "Le déroulé", "texte": "Échauffement en musique, puis bains par groupes de 20 au plus, sur des créneaux de 30 minutes dès 10 h."},
-   {"titre": "Une minute par degré", "texte": "Le temps dans l'eau dépend de sa température. Les sauveteurs de l'association surveillent la baignade."},
-   {"titre": "En pratique", "texte": "Inscription obligatoire. Boissons chaudes à la sortie. Avis médical conseillé en cas de problème de santé."}
+   {
+    "titre": "Une première",
+    "texte": "Brétignolles Sauvetage Côtier organise le premier Bain de la Normi, dimanche 3 janvier, plage de la Normandelière."
+   },
+   {
+    "titre": "Le déroulé",
+    "texte": "Échauffement en musique, puis bains par groupes de 20 au plus, sur des créneaux de 30 minutes dès 10 h."
+   },
+   {
+    "titre": "Une minute par degré",
+    "texte": "Le temps dans l'eau dépend de sa température. Les sauveteurs de l'association surveillent la baignade."
+   },
+   {
+    "titre": "En pratique",
+    "texte": "Inscription obligatoire. Boissons chaudes à la sortie. Avis médical conseillé en cas de problème de santé."
+   }
   ],
   "reel": [
    "Un bain de mer pour commencer 2027 ?",
@@ -83,6 +195,21 @@
    "Une minute dans l'eau par degré",
    "Inscription obligatoire auprès des sauveteurs"
   ],
-  "video": {"style": "info", "etiquette": "PRATIQUE", "sujet": ["BAIN DU", "NOUVEL AN"], "kickers": ["3 JANVIER", "BRÉTIGNOLLES", "10 H", "PAR 20", "1 MIN / °C", "INSCRIPTION"]}
+  "video": {
+   "style": "info",
+   "etiquette": "PRATIQUE",
+   "sujet": [
+    "BAIN DU",
+    "NOUVEL AN"
+   ],
+   "kickers": [
+    "3 JANVIER",
+    "BRÉTIGNOLLES",
+    "10 H",
+    "PAR 20",
+    "1 MIN / °C",
+    "INSCRIPTION"
+   ]
+  }
  }
 ]
