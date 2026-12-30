@@ -1,5 +1,485 @@
 [
  {
+  "id": "cb7f2889556d",
+  "date": "2026-12-30 20:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Basket. Gabby Williams élue joueuse de l’année par les fans, hommes et femmes confondus",
+  "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPazFPa09fa1Fxa24tVDZ4SXlWaU1OX0s5ZXB5SmNzV1lxUmVqcnFxZEVDeW1YLXh4dHdhY3dqRGlJeUlHZzc0RDdPcVp6VElMWEx5ejRZeFdGZTVCVkg4amdrVWt1QmxkUkFobF9ESkxOdmZJT1B1cWR6b1ZuWHdHV19odjlSZDZyNnRudE1kZ2lLSXpYWXpvaTQ3dldHQndHSXhfUGtwcEJraGlvYVU3YXZibDQtV19uY2U2UVJKSV9SdTdLd2l2eWJCWlVCRkVlZERCZk4xMkdac09zVzJhZHJjQnE4UWhPcUdPUzI5VlVQaHVL?oc=5",
+  "pdf": "",
+  "résumé": "Basket. Gabby Williams élue joueuse de l’année par les fans, hommes et femmes confondus &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "6a8ad9cdcf27",
+  "date": "2026-12-30 19:41",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Tentative de fuite de la police, absence de gilets de sauvetage… On en sait plus sur les circonstances du drame et la mort de Diogenes",
+  "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQeE00VXhGeUhSMVNnazJXVnBwLXo2aVJ4LV8wXzlIQURZczBJX0xWWWpBT2ExZlFqQlB6SXJOMUNzelRwZVpBc2J3RWdLYlRsWklmN0VTVmxfNWxPcmhsREJjQUR4aXlEcm9uTXE2T0YtbFV1ZnYwRnhDV01hUmozZjVFSHNoR1MzSF9Sd1pCeFNfRjBtU2J0YzI2dHctTVpfcWZSR3lNbTlsZTdiUVo2ek1DN0VCbHh6LVNjcXlLZWZJLUlqNTBCb0VQUkhlOEdoTlFNZ1lVdGpYS2JHZ29qSFBoQzQ3RHBweG8zOVVwUGxybTFvNDd0VjNOWi0zc2lEMjZlcW94NTV5aTZXanl6elVWbzNvWEszb2JnVWh5cFpmanZfY3ZnV24xNWM1djFHZWVpMTQ4OA?oc=5",
+  "pdf": "",
+  "résumé": "Tentative de fuite de la police, absence de gilets de sauvetage… On en sait plus sur les circonstances du drame et la mort de Diogenes &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "faa69a95f0f4",
+  "date": "2026-12-30 19:18",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La DNCG ferme les yeux... mais les joueurs du FC Montlouis attendent toujours leurs salaires impayés",
+  "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdFhJMGlRbVZZazlSdnFyRVdkU2pBVWhGZXUtRmY4TmtHcDVHX1NRWEhUUXI1am9jRDZjenloSWc1VktuNjdibVpiaGV5V0wxdk1oSTVrTm5LeXZlTnJnUnVMUXdKdWgxWHNkYS12c0pwVTlwUEtkUmg3U21neE9aNHRKUkV5UEZsTnI3UDFGV1RUZEJJNFhjMVR1dnZNZjdUS3ZWMTN6RnBpeXJJZWxPbHAzcXRWSzVxRHZ0azNqWjV1Zm9sd2JqS1VPTlpOeWc?oc=5",
+  "pdf": "",
+  "résumé": "La DNCG ferme les yeux... mais les joueurs du FC Montlouis attendent toujours leurs salaires impayés &nbsp;&nbsp; Foot Amateur"
+ },
+ {
+  "id": "6b35ccf29215",
+  "date": "2026-12-30 19:10",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La préfecture de Vendée dépose un arrêté temporaire interdisant la vente de boissons alcoolisées la nuit du Nouvel an",
+  "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPVm5Xc3JXMnVGTmlhTG5qSHQybEJadm95Y1VVLVBnc1pfTUdNR0w1SDBHT2Q5Z0tlUF9vN3d6WEdSQmlRbWlUWkpfb2V3cFhfem1kT25tS00ydHFsZVIzREFTNmlsUDlqYXNPekFscXZXSFJHdzRTVUxkZEZkWVkwbWNnb2JrMXZFTVpBN1lydmRxVkthU3h0MllNSXJacng4QUFFZFMwbDhweE1nSFlmV3Z5NERjcVdPU3FEcEFDOTFWcGVUSkVkSUJNenoydHNMMVY4R3ZyOV80al84NmZWdU9VdVQ5b3NGQ0N4cWkwR3BjeTY4VmhTa0pVMjRPZzBJWFFXVDRtZk5MZnlHWDE0WlFIYmJocTQxY0xWeVZIeWRFV09UZWNEUDRqY3B2cGc?oc=5",
+  "pdf": "",
+  "résumé": "La préfecture de Vendée dépose un arrêté temporaire interdisant la vente de boissons alcoolisées la nuit du Nouvel an &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "d48952a6eb6a",
+  "date": "2026-12-30 19:07",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Film - Dune : troisième partie VO",
+  "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMklUM0wwWGtTNWx2eGh6MDJLUnhObklBejFKYnE0WEVDS2EtUXJXaFQxbzRFdVVndFIzakVJMmJ6cFlxdFhqMTc3T1MwRVF2MEcydWlYbWhPV1Nyc0xWLVh6aGdJVmtud0xFbEktNWthVjhPZzBOOVBSWVE0NnljQklTV1dWUURnTlNVc19DeVAyWjg2TmJoRl9fTHFieXVfUDdSbUdhelRJRXRidkNqUVVTeVNQaXdTc2g0ejhB?oc=5",
+  "pdf": "",
+  "résumé": "Film - Dune : troisième partie VO &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "96d39d49fbed",
+  "date": "2026-12-30 19:07",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Film - I Play Rocky",
+  "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUZMV2tKUVBSQ3VCWnBzaFplNGxNLWtjUFBZUTV2aFhVZTFLQWplUFE1Wmcwc3c5cngtQl9oNW82QW5Uajl1NktIS0xnNm95ancwZjEydkt3ckNBZkV2eThpM1FuWklLRnY4bXQxSkR1NUtPLS03Y1JDNUZ1U1BuVHI4cEVtMEpFSzhqRVNFYmRpTGJuUUZfYmNxYzRDZFE0cGNqcUhmOEpLSUtHVlE?oc=5",
+  "pdf": "",
+  "résumé": "Film - I Play Rocky &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "9bcc73ca43c8",
+  "date": "2026-12-30 19:05",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Film - The Last Pickpocket in New York (VO)",
+  "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbjViSkhLVGpkZWQwUmFxV3ZSLVpSS0ZWZEQ5NUk3eFVVYjd5dUlkZXBHT1lZT3E1M3hTeVMycXdZNnppclRKT1o5TmJRM3lYWjctcW4wVHd5WEhCcXRmX2pQelJheDdjTGk4VDQzZnVsaWRzTTNwSkxxZHlDVHVyeVRuZ29ScEItYk5qUFdMYnlKV2lGSW4weWhyc2FFcER4SGIxbW9KN194eFNCV0otOVhXQlZEMUNybVJOVDdVY20zUFd1YlhjOUJ2MA?oc=5",
+  "pdf": "",
+  "résumé": "Film - The Last Pickpocket in New York (VO) &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "b8ced28546fc",
+  "date": "2026-12-30 19:05",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Film - Les Cœurs affamés (VO)",
+  "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWm9iRS1YUEFPOFBjTUZlLUpIY2c0ZjZadDRueHN5QXZrMXdWcmhuMjZFZy10N0t0S0lvZUExR1hpWXVEeFJLT2ducEIwSlhqSEFfQXJ3V0FKdm9Xdlp6N25GWFlEdWo1d3dVWFJpQ2dhaDNDTkNpWm11RUJQT0pUSG9EQmpSMUhqbjY0Q09aV1dOUVFrc3lJZ092UGVqMzJCQmE2eFd0NWc5aFNhbjRWUnVadVBrWGly?oc=5",
+  "pdf": "",
+  "résumé": "Film - Les Cœurs affamés (VO) &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "c642da89b5c1",
+  "date": "2026-12-30 18:58",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Coupe de France. En seulement trois jours, l’US Concarneau a vendu 7 000 billets pour le 16es de finale contre le PSG",
+  "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQbDFSVlNkUE5yVmVZZFJYd3dyc0Yzel9lVF91Y3REZ2JqUlB5WS1sNXJ1LThQWmEzMEpQRmlpT3hfZC1VZ0wwOVFWUWIzNEFYRVVLWThWT19hSjhlcDhwRVJyblVoR3hiTXF5ejl6enFJWnBvSTRfUTBxVVdSWDJMTnFsTFFkTV9weFg1c0pXVmo0WGoxN19pNDFmZm5IdUo2Q3lyOEJNd2RuVmk1V0NwMHpibndoNU1HcWdQenNpMEtHZ2wzWEdlMjNBUDN6WUVPSFJ0ZEFmNjZka2RnS3dlVmVHM1ZCUjFnbnA5SERxSjBZa0ZCUlhnVlltUjFjRFdmWmxHSGpOakVqZE5ZT09OUVJ6djNWa001eFFVeUtrN0NvQWZ0aHdmdFM5bnlvdlBLMEE?oc=5",
+  "pdf": "",
+  "résumé": "Coupe de France. En seulement trois jours, l’US Concarneau a vendu 7 000 billets pour le 16es de finale contre le PSG &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "b70282db4a30",
+  "date": "2026-12-30 18:51",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Film - Mariage au goût d'orange",
+  "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaXA4RTBIMzdfc290bTV2MUI0WDdrT1NqMmJxdUROVnJXR0xUZjZBYVFPWUJHZC1JbjRLaEQ1eEpacDJVUy0wVFJUNVhzUGxIVGw1N3JrQk9nVGxNWV9KRGVYQ1RHRVBZSFo5dlNJZDE5ekd3VHVDc1NVUGxiYy1YcTE5NG9rN2NSUGkwX05ZOWl0NzZNZkhsdW9NRjlrU0JuWGRfeWpmaDVfME44bHU1clJzN20yTnItUDRuQzRn?oc=5",
+  "pdf": "",
+  "résumé": "Film - Mariage au goût d'orange &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "21fe46a8212f",
+  "date": "2026-12-30 18:14",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Grâce à un élan de solidarité, cette parade des tracteurs de Noël a pu avoir lieu en Vendée",
+  "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY2J2ckVpdW9FeXJyODFpaG5ST2U3TXM4amtIVlprU0RlZmNZcHllSFJaMUZPNGQ1VnFFMWFrRDdTZnY4cnNHcFFhTXZBYkY2czRwZVFLemRBMW90LTF6VU1SaXFtVWxibTFKT3RnaWRlNHVOWlFDdkJZM0llMGtLc0pYblpIRmdPT0Qxand2VnBhOUJ1d2JMMVVWUm5PV1ZZQ09vc1RKOG5ISEFXQjNEZENPV3V0SnZNQWt1ZnhfbV9kOTBQbTMwZnZ5emlnc1QyQUZTOFNjdmNvZTFtSm1ucjAtTDVQc3kxcC1J?oc=5",
+  "pdf": "",
+  "résumé": "Grâce à un élan de solidarité, cette parade des tracteurs de Noël a pu avoir lieu en Vendée &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "c04bec3eebe7",
+  "date": "2026-12-30 18:05",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Ligue 3. Record de points, série d’invincibilité, penalties stoppés… Les statistiques marquantes du Vendée FC La Roche à la mi-saison",
+  "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNM2ZIeDFuUC1NWFhXUUJRREJOdEVmMEI0akJUNHR3WjZGVEQ2RnN6VU13MzhmMFBualFwc3ZVR0JIMnhfVEF2X1JPNXpxUFFhSDRnWlZZY3VMbmQ3VmpQdEtFb3I4d3k4OVlQaHpwTHVSb01CX09jYktwaF9tcnlxRmR0UkJpUHdLbkw4WDVhTll6WVRGZVpfTXBtRU5TM0pDT2pESXVyN0xxaUdaMkV6eDlxV18yY3k5eklqOEN2bjROeUtSWjhQaUl5d2JGSExyVXRkcDhtV2oyeVZYUm55SHZMc3hmLVgyLUZHb2VhWGhJaW10d1VBNWJZSXhtQTY5ZnA5d29NREVKdGFzVnV0dDJ1OEd5bFB2NDNERXg4MWJWMnMtRDR1cE9QTlJkamhORWNCOXFwTHZZUldhSkZDNDMydE9NWGc?oc=5",
+  "pdf": "",
+  "résumé": "Ligue 3. Record de points, série d’invincibilité, penalties stoppés… Les statistiques marquantes du Vendée FC La Roche à la mi-saison &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "336b8ed0d85d",
+  "date": "2026-12-30 17:07",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Le prix du diesel va fortement baisser au Luxembourg ce jeudi : voici le futur tarif",
+  "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRWFwRVdVZ3V6VGkzbFZHdllxbURrNVhVTXZHUkhOV1pXaHo1aUVRd1dfOEtIZmJZSU1GekpieUNwc0tWU3ByS2xXQldKNGU2UVNZWi1aUk1QeTE4RzhyUEZqYThWNThYaHFaTEQxeG0tY0xaWmhCMjhILU9rWS1fbEg5V3Z1UHZlX1VXcUQ2MDd6aFlrTUNqR2R2aHBTZnlVVXM1ejZTaDhPajdjS3dtUkswclo4eFF3emRJMTBB?oc=5",
+  "pdf": "",
+  "résumé": "Le prix du diesel va fortement baisser au Luxembourg ce jeudi : voici le futur tarif &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "cd4560fb47a3",
+  "date": "2026-12-30 17:04",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "La Justice permet la démolition d’une villa du XIXe siècle en bord de mer : ce maire de Vendée réitère son refus en 2026",
+  "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRTJMeVN4SWJyNjZsdndIVXNCcVZOUHQxZDZ2TWtSbFNWWmJuV3dxd0FOWUNMcWw0RElNY1RxeGlQdVY5MGtLdklXX0R0WGF6cFJhRE5IN2FXelRNSjdSdXlkQTNJREUwUDRFNTNYcTRfR2s0dGdVN010Vng0VWJMblRZaEdwTjdkQnRZSk5JeC1Ta285WEFkTkgtRHVYdGdRamlXX3lBRkJGdXp4VlNlOWZROUVwODdyNVU2WWpCQnJqSUdEaDRPNHlfaktSX1ZxUGF2c2FRWE9GZzc0TXhaWjVGeFg5VG9odHZrN2RKdTlFY2kySTBBUU56WkxGTEV5cHNKRUJvZlFxc0VIMTRfWWpnS193VHVPVXc?oc=5",
+  "pdf": "",
+  "résumé": "La Justice permet la démolition d’une villa du XIXe siècle en bord de mer : ce maire de Vendée réitère son refus en 2026 &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "307794ca35f0",
+  "date": "2026-12-30 17:00",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Je me constitue une clientèle fidèle ». Pierre Maupois, l’apprenti devenu chef d’entreprise à Challans",
+  "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNR0ZlZXBBSGx5dUlNYkdYQlZHdHhVWVhrTmJ6ZktLUHd2Z0dUb3pZUFB3U1p6QUNid2EwYjd6NkJJV05BaElzR0trQzllRVJOVnZhelFrUWp3QjZwUElGdFJMaWM4b09zZlVCRFJORktlUklwMGhNY1luV3hSd05teE9OZGNKZnAwQWJKYnBMZUd6aHhXdl82MDQtNE9SdXpNSTBERFNnWExKSWM3NWk1ZUN6WERMVUJMRGlSQlUyNUlCY0FTNFg1a0V6WUl0bFN2YkdvZEJxU2hXSDdmRGZvZ3ZEYWlQRmRHaHRNUkxoZzJMa2hUTWFTWkVQTURBOUdhMlJGaTctZm5SOWpJbGl2SmJRUU5tY1dnRkFMWHl3?oc=5",
+  "pdf": "",
+  "résumé": "« Je me constitue une clientèle fidèle ». Pierre Maupois, l’apprenti devenu chef d’entreprise à Challans &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "307794ca35f0",
+  "date": "2026-12-30 17:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Je me constitue une clientèle fidèle ». Pierre Maupois, l’apprenti devenu chef d’entreprise à Challans",
+  "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNR0ZlZXBBSGx5dUlNYkdYQlZHdHhVWVhrTmJ6ZktLUHd2Z0dUb3pZUFB3U1p6QUNid2EwYjd6NkJJV05BaElzR0trQzllRVJOVnZhelFrUWp3QjZwUElGdFJMaWM4b09zZlVCRFJORktlUklwMGhNY1luV3hSd05teE9OZGNKZnAwQWJKYnBMZUd6aHhXdl82MDQtNE9SdXpNSTBERFNnWExKSWM3NWk1ZUN6WERMVUJMRGlSQlUyNUlCY0FTNFg1a0V6WUl0bFN2YkdvZEJxU2hXSDdmRGZvZ3ZEYWlQRmRHaHRNUkxoZzJMa2hUTWFTWkVQTURBOUdhMlJGaTctZm5SOWpJbGl2SmJRUU5tY1dnRkFMWHl3?oc=5",
+  "pdf": "",
+  "résumé": "« Je me constitue une clientèle fidèle ». Pierre Maupois, l’apprenti devenu chef d’entreprise à Challans &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "61c1e7ac0d0f",
+  "date": "2026-12-30 17:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« 64 affûtages en une matinée » : de retour dans le Sud Vendée, le rémouleur Thomas Poulard aiguise les lames des habitants",
+  "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNRjFjd1RzeFRncGdlMEdQLVBGYkl5c29LLWJwam1YZFpqRTZ0SVBMOE1jWXhOUlpBZDNBVmdlem5yNVZWLVdRM084WWItTUZIUTMwak5VR1l6al9LZkRoYWZULVJ2UEJXeUFXbVFwOTYxYmo0amJBSUttQzNnRS1GaEg1RjlfTEpBcmx4YkptREV4SXJNUzdrTFVZSkU2Qks2dHVnX3RuQ2FkdEt2WkRIYjl1U1J1R2xKV1JDREVlU0tTaVJ4NTY1TGZLVXFWQ19tUXRSMDJNOFVmSVRuNzQ5XzdRa3I5Ny1QR3hCSVB0VnduYmhHc3dJTlpIOHlUYUtPaUlWZjZHTmJLcTB5WUdDN01PU2dfdjZLeHVDWEVDUVpTeWlfNUI5cmtHdU0yUWFzM05zY2l6LTdSYUVpTmhPSWZvQQ?oc=5",
+  "pdf": "",
+  "résumé": "« 64 affûtages en une matinée » : de retour dans le Sud Vendée, le rémouleur Thomas Poulard aiguise les lames des habitants &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "5fed94921cfc",
+  "date": "2026-12-30 16:55",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Après le Grand palais à Paris, ce sculpteur équestre vendéen expose une de ses œuvres au Haras national de La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNUlplMnZsdnNnRngwUXlXR09kZENXYUhQSHJTcEdRSEJUZDZ1aVZTQ1ljSHpMekpHSWFFRkQxRWhkTkloMC1XZFUtRXQ1Z0NDbm5SMVVJdkJsSXRSX1BtZlpxa2RZMjhtVmU4RUw4VkJUTUt4RDlqSHFfV3RSelFRRnBHYnJUUEF3U0dFSmhhbThwanV3eHpTR0RRc2gzSlpULTNhdkw5QUlpR3JqTnoxWkNLWTVCRVpFWHNscVhSMkhTOV9FaHRSNl9YcHNEWG1Yc0hibVpYb215T3dYTEpXWlEtbmdVSVpNbFJkaVkxSVoyemJBOFhUeks2SWZMZnd2SVE5MkthOG9MUkJqWGdEUGlnQmxleHBQYVBNN1ZFRTdHc29ibUdhaWhNNkJHNTNIMVFkZ09nRl9TZnRmTXRMN01PTnc2ZS1Xemc?oc=5",
+  "pdf": "",
+  "résumé": "Après le Grand palais à Paris, ce sculpteur équestre vendéen expose une de ses œuvres au Haras national de La Roche-sur-Yon &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "5fed94921cfc",
+  "date": "2026-12-30 16:55",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Après le Grand palais à Paris, ce sculpteur équestre vendéen expose une de ses œuvres au Haras national de La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNUlplMnZsdnNnRngwUXlXR09kZENXYUhQSHJTcEdRSEJUZDZ1aVZTQ1ljSHpMekpHSWFFRkQxRWhkTkloMC1XZFUtRXQ1Z0NDbm5SMVVJdkJsSXRSX1BtZlpxa2RZMjhtVmU4RUw4VkJUTUt4RDlqSHFfV3RSelFRRnBHYnJUUEF3U0dFSmhhbThwanV3eHpTR0RRc2gzSlpULTNhdkw5QUlpR3JqTnoxWkNLWTVCRVpFWHNscVhSMkhTOV9FaHRSNl9YcHNEWG1Yc0hibVpYb215T3dYTEpXWlEtbmdVSVpNbFJkaVkxSVoyemJBOFhUeks2SWZMZnd2SVE5MkthOG9MUkJqWGdEUGlnQmxleHBQYVBNN1ZFRTdHc29ibUdhaWhNNkJHNTNIMVFkZ09nRl9TZnRmTXRMN01PTnc2ZS1Xemc?oc=5",
+  "pdf": "",
+  "résumé": "Après le Grand palais à Paris, ce sculpteur équestre vendéen expose une de ses œuvres au Haras national de La Roche-sur-Yon &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "bdeca092c63f",
+  "date": "2026-12-30 16:52",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Diagnostiqué à tort d’un cancer, il subit quatre séances de chimio inutiles",
+  "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTd5NFludWJRYVdRWS1lZDRXaW02a2lCTzJoc1lKMVozU0NmdVc3aEItdDV4eUlrNHBPY0doZUFTN0Z2aVVvMlVMUmNMdTlaMHF1eVoxUXlVak9vZGxOTWVpUmg4a3JEbDhLb250ekZaZDB5WUxiZ1B0b05rczlTcG9NQVBYdjNvOExNWDZRTXp6WDZUQXlkeWpBTXFvdHh0OVczYkZzc0Z4WWl4WGxpcVhZb05NdzlETXF0ejZ2SDc1QQ?oc=5",
+  "pdf": "",
+  "résumé": "Diagnostiqué à tort d’un cancer, il subit quatre séances de chimio inutiles &nbsp;&nbsp; 20 Minutes"
+ },
+ {
+  "id": "d02079b1db34",
+  "date": "2026-12-30 16:52",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Meuse : suite à des malfaçons, des interventions sont prévues dans cette rue de Bar-le-Duc",
+  "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT1RiVnZtbERmYkpXOERfOWdWLURJYS0tTGVsZzNrMGlGbi1fUkdDdnB5aUFsVy0xZ3VnTHEwYU1tWTV5bEhPbXIyLU1VczE4QXJZeTdlY3JfNFkxSjlBQTBHcUR5bDh6QU1ILXpjT3czc00yNDA3cE1hSE5kcXJxUC1zVVAzeHFkdzJodTVxeGp2enl6LVZsenU2MVExTXpjekM3R0UweGNlMVdQMmtfVUpFUVdtR0k2U0dGNGkzYVFQOUJDc0FJZnNpM1NRTlVVRWRsbVVSdTljUHBj?oc=5",
+  "pdf": "",
+  "résumé": "Meuse : suite à des malfaçons, des interventions sont prévues dans cette rue de Bar-le-Duc &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "c6fde9e00b71",
+  "date": "2026-12-30 16:36",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "À Bourg-en-Bresse, il menace de se suicider devant le commissariat puis agresse infirmière et pompiers à l'hôpital",
+  "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJ6UjFUZXVHc1BDWjJTeUVJUnZoRjFDNmtyeVItdnhaQnJzVUtROWFrbVdzeXgxQThVcTlIUzBIdV9uZ3F4N21vSTBVdWhoYWlkb2RSTS1nQ3pONS1Kai1SRG5BalQwdXBkOVlDR0RXbFc2emxjTWEtVEp6LUNfZDFvb29ub1JJRFpZdmJyT0ptQU94YnBGX0NtMzdLQmhIYlpQZ3g4RmVYQTBLVU5WNU9lVUw0eXNkc2JpWTNTbDJlbVQtdi1BendlSlFQMU52OWU0MXZuODVJajVaVWhGX3I4T2FLcDRGTXl5eDY2MjVETG1kMWxPOXB5SlVwSUF3RmpzQWhHanM5YUdlS09aSmpTMTk?oc=5",
+  "pdf": "",
+  "résumé": "À Bourg-en-Bresse, il menace de se suicider devant le commissariat puis agresse infirmière et pompiers à l'hôpital &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "f251d432d46c",
+  "date": "2026-12-30 16:28",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La Roche-sur-Yon Agglomération a produit 3 529 logements sur les 5 560 prévus d’ici 2028, avec un effort sur le social",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPb21kY0gwWk1sdVQ2UUd4QzVqbnR5SFN6Q2g5TDBuUGVqRXNJWGJDQ0VTSWc3YUdkYmk0QncwMnplbjJ2bHRyRWV5V3F0RExlMC1pbVJ6T2xGeUdPbnc2QjhBdVhmNlZwdTZ6YWJCY3hqcEFqVEZVMEhjQWcwYXVhMXpkc2tQcFV0dnNXOHBpbFpKTUxDMFFKQU5EbjZTcENkbk5tQzZzZEFVQmhTNjM4MzBiLUc0Rjhaa0dzcENpRXl3Zzl0cDZ5cndUWjBhWmtKcUpGbVJoSV82Vm45dHFGN21NazU5WlV5a1dHaFRDdGktQkl1M0lfYg?oc=5",
+  "pdf": "",
+  "résumé": "La Roche-sur-Yon Agglomération a produit 3 529 logements sur les 5 560 prévus d’ici 2028, avec un effort sur le social &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "f251d432d46c",
+  "date": "2026-12-30 16:28",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "La Roche-sur-Yon Agglomération a produit 3 529 logements sur les 5 560 prévus d’ici 2028, avec un effort sur le social",
+  "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPb21kY0gwWk1sdVQ2UUd4QzVqbnR5SFN6Q2g5TDBuUGVqRXNJWGJDQ0VTSWc3YUdkYmk0QncwMnplbjJ2bHRyRWV5V3F0RExlMC1pbVJ6T2xGeUdPbnc2QjhBdVhmNlZwdTZ6YWJCY3hqcEFqVEZVMEhjQWcwYXVhMXpkc2tQcFV0dnNXOHBpbFpKTUxDMFFKQU5EbjZTcENkbk5tQzZzZEFVQmhTNjM4MzBiLUc0Rjhaa0dzcENpRXl3Zzl0cDZ5cndUWjBhWmtKcUpGbVJoSV82Vm45dHFGN21NazU5WlV5a1dHaFRDdGktQkl1M0lfYg?oc=5",
+  "pdf": "",
+  "résumé": "La Roche-sur-Yon Agglomération a produit 3 529 logements sur les 5 560 prévus d’ici 2028, avec un effort sur le social &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "ed148e42052f",
+  "date": "2026-12-30 16:28",
+  "source": "Journal du Pays Yonnais",
+  "type": "presse",
+  "titre": "La Roche-sur-Yon Agglomération a produit 3 529 logements sur les 5 560 prévus d’ici 2028, avec un effort sur le social",
+  "lien": "https://actu.fr/pays-de-la-loire/la-roche-sur-yon_85191/sur-5560-logements-prevus-de-produire-dici-2028-la-roche-agglo-en-a-realise-pres-des-deux-tiers_65232949.html",
+  "pdf": "",
+  "résumé": "Trois ans après le lancement de son 7e PLH, l’Agglomération compte 3 529 logements sur 5 560 prévus d’ici 2028. Le bilan invite à adapter l’offre aux besoins des ménages."
+ },
+ {
+  "id": "af8b474c2961",
+  "date": "2026-12-30 16:21",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Tempête Eric, Rafales jusqu’à 120 km/h, vigilances orage et vents… à quel temps s’attendre pour le passage à la nouvelle année en Vendée ?",
+  "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRmlIM3lTMVEwOWZDVy1ialpxRmxxX1l0Yk1nWlg3S3VVX0xMU3ZubzZ1SnRpdjlaZl93WDROdlh3NDU4MlhyN19RUkVkaVJfSzRVSGVlTGZXYjFPRUowZW5OY2xEUG1BWWdmYzVkeTBOenl3cjg5UUtqWFV6aHFpRlBxTlY0Z1NaNG1HTUc2eU5nRDFsWk5WcXltUF9FSE9fcTd6NFZYZE1JTjVkTTAtOG1OUVZIdDJxNUZnUkFxTEpHTkQ4TzZCRkNCd0hveGRldjRSR0FOMFkzU0UyNE5qLXRqSjRhaG9xSXZGSFhzN1E5Wm1ralpRejE2NVBSZlF4aFM5TklYdVFTT2tkT1dDLWc1NHlpdUd5UzlqNURPUQ?oc=5",
+  "pdf": "",
+  "résumé": "Tempête Eric, Rafales jusqu’à 120 km/h, vigilances orage et vents… à quel temps s’attendre pour le passage à la nouvelle année en Vendée ? &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "9fc115ad723c",
+  "date": "2026-12-30 15:49",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Les Poules à facettes font leur réveillon en musique dans cette commune des Côtes-d'Armor",
+  "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVjA3R3QtczJkS1hsbW9LLWtrOVktcTZpMHdyd3JSU3FnemR3b0N1ZUtCLUZGbE1ZODNHWXhVckZhVWtTVGpjWU80NXJsUDBnMWxCS3hHVkpMN0J5cFBDWkF0XzlFRkw4RVZBSVNWY0Z4d3dyUlRiUDVRcG8wcEV5dC1oSGhWSVh5VWFUS05aT0hHTDdXZjlPTW9Fa0JIRDNSLWRsdzhxSVVPbUF0LXF3NGJLTHk1YTNpdy1hcnI5TmFaMzFOVF9vaG5wWUEtbk1kanNrYW1R?oc=5",
+  "pdf": "",
+  "résumé": "Les Poules à facettes font leur réveillon en musique dans cette commune des Côtes-d'Armor &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "99c4b5e0aad5",
+  "date": "2026-12-30 15:44",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« J’étais sous le choc » : Paul Pogba confie avoir été récemment victime de racisme sur une aire d’autoroute en Italie",
+  "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPNjJWXzg4YmFBS1AyNjhtMU9raTRlVnIydWNTdWVtVXRNUVE2YzJGMXh2OTRwVmR3X00zeFVaeXZmYXZrVUo2SmVyYVVwXzA0b24tNHh3cHBpUS1aMW05cUM3dVhNdHlwWVQ0dzZTckJjbG96aWVwQkR1bklNQXZIWUpMb1I0WVJZTUx3SmZaRTNZZGdyU2wzbjh0U29KRU9TdWtvZ21SQTNqQjZSQ1VxeEtyVzVIbGQyWWlvZW9TeXRKbk5OUHE3SV93R2tESzlpd2dpX3R4Zko0SnJ6V3c1WThwbUhtOFdYOWtOVkM3SENkb2UzRGx2R2pSa2VfaDU0OTdKZGh4SHR6NEpxeElDaE8zZXYtWnUyeFdYaXg4V21WTVVSOVphOA?oc=5",
+  "pdf": "",
+  "résumé": "« J’étais sous le choc » : Paul Pogba confie avoir été récemment victime de racisme sur une aire d’autoroute en Italie &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "e64f404701fc",
+  "date": "2026-12-30 15:42",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Maine-et-Loire : jusqu'à 95 km/h de vent annoncés pour le jour de l'An",
+  "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZzZpT0VQazJ6MGlyT1NPMTRwd3RzQ3NwamVGYm9sMHl5SjlqaUg1UVdkVDI4czJqWml1UENFY1FUMGxobFhFbWdNbkZBaHZxWUF2UVBEZ2lfMi1vNmg2emNxMW8tWVhBaXJyX1lSQ08yb2U2aFdOalBtRkRUekNfV09RTm1INXp4VGJGX1FSUTZiWEhiUmZZYjdCN1J5NkhBWTZWeEE5OA?oc=5",
+  "pdf": "",
+  "résumé": "Maine-et-Loire : jusqu'à 95 km/h de vent annoncés pour le jour de l'An &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "95145e22b7d0",
+  "date": "2026-12-30 15:38",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Deux-Sèvres : des restes d'un plateau de fruits de mer découverts au bord d'une rivière",
+  "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORGp4dUtKajV0SEtqX19kYnAyUlRLMGp4QWZFajdWNWhTb2J2YlFnMGhUNTU4YTYyWUJESmM2cjZHT2pDYTIybDFQZEVNZzM3dGUya1N1OGY0RFFjSW5DM3JNRTV3c3RUT29VeG1hQmZSTk43T2lBS3RpYVFpdHlCUVpkLUdTTkRLUU9KeUlXdXhEczdfYmw4bmFTck9VV25MMVRteWpvWVdIcy1sLVJFbFdCZ1BBWUVHUmNMRzRtUkpQbzlrWEZtMGNmdDc4eFVpRk1uMjJvN3RmdlEyRVhzOEVB?oc=5",
+  "pdf": "",
+  "résumé": "Deux-Sèvres : des restes d'un plateau de fruits de mer découverts au bord d'une rivière &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "bc5883bcca07",
+  "date": "2026-12-30 15:36",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Un spectacle inédit mêlant sketchs, chansons et situations décalées » : à La Rabatelière, le dîner-spectacle la Poule au pot est de retour",
+  "lien": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNV2pXZm1jMmVDWEZvU0pwbkNiUU9YemlzaEw5Y1J1RlVQcnoyM2t5aFRzbF9tSEt4aHpzbFNyaXVKOE5qdW51OGZOdWZ1OXk2UnN4WWI4WUxIOW5OTk1vMGZKSTBLVlZtZzFjaHhLOGxIQ0NKOFBGWFY0WXYxQXZSaVBFZ1lCd0NFMzY3RXAtdmh0ZnlUOExJWWNPdG1TbzBlUGEwWFpPcGVuMFlHaC1yTVMxd001QU1pMDlOSnNpNzN6cnJqNlRPaWw3TUlnYzc5T2pIRkpva0xhd3RRcXV6VEtNRFBxMWp1M3VZZmlUeGdYRFlPNGliS2RpeV8xRkZZQUd3aVZPTzZtbmtSd3Q4VUZWWnpScjRqWkpkUllKU1RVRGNTREFwRGhZZGVmMFFVWU1QdFJnMEtTYi1mUTBQTWNRa2ZkRWlWWjNVZ01Ga21HYV9fT0E?oc=5",
+  "pdf": "",
+  "résumé": "« Un spectacle inédit mêlant sketchs, chansons et situations décalées » : à La Rabatelière, le dîner-spectacle la Poule au pot est de retour &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "1bd6a984e293",
+  "date": "2026-12-30 15:32",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Nathalie Koenders présentera ses vœux aux Dijonnais pour la nouvelle année lors d’une soirée au Zénith",
+  "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNR2pFNmJnYXYySWhEeUQ5aHdtd2ZfWUg2R3JXZmpnZ3VxWElpWkM4RTR5R2hkdzI4c181Q1h5TzRyTXc5OHo2QWxraDRUdG4yLThTdGJ6dEdzWEo4SWQ3ckhOWUlvaldVNWRveWVFdVdqNHVLbjZnZHBxcTZ5bnJrYVpJaTRsT3VwNllFNnMxZnE3MG1pZWFGcHZYUUFHNTdIS0hsNlJNOGg3UU5FMFl1ZWhFLTBqX3VPVGp1RmlVZW4tVk5KYXpiZmNIR2k1SkRGTVVCdjg3UkxGM1gwb09DXzZKMFpCVTJtaTRCbjQtWDhoMlN3VndEYXdHRlk2UQ?oc=5",
+  "pdf": "",
+  "résumé": "Nathalie Koenders présentera ses vœux aux Dijonnais pour la nouvelle année lors d’une soirée au Zénith &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "f768b270c557",
+  "date": "2026-12-30 15:30",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Sur l'autoroute entre Bordeaux et Arcachon, un accident fait cinq blessés dont deux graves",
+  "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMm0wQTlCY3lXaTU0ckpaWkUtVGRHNUlOQUpzWW1HTzV3cE1Wem50SDZ0dkxoTUVEVUtFQUFxOU1tamRqbHdBNGF0LXBDNlhBV0RWRFJreGg3SzRORGVPOTRvdlJ2OFQ0eUFOX2gwYl81UDdMb0ctSlczZFJVVHVsdWM2aVJDTUFPNnl1N3R4dGNIamhHN3VWdVk2VVlpRm5obThpX3N3Um1DX2EwNFQ1WmxtcjRpTGx5OFF1dDRBdDZRZkZBaEZiZ1V1a09MalBpWnZoV1hYUFFDYjdYMU1HUUxlaWF3TGJ2?oc=5",
+  "pdf": "",
+  "résumé": "Sur l'autoroute entre Bordeaux et Arcachon, un accident fait cinq blessés dont deux graves &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "b2cbe21bcf41",
+  "date": "2026-12-30 15:28",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Nouvel An : la préfecture de la Meuse prend des mesures, voici ce qui est interdit",
+  "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2VRYUktUl9wRU1RbWZUTF82Tl9INThzeXdOcU8tTXpnNXJ0c003WXBvZUYwMFlCYmJyZ0NmalllMFllUzJMd0MxbTBIaXgxSDdZUDNLbWNoNTl6UUhVQWZEWWJId2NHa1V2VnZDa0xXeF9sVXZmYmpGaEx4RzNfQWtQZFlYdGI0UUhjODhkUUhuZGxLbmVVNVVZbXZDM3oxMjZMTVJ2dDNNbzJrYk90MjB1TFlUTDdw?oc=5",
+  "pdf": "",
+  "résumé": "Nouvel An : la préfecture de la Meuse prend des mesures, voici ce qui est interdit &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "5611eae619e0",
+  "date": "2026-12-30 15:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZ0ktQnBoeXBTSkJnOTZhZ0UzMFgyQUJuamYwVWhtSHkwd3gwYkcyMmxjU0FGbGl1b1RCTVZLTTFXY2ZqNGoyRzVaRUsxS09tT2k2R3U2dzZLNk1EcVV1YlZKU0ZLY3hrZmVOa0FjQ3BJTVd2MXM0RnhXMk9hMVJ4RzMycDZIMUNVYWtJYjlyaEZmRFJLRWt1VFhVQ0lIeHlLUUlnNmthVjNwVFZjbXNUWHFOemVGSUdtSnctbVhjMkZUUVg5TEZVUWNCQm9sd0stOGJtOWRJVHhjMzcyVGRTa0IwZHlxWjk0di00ZS0wN0QwaFlMWlg3NThlLUZ0ODhPMUJWRTVJR0pzaWdDdWU0QXNvams?oc=5",
+  "pdf": "",
+  "résumé": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "1f642109cc1a",
+  "date": "2026-12-30 15:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon",
+  "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQRFBPaHVrM0FSckNxSHAyYlNtT1ZKM2c4NVo3S1d0WGM3b1A1dGZZdE14aVNIc1RMTXZEQ2tLNUVjU3pJSlA0RVlpQ20zdkdtRlhLYmc1dzlyNWd3Njd3dC1iOHNZOEJ3QTltMGpXbXlLTkRiOHpyUnR1dUJkYk5JcGNOcjNmbjVoWFBYc3gwWng4aEVNaDRYWHJTUlc2SVNyYWRjTWR1TmRRUTB0eU1sVklHbXB4RUljWENPbFY0TTJXOE1BSVR3QjRlQWVKb0g1UV9Hcjluc1VpdWhhdi1Ddi0xaWp4ZWN4LWFVMlZUQ3pVUHZuSlhVOWlJa0N2TE1xMi1pWnR1c0dSYy1vN2liWFVUcjB6eDYw?oc=5",
+  "pdf": "",
+  "résumé": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon &nbsp;&nbsp; maville.com"
+ },
+ {
+  "id": "dd62f7a0fc8a",
+  "date": "2026-12-30 15:02",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Il est parti hier du port de commerce des Sables-d’Olonne : quel est ce cargo en panne au large des côtes de Vendée ?",
+  "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQWHRFSFVNcVZQQVNGTGU3T2VXaXFmMlBnVHVuN2tFMFF4M0RRd1o1Mk9UdkNfbXFvSUxSUGM3WF9aa2pPS2lQdklHVU41Sk1PNXpEODhqUGlJX0V2OVNOTk4yRmVnZUxuemY3ZnVCX045dFlEajBLVldReHZtSjFzTkZBcV9xWkVFcFBFZ1lYNjhhOGh0TXJGMS1pbGdQbHBDcXc1Tlp6VXRsWllXMUxEbGpsUmNGM1RXRXp2aWdMTjF4YXBOdV9aY2QxWm16XzlYQThTeHljZ0ExbUQzM1hWWEswU3V1OHZoYTZsbFhKcGhhbFdQdlBDdnhWZGE2VGRUNzFYaW0xMlBCVnZpYmdZNng0RDhqczQ?oc=5",
+  "pdf": "",
+  "résumé": "Il est parti hier du port de commerce des Sables-d’Olonne : quel est ce cargo en panne au large des côtes de Vendée ? &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "d325c6929a88",
+  "date": "2026-12-30 14:24",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ?",
+  "lien": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTk5nSGxreHRyUnRIbmo5YVJTMHpSSnVxRHFmRUhibGJFRV80RHVGUVZGSVNrQ0FWNjNhVEtORmlmc2wzcEtXVFFhX3JPUUdOTUxHOG5TaEg0ZU9wajk1dnFfNGpVT3NwdEdMZ2Z3aWFPTGw2aGNtenNoWDlmZVdYSlN5SkNoOVM2dHBFd0NjSlM0RkdUZW02LU80ZDk0LVduX0hTb3ppdGtlMURvQk83SEZsTHVlVlNoY1hkaUZlT0Ywd3ptbHlteXpLWm1CZ050eTgzVHdLNG5uNnJDMm4zS2NjX3k3dU9GLVE0VWkxR29LMFpFMENfZWpSVjcxeGd6cXp1SWU4RWducG1sWGctb0d5bFhrWTBNU0o5OTc2NTluZ28xR3pLTE1ELUR4NFhOaVNYUG5YR1BnY0F1Wm92aVV3?oc=5",
+  "pdf": "",
+  "résumé": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ? &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "d325c6929a88",
+  "date": "2026-12-30 14:24",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ?",
+  "lien": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTk5nSGxreHRyUnRIbmo5YVJTMHpSSnVxRHFmRUhibGJFRV80RHVGUVZGSVNrQ0FWNjNhVEtORmlmc2wzcEtXVFFhX3JPUUdOTUxHOG5TaEg0ZU9wajk1dnFfNGpVT3NwdEdMZ2Z3aWFPTGw2aGNtenNoWDlmZVdYSlN5SkNoOVM2dHBFd0NjSlM0RkdUZW02LU80ZDk0LVduX0hTb3ppdGtlMURvQk83SEZsTHVlVlNoY1hkaUZlT0Ywd3ptbHlteXpLWm1CZ050eTgzVHdLNG5uNnJDMm4zS2NjX3k3dU9GLVE0VWkxR29LMFpFMENfZWpSVjcxeGd6cXp1SWU4RWducG1sWGctb0d5bFhrWTBNU0o5OTc2NTluZ28xR3pLTE1ELUR4NFhOaVNYUG5YR1BnY0F1Wm92aVV3?oc=5",
+  "pdf": "",
+  "résumé": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ? &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "eef61244ee09",
+  "date": "2026-12-30 14:18",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "« Il vaut mieux que ça au tir »: la mise au point de Fourcade sur la mise à l’écart de Fabien Claude de l’équipe de France en Coupe du monde",
+  "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOVkI2Q05ROHFGN0NOTERkbDBlRVBUaVI1TEV6RU4wRUpCQnB6Q0Z3V0RUaEc2bUQwSklvSWFvWUtsZHVVbVFsRGJTTmxTMDVfRlZSaUtuNldUQmhyUlRCeldPMU9WdzJqOUNlSzVFX2lNZFIwTFhNV2xaWXZ4OTJLb3JZUlpnQmJhR3JwM0dyNmRxeUIxdkN0ZVg3dFJIaVV3eXRtNllETEFNcGRhb3dJRGxjcS1xVHhrVV9tMmhQbm1oWGhVR1FNcjlHc0E2OUdmMldMVkVYV0NPS3dnRGMyV09MV0tCU3lmbzhSUDJQYVo5b1JFS0JseHQ0dTY3XzgyM1lBWkNVUkZ2U1VIVnJybU5VSzVCTHRnaDJfbmc5VV9sSkowVUt5ZXJXQXE5bHMt?oc=5",
+  "pdf": "",
+  "résumé": "« Il vaut mieux que ça au tir »: la mise au point de Fourcade sur la mise à l’écart de Fabien Claude de l’équipe de France en Coupe du monde &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "ef37cc50cb3e",
+  "date": "2026-12-30 14:12",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Un adolescent de 18 ans entre la vie et la mort après avoir été poignardé en pleine rue lors d'une rixe à Paris",
+  "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUlBuYmhiYVVJazg4TUxLUVk5aVdkRG9zbkFQc1dTdFY0REhsMDJHcENZVC1xMVBFX0lhNUdFMTlyWlVoMDlEeTB6WGJHeTViVkZlWUFMUFlSbEk1OUN0dWNhWGVYX09fUFVqdTA0aFpNRXMyZnpZY2pLd1lTcHpicXJpRVdKczE4WWJvbWZvZ2RaVVM4aFdFWmxDaGdydkdVSXQxcm9DZVJTTzI1d29kZlZsZTZUeDQ3M2VjQ29McGJHZTFXVzRjMU5zeFJzQ3ZqWktWcURSSkxPaW1DT3BvTzYxQVppYkJZbTlOcVVRUDlJYW5FTGd5TTJIMA?oc=5",
+  "pdf": "",
+  "résumé": "Un adolescent de 18 ans entre la vie et la mort après avoir été poignardé en pleine rue lors d'une rixe à Paris &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "797edbd0b9e1",
+  "date": "2026-12-30 14:06",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Maine-et-Loire : deux hommes condamnés après des arnaques au faux coursier",
+  "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGRvRjJrWDFXOGZLRFhlalljMlNVTW1EenpreGp6SkhJWlBGQThiSC1mdk83YV9kTW9TTkp5WlNPTnJHNzNVemRPdTZncDA2ZzhIVFZ1SkNGeUE0TzVsVU1VWHZaQ1YwOU1TN195a2V5X1NucklEcTNJS0RrZmJrci12Ni0xaWZReW4xeFFkbENsMUVLVmtJQnk4ZFk5a24xc1FMYWFWUlAxajEya1Vlckc4YU5LQQ?oc=5",
+  "pdf": "",
+  "résumé": "Maine-et-Loire : deux hommes condamnés après des arnaques au faux coursier &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "8d54189c690d",
+  "date": "2026-12-30 13:57",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "La circulation des trains interrompue ce 1er janvier dans les Pays de la Loire à cause de la tempête Éric",
+  "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcDJ4VkxYLXY0TVdGN3JsSnMtRkE4c0hvbXRPdGEybFpGSk5SNmdhOW5hSGo2Szl4bHZLMWg5cHRZeVRtZjdnZEFWeXJ3blRYQW9BQzdZc2o0Nnp5NS0tTVl2aTktUERsVUpMeWU5QnJhVUlqdnI1OTF4Z1pBNi1LTXNiN2lYWjNHMFhSUmVCSVd1LWN2NXVhSzludjUxVG1qWGluZy1YWTdWd1BqcTQ1MHhlQTBOQzFvSWk5ZkNDTkpYeEw3dkE5UkFmNnpYSkZZTlc3LXZQUmtRZXVSYUFN?oc=5",
+  "pdf": "",
+  "résumé": "La circulation des trains interrompue ce 1er janvier dans les Pays de la Loire à cause de la tempête Éric &nbsp;&nbsp; ici.fr"
+ },
+ {
+  "id": "ef5378daafb9",
+  "date": "2026-12-30 13:34",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Ciné J",
+  "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQVQ5dkhjek9INzhXU0FGc2NoenE4cGd6ZlFhZF9ZWGRYYjItUS1ic0pRMkUzbURJMWpVTVlDYXJrdFA2aGRtRlowTUlPRE84RjlWSGROSmduWTJDNGNfSTNROXBlemR4LUpmSlZkbTEzTEpCczJEOVVJOW5yZDZac0ExZjBwQmJIM0RicjJabVRNdlk3dWVfMU1zVmlCeVBYN3M4TmFnc1FxZU9MUzJmMTJ0dHJHaXNEckVCVVBSY3V6dUJFaW52LW85ZXhyTlBtYnhyU2hsY0xFSU9zVy0zVTBYRWwxN0hfdWhzXzV0VEhSeHhmbFc0Mm1QV2tiNFdOcHY0?oc=5",
+  "pdf": "",
+  "résumé": "Ciné J &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "228d6c2166c4",
+  "date": "2026-12-30 13:34",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Véhicules anciens",
+  "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR2hnZlRiRDRNRlNTcWRhUEVlNFR5cW0xUGNHT3ZKaGFHdHl3eGl2UWpsVDdSN0x3NXlUdkkyb2FfU0xMWDdndE1nYlp5MWdvN2NfWFBOR0I3NVlaX3VJUFVPR3FrNkU4Q3dYZk1YQW1NTlpnMmg4ekpwa3hSMWVuT0ozSVk5eVptNUhKeVFTaVhKREYxRnZuTEo4anZ1ZTV2bjQwWklDeUlpYnBmRFgtdVhNNzVrQ3UzSDN6TERhS3JjNXJUVmtwMUduN3F5MTBXSkx4emVhNzZwYXhLR1hmWVYtakY?oc=5",
+  "pdf": "",
+  "résumé": "Véhicules anciens &nbsp;&nbsp; Infolocale"
+ },
+ {
+  "id": "37cba4cc9fd0",
+  "date": "2026-12-30 13:14",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "« C’est un fameux trois-mâts fin comme un oiseau… » Hugues Aufray se produit prochainement à l’Arena des Sables-d'Olonne",
+  "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPMGRmMlIycEVDRm8zU2JqcWpvaWdYbUMta01hYWt4QVV0ajhzZ1hwOS12dHFNczh6QnV3c3FGZURtQm1GNnVwbWhBSlhkUlJEczBlRnBHX3Z4YTNxYkpCQzJrNWw3Zy1PN0xERDRhUTRRSC0wY2FfdUxnSkxPS2pjZWFaUXU0ZkRhSkJNZFZfRUxlVmJKb3FXMFZBQ3BuaklwODBwUzVRQndxWXBBZDZzdDNjOFhXWWJMWEJURmVRNU0wRDFwaXVCaFhwQ2U2Z0xWeWZVeDZqNGZVUDhFSWZrZ3U0R0NYa3JPYmtFaS1NNFZwNHNPd24wSDVjQUp6b2JGR0hQTjBIS0dMaDQ0bm1mS1BIVQ?oc=5",
+  "pdf": "",
+  "résumé": "« C’est un fameux trois-mâts fin comme un oiseau… » Hugues Aufray se produit prochainement à l’Arena des Sables-d'Olonne &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "a2fb797a637f",
+  "date": "2026-12-30 12:59",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Biumla et Lefort absents, Gernigon en reprise, Mendy et Maouassa présents : le point sur le groupe du SCO avant le déplacement à Toulouse",
+  "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQV2xSRlFHa0RMdnh1OFdkc041aGNtdjlwUEdMWVRMODYwU0N5d3dRTkpmLXZINmd5SGpsLVRHTE5tUFF6S3RXM1F2WW4zRGgyTDJ4YXZkbUxSSnRTZGMzblZOd3ZJLTRtTmZRWlBPTHIyVHVJUjRyYWNEUHY3OWcyczFjeVpyMUR6cDZqQ0N4T1pCcFJOY1phdGNlNnI0TDhKdXQ1R0RodXZEVWF1VkJTTkpqNTBiVkhpc3drRDZBNkZEZk9hZjc5ZGJTZHg2TzN6ZExqNWkzOHByN1Q3VXFObTdBMHkyNVdPcEptdjFVZl9jem9VRWpIZWJyQVRadG5NekZMcVFMRkgxT1NpSjEtRF9YUkV3ZzlNSVpxZUJ2RWZyN1FISk91akl3UnNoeEtKRnh4bXRmYWZ2UVlqcXNWa2c1eHlNN2M?oc=5",
+  "pdf": "",
+  "résumé": "Biumla et Lefort absents, Gernigon en reprise, Mendy et Maouassa présents : le point sur le groupe du SCO avant le déplacement à Toulouse &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "5179abaadb44",
+  "date": "2026-12-30 12:52",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "À Nantes, une jeune femme de 25 ans meurt écrasée par une porte de parking",
+  "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWDd5eXV3TS02UTB1ai1paHNhM01LTlBlbEtGQnZaa3Z5ampfLVBmM3U2c2NHNnMwdzVKa0ZOWlhSaEl2WWpqSHI5UE5fTTdTU1llZDliY3F2OUVld3lRVm5iZUptM0ZudUN3dXVnYlJaanhMNWJmTXJIekdUZlNuM0wzZDV1YWh5NlFhd0hObmxNYnRpYmNhVkN5cy1MSWloLURFSHAwZnBJd3RpeWc2aXpXWWNTa284QXBYZ1J2bWRENnFHRkxxdjZucGsydw?oc=5",
+  "pdf": "",
+  "résumé": "À Nantes, une jeune femme de 25 ans meurt écrasée par une porte de parking &nbsp;&nbsp; Actu.fr"
+ },
+ {
   "id": "95dc32a4f2e3",
   "date": "2026-12-30 12:11",
   "source": "Ouest-France — La Roche-sur-Yon",
@@ -38,6 +518,16 @@
   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGRQOFpYSGxCYTZKZ25sd2tPY2ZMeHR0WXNWSnE5Sk5OQnpDZVdWNEU4Q2JZMDJOVFNqZkczNmtGZG5PRE5rdTAxSGtSajZuWFc0cU82RzdKazZILXdwLWpvd1Z3ODh0R21adnpzMk5NRmlMM2N6d202eEp1NE9Ba0ZGZGJNOXBCdmo2OHppZjdhVGF3WGRHRXdkYk10T2wtd3k3dkstWW91S0gzQlIzeVJqNkFrMmR4cE1MeFB0VU10UUxTMjFlbDdNSGVIdl9na3c?oc=5",
   "pdf": "",
   "résumé": "Charente : des coupures d’électricité prévues prochainement à Angoulême &nbsp;&nbsp; Actu.fr"
+ },
+ {
+  "id": "fd0c3b9873ca",
+  "date": "2026-12-30 11:41",
+  "source": "actu.fr — Vendée",
+  "type": "presse",
+  "titre": "Elle s'appelle Éric : Météo France vient de nommer la tempête qui va balayer la France au Nouvel An",
+  "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM081ZXhFbXFPUjRiVVhUUElhcFRnU2FGdzBuNHBlZUJxbEhRbUVxMXBIYllWc0p2MDBZbU55NDVSNVVvUjB1d0JJYnRIZlFGcmpJNXJBQTVielR2RHJzaXFiQmo0eDhrakVKSWE0cHBLdGsxMmpRTXg3NllkV1E3TUFqbjRqbkVaRVh1dE8tSmFCaFVVRHB3VVgzNjBKYlpyOE9wZ2d6UUZ1eWtCVnJxdkR6MXJyMTFnVzZkUlJ1U0RMc0EyQWdEcjVQai05MEgz?oc=5",
+  "pdf": "",
+  "résumé": "Elle s'appelle Éric : Météo France vient de nommer la tempête qui va balayer la France au Nouvel An &nbsp;&nbsp; Actu.fr"
  },
  {
   "id": "51c1160b2ae3",
@@ -258,6 +748,16 @@
   "lien": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/ile-d-yeu/tempete-eric-des-vents-a-115-km-h-annonces-pour-le-nouvel-an-sur-le-littoral-de-vendee-et-loire-atlantique-3472925.html",
   "pdf": "",
   "résumé": "Le temps se dégrade au fur et à mesure de la semaine : de la pluie, de la fraîcheur et surtout des vents qui forcissent. Des pointes sont attendues entre 110 et 115 km/h sur la façade Atlantique. Des rafales à 95 km/h sont même annoncées vendredi 1er janvier dans les terres en Mayenne et Sarthe."
+ },
+ {
+  "id": "5e6bc4614ba3",
+  "date": "2026-12-30 09:34",
+  "source": "Google News — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "En Vendée, un patient subit quatre séances de chimiothérapie avant de découvrir qu’il n’a pas de cancer",
+  "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY0llMWJqb2FfbHlES1o1Z0NRNkVzVnY3WnRXUG1Jd2kwSzljYVllak5UN1AxUlR4Y0lQLUdfOHdVYkI4MzBCWGxQZE9XdGRpZDhEdDQ4T1RZV25BNTZldlB3d3NiSnA4SFNZSzdRVEJvcVZPbTdHVFlPRVB5NHJ5RUJaUFkzUFJtQzhlemwxeXkycEE4enk2c1VXTVRKMG9ybjlRMjhtZGpmQzNWV2hjVXVBVnNVbzZnYzF0ZlktUXNOSFgtOEZWRFdB?oc=5",
+  "pdf": "",
+  "résumé": "En Vendée, un patient subit quatre séances de chimiothérapie avant de découvrir qu’il n’a pas de cancer &nbsp;&nbsp; Whatsupdoc"
  },
  {
   "id": "e1d2e1af02b0",
@@ -988,6 +1488,36 @@
   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wRlhGQ2RWakRQWE1BRzNyc1lwMl9ZdDdJWVVFSnpkZ2RiX3NRcHRZSlo1bzAxZ3QtdkVNWGE5WEZkVXU1WnFleC1DckxkbWR5TmEteVZOR3ROMjJDdVkwb1ZJaFlNT2NnUlp0ZzBZLWZxMURBeGxySjNTQ2I?oc=5",
   "pdf": "",
   "résumé": "Jacques Lhermite : avis de décès du 28 décembre 2026 &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "637f99e9177b",
+  "date": "2026-12-30 05:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Christian Raffin : avis de décès du 28 décembre 2026",
+  "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SRlBBVXc5d1lfalV2R0xWdWFhR2otZEl5djlIeUthY3lIYXhLLUJsLXFrZXl3MXVKeHBtWDF6QjdTbVNKU3pjQmtjNWFJQ3lWUkdRMnBoYVdkZnEya05USHRlaEoyX0ZxS3JrdXJnZ1RQVHM4YXNrNlItWHY?oc=5",
+  "pdf": "",
+  "résumé": "Christian Raffin : avis de décès du 28 décembre 2026 &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "f5d4ea1d6800",
+  "date": "2026-12-30 05:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Éric Liberge : avis de décès du 28 décembre 2026",
+  "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IQk9mdVdrd1RWblJMNWh2ZzdJaENUSlVWZFE1X09DTWk5U3h4OF8tX2hhLU94Qk1oVWtFMnlib0R6TC1vbWE4VTFIMXk2bUlVYjgtNG10azhJS3l3WS1Od3R4MjNReDR2aEJBS01DTGVfZ2VhTFVZ?oc=5",
+  "pdf": "",
+  "résumé": "Éric Liberge : avis de décès du 28 décembre 2026 &nbsp;&nbsp; Ouest-France"
+ },
+ {
+  "id": "7e290983821f",
+  "date": "2026-12-30 05:00",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Marcel Godineau : avis de décès du 29 décembre 2026",
+  "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OUldaVWZISzNBbWdGYVJyTV90VGZCNm9Za1NWTzlzeHg3UlVXTUIyTEJGSG1QbWdBUHBvVFk5S1ZKWUZabzlPbWhJMU1nT3dKLWdzMEwyOG1samdZNl9vUFEwUXVYNmtzOUdkdllWYjdlRGhuaDV4dEtxSQ?oc=5",
+  "pdf": "",
+  "résumé": "Marcel Godineau : avis de décès du 29 décembre 2026 &nbsp;&nbsp; Ouest-France"
  },
  {
   "id": "a2a856cc811f",
@@ -3258,6 +3788,16 @@
   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdVowZmtIaUNDLTVaZElZMjM0UERvbXdDZi1Oa0lVWUxHSmE2cl8xVWpjbjFjT1h6eEd5Q2YwVEhBZ2VhQl95ZmIzbkN4WEVaZ3FsYWQ2aUU5ZV8zSHhmQ3hxM3FHUzJDR3JzRnotUHR4QU1jYmFEdVMyVVl5Y09CN19MYW51c0ZRaHFsVnRHMjJKZ29Qb1B6MGZUMXhlRGNNN0dVVnVodlBHanRIT00xaFdLWEpBVk4y?oc=5",
   "pdf": "",
   "résumé": "Habiter en Vendée : légère embellie pour la construction neuve en 2025 &nbsp;&nbsp; Informateur judiciaire"
+ },
+ {
+  "id": "a7835e25d33d",
+  "date": "2026-12-28 09:49",
+  "source": "Ouest-France — La Roche-sur-Yon",
+  "type": "presse",
+  "titre": "Connaissance du Monde - Corée du Sud - Le Pays du matin calme",
+  "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPX0tZMWpTMEVZUloxcjJQd1VMMDBSSEhrT21mYzRYYm9LZ19xYWhsc0xLaWRTNWNya3ExbWZISDlmQlR1czkzeV9uVUVHMWtmQXRwc1M1VXk3b1BVNWpseVhTblBVa3VjNnQzSkZfUjRJVjFfVEE1ckZjX3pRRjZ2UE1kcVhxQ1BCckNocF9yVWtGOFJLZVh5cUlacGctSzJGUFpvUDR5RFZhVnZseHA2Q3NHNDY1cHNVdzZKSlZXdWduS1ZNYlhaV2FjdjlfcUZZaDR2dmJyQWpUeGxEZndqSjRPRmJUTXp4SlZHX0w1MFAxTktvUWVwd2Uwc2tqTjhDT0pIbm84SnIxYUtsZmhNS0VudW43bXczY3hPVDFXUEpYTVZs?oc=5",
+  "pdf": "",
+  "résumé": "Connaissance du Monde - Corée du Sud - Le Pays du matin calme &nbsp;&nbsp; Infolocale"
  },
  {
   "id": "0779c7ae1a3a",
