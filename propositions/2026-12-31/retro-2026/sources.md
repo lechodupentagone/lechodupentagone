@@ -1,0 +1,12 @@
+# Rétro 2026 : sources
+- Février : nouvel hôtel de ville ouvert le 4 février 2026, 22 M€ — Hit West : https://hitwest.ouest-france.fr/la-roche-sur-yon-le-nouvel-hotel-de-ville-et-d-agglomeration-a-enfin-ouvert-au-public
+- Mars : fioul dans l'Yon (nuit du 28 février au 1er mars), fuite des cuves du CHD — Ville : https://larochesuryon.fr/actualites/pollution-de-lyon-suite-a-un-deversement/
+- Mars : Romain Bossis élu (51,17 %, 2nd tour du 22 mars) — https://mesinfos.fr/elections/municipales-2026/85000-la-roche-sur-yon-85191
+- Juin/septembre : Ciryl Gane champion UFC (intérim 14 juin, incontesté septembre) — France 3 : https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/la-roche-sur-yon/ciryl-gane-ecrit-l-histoire-en-devenant-le-premier-francais-champion-a-l-ufc-il-defendra-sa-ceinture-en-novembre-prochain-3420047.html ; https://en.wikipedia.org/wiki/Ciryl_Gane
+- Juillet : manganèse, eau déconseillée aux moins de 4 ans (8 juillet) — Vendée Eau : https://www.vendee-eau.fr/actualites/eau-impropre-a-la-consommation-pour-les-enfants-de-moins-de-4-ans/
+- Octobre : La Joséphine, 18 429 participantes — Ville : https://larochesuryon.fr/actualites/18-429-josephine/
+- Octobre : lycées bloqués le 6 octobre — https://my-angers.info/10/06/plusieurs-lycees-bloques-a-la-roche-sur-yon-pour-reclamer-davantage-de-moyens-dans-leducation-nationale/197893
+- Octobre : 17e Festival du film, grand prix « Tristan Forever » — Le Polyester : https://lepolyester.com/festival-de-la-roche-sur-yon-2026-notre-bilan/
+- Novembre : campagne d'effarouchement des étourneaux (10-12 novembre) — article du site du 24/11/2026
+- Décembre : banquet du Canon français annulé — article du site du 03/12/2026
+- Décembre : Vendée FC promu, leader de Ligue 3 à la trêve — propositions du 25/12/2026
